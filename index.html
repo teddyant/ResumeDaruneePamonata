@@ -15,12 +15,12 @@
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,500&family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Space+Mono:wght@400;700&family=Noto+Sans+Thai:wght@300;400;500;600;700&family=Noto+Serif+Thai:wght@600;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#FBF7F1;
-  --ink:#3E2E23; --ink2:#5A4636; --muted:#8A7563;
-  --sky:#F4EADC; --sky2:#E5D1B8; --skydeep:#A87B52;
-  --pink:#F8E7DC; --pink2:#EBCAB5; --pinkdeep:#B5754F;
+  --bg:#FFF6EC;
+  --ink:#3B2A1F; --ink2:#5A4232; --muted:#86705E;
+  --sky:#EEF2D9; --sky2:#C9D39A; --skydeep:#6E7E36;
+  --pink:#FCE1D1; --pink2:#F2B594; --pinkdeep:#C2602C;
   --glass:rgba(255,255,255,0.66); --line:rgba(62,46,35,0.08);
-  --grad:linear-gradient(120deg,#B98257 0%,#DDA882 100%);
+  --grad:linear-gradient(120deg,#C2602C 0%,#EE9D6B 100%);
   --ff-head:'Playfair Display','Noto Serif Thai',Georgia,serif;
   --ff-body:'Noto Sans Thai',sans-serif;
   --ff-key:'Bricolage Grotesque','Noto Sans Thai',system-ui,sans-serif;
@@ -34,10 +34,10 @@ body{
   background:var(--bg);color:var(--ink);font-family:var(--ff-body);overflow-x:hidden;
   word-break:keep-all;overflow-wrap:break-word;
   background-image:
-    radial-gradient(900px 600px at 105% 8%,rgba(235,202,181,0.38),transparent 60%),
-    radial-gradient(800px 600px at -10% 30%,rgba(236,221,201,0.55),transparent 60%),
-    radial-gradient(700px 500px at 100% 70%,rgba(236,221,201,0.4),transparent 60%),
-    radial-gradient(700px 500px at 0% 95%,rgba(235,202,181,0.32),transparent 60%);
+    radial-gradient(900px 600px at 105% 8%,rgba(242,181,148,0.45),transparent 60%),
+    radial-gradient(800px 600px at -10% 30%,rgba(201,211,154,0.45),transparent 60%),
+    radial-gradient(700px 500px at 100% 70%,rgba(244,216,138,0.35),transparent 60%),
+    radial-gradient(700px 500px at 0% 95%,rgba(242,181,148,0.4),transparent 60%);
 }
 ::-webkit-scrollbar{width:6px;}
 ::-webkit-scrollbar-thumb{background:linear-gradient(var(--skydeep),var(--pinkdeep));border-radius:6px;}
@@ -55,7 +55,7 @@ nav{position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:100;disp
 /* HERO — cream & latte macro-pad: tilted lid with screen, caramel hinge, extruded key deck (ANT / RESUME) */
 .hero{--cr0:#FFFBF5;--cr1:#F7EEE2;--cr2:#ECDDC9;--cr3:#DCC7AC;--cr4:#C9AF8F;--cr5:#B39573;--mocha:#4A382C;--mocha2:#3B2C22;--cocoa:#7A5C45;--caramel:#D9A877;--hx:#5A4232;
   position:relative;display:flex;flex-direction:column;align-items:center;gap:22px;padding:118px 6vw 80px;overflow:hidden;text-align:center;
-  background:radial-gradient(900px 520px at 50% 62%,rgba(236,221,201,0.75),transparent 70%),radial-gradient(700px 400px at 12% 10%,rgba(247,238,226,0.9),transparent 70%);}
+  background:radial-gradient(900px 520px at 50% 62%,rgba(246,205,179,0.85),transparent 70%),radial-gradient(700px 400px at 12% 10%,rgba(201,211,154,0.45),transparent 70%),radial-gradient(600px 400px at 92% 20%,rgba(244,216,138,0.4),transparent 70%);}
 #scene{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;}
 .hero-intro,.device-wrap,.hero-hint{position:relative;z-index:2;}
 .avail{display:inline-flex;align-items:center;gap:9px;font-size:0.78rem;font-weight:500;color:var(--hx);background:rgba(255,251,245,0.85);border:1px solid #fff;padding:6px 15px;border-radius:999px;box-shadow:0 6px 18px -10px rgba(120,90,60,0.4);}
@@ -118,13 +118,13 @@ nav{position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:100;disp
 .r1 .key{min-height:118px;}
 .r2 .key{min-height:96px;}
 .r2 .key b{font-size:clamp(1.5rem,3.4vw,2.4rem);}
-.k-cream{--c1:#FFFAF2;--c2:#F2E6D3;--c3:#DCC8AA;--c4:#C4AA86;--tx:#6B4F33;}
-.k-latte{--c1:#F6E8D6;--c2:#E7CFB0;--c3:#CFAF89;--c4:#B48F67;--tx:#5E4127;}
-.k-caramel{--c1:#F6DDC0;--c2:#E9BF91;--c3:#D09E6C;--c4:#B07F50;--tx:#5F3717;}
-.k-honey{--c1:#FBEFD0;--c2:#F0D9A0;--c3:#D8BB73;--c4:#BC9C52;--tx:#634B12;}
-.k-blush{--c1:#FAEAE2;--c2:#EDCDBE;--c3:#D6AE9A;--c4:#BA8E79;--tx:#6E3E2E;}
-.k-mocha{--c1:#EEDFD2;--c2:#DCC3AE;--c3:#C0A189;--c4:#A1806A;--tx:#4A3123;}
-.k-enter{flex:1.5;--c1:#9A7860;--c2:#7A5C45;--c3:#5E4433;--c4:#4A3426;--tx:#FFF6EA;flex-direction:row;align-items:center;gap:10px;}
+.k-cream{--c1:#FFFBF4;--c2:#F5E7D3;--c3:#DCC5A6;--c4:#C2A580;--tx:#3B2A1F;}
+.k-latte{--c1:#F2F5DF;--c2:#D6DFAA;--c3:#B8C27F;--c4:#98A35E;--tx:#3B2A1F;}
+.k-caramel{--c1:#F9CFA8;--c2:#EFA56C;--c3:#D8834A;--c4:#B86834;--tx:#3B2A1F;}
+.k-honey{--c1:#FCEFC6;--c2:#F4D88A;--c3:#DDBB5C;--c4:#BE9A3C;--tx:#3B2A1F;}
+.k-blush{--c1:#FDE5D8;--c2:#F5BFA2;--c3:#E09C7A;--c4:#C27B5A;--tx:#3B2A1F;}
+.k-mocha{--c1:#EDE2D3;--c2:#DCC4A6;--c3:#C2A47F;--c4:#A08460;--tx:#3B2A1F;}
+.k-enter{flex:1.5;--c1:#6A4C38;--c2:#4A3426;--c3:#3B2A1F;--c4:#24180F;--tx:#FFF6EA;flex-direction:row;align-items:center;gap:10px;}
 .k-enter b{font-family:var(--ff-body);font-size:1.8rem;font-weight:400;text-shadow:none;}
 .k-enter small{font-size:0.74rem;letter-spacing:0.1em;opacity:1;margin-left:auto;white-space:nowrap;}
 .hero-hint{font-size:0.8rem;color:#7D6656;margin-top:18px;}
@@ -321,6 +321,13 @@ footer p{font-size:0.75rem;color:var(--muted);}
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important;}
 }
+
+.hero-top{position:relative;z-index:2;width:min(1000px,100%);display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:44px;align-items:center;text-align:left}
+.hero-top .hero-intro{text-align:left}
+.hero-photo{position:relative;padding:8px;border-radius:28px;background:linear-gradient(160deg,#fff,rgba(255,255,255,.5));box-shadow:0 40px 80px -30px rgba(120,70,40,.55),inset 0 0 0 1px #fff}
+.hero-photo::before{content:'';position:absolute;inset:-2px;border-radius:inherit;padding:2px;background:var(--grad);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+.hero-photo img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center top;border-radius:22px;display:block}
+@media (max-width:860px){.hero-top{grid-template-columns:1fr;gap:26px;text-align:center}.hero-top .hero-intro{text-align:center}.hero-photo{max-width:340px;margin:0 auto;width:100%}}
 </style>
 </head>
 <body class="no-js">
@@ -342,11 +349,15 @@ footer p{font-size:0.75rem;color:var(--muted);}
   <span class="orb pk" style="width:120px;height:120px;top:16%;left:6%;"></span>
   <span class="orb bl" style="width:150px;height:150px;top:10%;right:4%;animation-delay:-4s;"></span>
 
+  <div class="hero-top">
+    <div class="hero-photo"><img src="assets/hero-darunee.jpg" alt="ดารุณี ปะโมนะตา"></div>
   <div class="hero-intro">
     <span class="avail"><span class="live"></span>สถานะ: พร้อมเริ่มงานทันที</span>
     <h1 class="hello">ดารุณี ปะโมนะตา<span class="en">Darunee Pamonata</span></h1>
     <p class="hello-role">Digital Marketing &amp; AI Specialist</p>
     <p class="hello-sub"><span class="nw">ประสบการณ์มากกว่า 5 ปี</span><span class="sep"> · </span><span class="nw">Performance Marketing</span><span class="sep"> · </span><span class="nw">AI-Powered Data Analysis</span></p>
+  </div>
+
   </div>
 
   <div class="device-wrap">
@@ -356,7 +367,6 @@ footer p{font-size:0.75rem;color:var(--muted);}
         <div class="screen" aria-live="polite">
           <div class="scr-top"><span>RESUME / DARUNEE PAMONATA</span><span class="st" id="scrState">TYPING</span></div>
           <div class="scr-body">
-            <img src="assets/hero-darunee.jpg" alt="ดารุณี ปะโมนะตา">
             <p class="typed"><span id="typed">Digital Marketing &amp; AI Specialist · ประสบการณ์มากกว่า 5 <span class="tail">ปี<i></i></span></span><span id="ghost" class="ghost" aria-hidden="true"></span></p>
           </div>
         </div>
@@ -725,7 +735,7 @@ document.querySelectorAll('.rv').forEach(el=>obs.observe(el));
   const blueL=new THREE.PointLight(0xFFE6CC,0.9,40);blueL.position.set(8,4,6);scene.add(blueL);
 
   const mat=(c)=>new THREE.MeshPhysicalMaterial({color:c,roughness:0.28,metalness:0.05,clearcoat:1,clearcoatRoughness:0.15,sheen:0});
-  const PINK=0xE2BC98, BLUE=0xCFA27A, PINK2=0xF0D9C2, BLUE2=0xE6CDB3, WHITE=0xF6EDE1;
+  const PINK=0xEFA56C, BLUE=0xC9D39A, PINK2=0xF5BFA2, BLUE2=0xF4D88A, WHITE=0xFFF6EC;
   const items=[
     {g:new THREE.TorusGeometry(1.15,0.42,48,120),m:mat(PINK),p:[5.4,2.6,-1],s:1},
     {g:new THREE.SphereGeometry(0.9,64,64),m:mat(BLUE),p:[-6.8,1.4,-3],s:1},
