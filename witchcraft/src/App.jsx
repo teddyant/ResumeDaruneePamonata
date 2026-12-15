@@ -13,16 +13,16 @@ export default function App() {
   useReveal();
   return (
     <>
-      <a className="skip" href="#work">ข้ามไปที่ผลงาน</a>
+      <a className="skip" href="#about">ข้ามไปที่ประวัติ</a>
       <Nav />
       <main>
         <Hero />
         <Typewriter />
-        <Work />
         <About />
-        <Experience />
         <Skills />
+        <Experience />
         <CareerPath />
+        <Work />
         <Contact />
       </main>
     </>

@@ -11,7 +11,7 @@ export default function About() {
           <figcaption>Digital Marketing · <span className="w">บริษัท</span> <span className="w">ซินด้า</span> <span className="w">(ประเทศไทย)</span> <span className="w">จำกัด</span></figcaption>
         </figure>
         <div className="about-t">
-          <p className="lbl rv left">Chapter II</p>
+          <p className="lbl rv left">Chapter I</p>
           <h2 className="h2 rv left">About Me <Sparkle /></h2>
           <p className="lead rv">A marketer who believes good decisions start with good data — <em>and a little bit of magic.</em></p>
           <Html as="p" className="rv" html={D.about[0]} />

@@ -71,7 +71,7 @@ export default function Work() {
   return (
     <section className="work" id="work">
       <div className="in">
-        <p className="lbl rv">Chapter I</p>
+        <p className="lbl rv">Chapter V</p>
         <h2 className="h2 rv"><Sparkle /> Featured Work <Sparkle /></h2>
         <Divider />
         <p className="sub rv"><span className="w">ผลงานจริง</span><wbr /><span className="w">ทั้งงานกิจกรรม</span> <span className="w">คอนเทนต์</span> <span className="w">เว็บไซต์</span> <span className="w">และเกม</span> — <span className="w">กดที่การ์ดเพื่อดูรายละเอียด</span></p>

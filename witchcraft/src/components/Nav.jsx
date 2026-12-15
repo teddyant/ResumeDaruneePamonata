@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Sparkle } from './Ornaments.jsx';
 
-const LINKS = [['top', 'Home'], ['work', 'Work'], ['skills', 'Skills'], ['about', 'About'], ['contact', 'Contact']];
+const LINKS = [['top', 'Home'], ['about', 'About'], ['skills', 'Skills'], ['experience', 'Experience'], ['work', 'Work'], ['contact', 'Contact']];
 
 export default function Nav() {
   const [open, setOpen] = useState(false);

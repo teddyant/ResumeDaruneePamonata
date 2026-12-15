@@ -6,7 +6,7 @@ export default function CareerPath() {
   return (
     <section className="path" id="path">
       <div className="in">
-        <p className="lbl rv">Chapter V</p>
+        <p className="lbl rv">Chapter IV</p>
         <h2 className="h2 rv"><Sparkle /> Career Path <Sparkle /></h2>
         <Divider />
         <Html as="p" className="sub rv" html={D.cpSub} />

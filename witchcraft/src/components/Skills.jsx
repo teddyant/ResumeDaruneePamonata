@@ -12,7 +12,7 @@ export default function Skills() {
   return (
     <section className="skills" id="skills">
       <div className="in">
-        <p className="lbl rv">Chapter IV</p>
+        <p className="lbl rv">Chapter II</p>
         <h2 className="h2 rv"><Sparkle /> Skills &amp; Tools <Sparkle /></h2>
         <Divider />
         <div className="sk">{D.skills.map((s, i) => (

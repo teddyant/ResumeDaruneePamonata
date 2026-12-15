@@ -22,7 +22,7 @@ export default function Hero() {
   }, []);
   return (
     <header className="hero" id="top" ref={ref}>
-      <div className="sky" aria-hidden="true"><i className="cl c1" /><i className="cl c2" /><i className="cl c3" /></div>
+      <div className="sky" aria-hidden="true"><i className="stars" /><i className="stars s2" /><i className="cl c1" /><i className="cl c2" /><i className="cl c3" /></div>
       <Lily className="lily l1" /><Lily className="lily l2" />
       <div className="stage" aria-label="ฉากสามมิติ: หนังสือเวทลอยอยู่กลางวงแหวนดาว">
         {gl && ready ? (
@@ -31,11 +31,15 @@ export default function Hero() {
       </div>
       <div className="in hero-in">
         <div className="hero-copy">
-          <h1 className="headline">Working through the night to bring <em>wise ideas</em> to light.</h1>
-          <p className="hello">Hello! I'm <b>Darunee Pamonata</b>, <span className="nw">a Digital Marketing</span> <span className="nw">&amp; AI Specialist.</span></p>
-          <p className="intro"><span className="w">ดารุณี</span> <span className="w">ปะโมนะตา</span> <span className="w">(แอ๊นท์)</span> · <span className="w">ใช้</span> AI <span className="w">วิเคราะห์ข้อมูล</span><wbr /><span className="w">และทำรายงานให้ผู้บริหาร</span> <span className="w">ประสบการณ์มากกว่า</span> 5 <span className="w">ปี</span></p>
+          <p className="status"><i /> <span className="w">สถานะ: พร้อมเริ่มงานทันที</span></p>
+          <h1 className="name">Darunee Pamonata</h1>
+          <p className="name-th"><span className="w">ดารุณี ปะโมนะตา</span> <span className="w">(แอ๊นท์)</span></p>
+          <p className="role"><span className="nw">Digital Marketing</span> <span className="nw"><em>&amp; AI Specialist</em></span></p>
+          <p className="intro"><span className="w">ประสบการณ์มากกว่า 5 ปี</span> · <span className="w">Performance Marketing</span> · <span className="w">AI-Powered Data Analysis</span></p>
+          <p className="intro"><span className="w">ปัจจุบัน:</span> <span className="w">Digital Marketing</span> · <span className="w">บริษัท ซินด้า (ประเทศไทย) จำกัด</span></p>
+          <p className="tagline">Working through the night to bring wise ideas to light.</p>
           <div className="cta">
-            <a className="btn" href="#work">Explore My Work <Sparkle /></a>
+            <a className="btn" href="#about">About Me <Sparkle /></a>
             <a className="btn o" href={D.PDF} target="_blank" rel="noopener">Resume (PDF)</a>
           </div>
           {gl && <p className="tip"><Sparkle /> <span className="w">แตะหนังสือเพื่อหมุน</span> · <span className="w">เลื่อนเมาส์เพื่อดูมุมต่างๆ</span></p>}
