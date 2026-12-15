@@ -33,9 +33,9 @@ function useCanvasTexture(draw, size = 512) {
 /* leather with a faint grain, and page edges with fine lines */
 function useBookTextures() {
   const leather = useCanvasTexture((g, n) => {
-    g.fillStyle = '#1F2754'; g.fillRect(0, 0, n, n);
+    g.fillStyle = '#8A3330'; g.fillRect(0, 0, n, n);
     for (let i = 0; i < 9000; i++) {
-      g.fillStyle = `rgba(${Math.random() < 0.5 ? '10,12,34' : '70,82,150'},${Math.random() * 0.12})`;
+      g.fillStyle = `rgba(${Math.random() < 0.5 ? '60,18,16' : '170,80,70'},${Math.random() * 0.12})`;
       g.fillRect(Math.random() * n, Math.random() * n, 2, 2);
     }
   });
@@ -135,7 +135,7 @@ function Armillary({ reduce, ...p }) {
           {ring(1, 0.03, [0, Math.PI / 2, 0], GOLD_DARK)}
           {ring(0.98, 0.07, [Math.PI / 2 + 0.41, 0, 0], GOLD_DARK)}
           {ring(0.72, 0.02, [Math.PI / 2, 0, 0])}
-          <mesh castShadow><sphereGeometry args={[0.24, 32, 32]} /><meshStandardMaterial color="#28306A" metalness={0.3} roughness={0.35} /></mesh>
+          <mesh castShadow><sphereGeometry args={[0.24, 32, 32]} /><meshStandardMaterial color="#8DB9DC" metalness={0.3} roughness={0.35} /></mesh>
         </group>
         <mesh><cylinderGeometry args={[0.02, 0.02, 2.5, 8]} /><meshStandardMaterial {...GOLD} /></mesh>
       </group>
@@ -237,13 +237,13 @@ export default function Scene({ active, reduce }) {
   return (
     <Canvas shadows dpr={[1, 1.75]} camera={{ position: [0, 0, 10], fov: 34 }} frameloop={active ? 'always' : 'never'}
       gl={{ antialias: true, alpha: true, powerPreference: 'high-performance' }}>
-      <hemisphereLight args={['#FFF6E6', '#A99CC8', 0.9]} />
+      <hemisphereLight args={['#FFF6E6', '#C9A98E', 0.9]} />
       <directionalLight position={[-4, 7, 6]} intensity={1.7} color="#FFF1DC" castShadow shadow-mapSize={[1024, 1024]} shadow-camera-left={-8} shadow-camera-right={8} shadow-camera-top={8} shadow-camera-bottom={-8} />
       <pointLight position={[3, 2, 4]} intensity={8} color="#FFD9A0" distance={12} />
       <Environment resolution={128} frames={1}>
         <Lightformer intensity={2.2} color="#FFF3DF" position={[0, 5, -6]} scale={[12, 4, 1]} />
         <Lightformer intensity={1.4} color="#FFE2B8" position={[-6, 1, 2]} rotation-y={Math.PI / 2} scale={[8, 3, 1]} />
-        <Lightformer intensity={1} color="#DCD3F4" position={[6, -1, 2]} rotation-y={-Math.PI / 2} scale={[8, 3, 1]} />
+        <Lightformer intensity={1} color="#CFE4F5" position={[6, -1, 2]} rotation-y={-Math.PI / 2} scale={[8, 3, 1]} />
         <Lightformer intensity={1.3} color="#FFEBCB" position={[0, 0, 9]} rotation-y={Math.PI} scale={[10, 8, 1]} />
       </Environment>
       <World reduce={reduce} />

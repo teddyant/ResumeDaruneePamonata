@@ -1,6 +1,6 @@
 import { D } from '../data.js';
 import Html from './Html.jsx';
-import { Divider, Sparkle } from './Ornaments.jsx';
+import { Divider, Sparkle, roman } from './Ornaments.jsx';
 
 const ICONS = [
   <g key="a"><path d="M24 6l3 10 10 3-10 3-3 10-3-10-10-3 10-3z" /><path d="M37 28l1.5 4.5L43 34l-4.5 1.5L37 40l-1.5-4.5L31 34l4.5-1.5z" /><path d="M11 30l1 3 3 1-3 1-1 3-1-3-3-1 3-1z" /></g>,
@@ -18,6 +18,7 @@ export default function Skills() {
         <Divider />
         <div className="sk">{D.skills.map((s, i) => (
           <div className="skc rv" key={s.title} style={{ '--d': `${i * 0.6}s` }}>
+            <span className="arc" aria-hidden="true">{roman(i + 1)}</span>
             <div className="orb" aria-hidden="true">
               <span className="glass"><svg viewBox="0 0 48 44" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">{ICONS[i]}</svg></span>
               <span className="stand" />

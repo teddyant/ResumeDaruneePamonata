@@ -7,7 +7,7 @@ export default function About() {
     <section className="about" id="about">
       <div className="in about-g">
         <figure className="arch rv">
-          <div className="arch-in"><img src="hero-darunee.jpg" alt="ดารุณี ปะโมนะตา" /></div>
+          <div className="arch-in"><span className="arc" aria-hidden="true">0</span><img src="hero-darunee.jpg" alt="ดารุณี ปะโมนะตา" /><span className="plate">Darunee Pamonata</span></div>
           <figcaption>Digital Marketing · <span className="w">บริษัท</span> <span className="w">ซินด้า</span> <span className="w">(ประเทศไทย)</span> <span className="w">จำกัด</span></figcaption>
         </figure>
         <div className="about-t">

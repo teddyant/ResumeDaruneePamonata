@@ -1,11 +1,11 @@
 import { useEffect, useRef, useState } from 'react';
 import { D } from '../data.js';
 import Html from './Html.jsx';
-import { Divider, Sparkle } from './Ornaments.jsx';
+import { Divider, Sparkle, roman } from './Ornaments.jsx';
 import { prefersReducedMotion } from '../hooks.js';
 
 /* a project card that behaves like a framed print: tilts toward the pointer and lifts off the page */
-function TiltCard({ w, wide, onOpen }) {
+function TiltCard({ w, i, wide, onOpen }) {
   const ref = useRef();
   const move = (e) => {
     if (prefersReducedMotion() || e.pointerType === 'touch') return;
@@ -20,8 +20,9 @@ function TiltCard({ w, wide, onOpen }) {
   return (
     <article className={'card rv' + (wide ? ' wide' : '') + (w.portrait ? ' portrait' : '')}>
       <div className="tilt" ref={ref} onPointerMove={move} onPointerLeave={leave}>
+        <span className="arc" aria-hidden="true">{roman(i + 1)}</span>
         <button className="frame-btn" onClick={() => onOpen(w)} aria-label={'ดูรายละเอียด ' + w.alt}>
-          <span className="cv"><img src={w.img} alt={w.alt} loading="lazy" decoding="async" /><Html className="no" html={w.n} /></span>
+          <span className="cv"><img src={w.img} alt={w.alt} loading="lazy" decoding="async" />{!/^\d+$/.test(w.n) && <Html className="no" html={w.n} />}</span>
         </button>
         <div className="cb">
           <Html className="kind" html={w.tag} />
@@ -79,7 +80,7 @@ export default function Work() {
         <h2 className="h2 rv"><Sparkle /> Featured Work <Sparkle /></h2>
         <Divider />
         <p className="sub rv"><span className="w">ผลงานจริง</span><wbr /><span className="w">ทั้งงานกิจกรรม</span> <span className="w">คอนเทนต์</span> <span className="w">เว็บไซต์</span> <span className="w">และเกม</span> — <span className="w">กดที่การ์ดเพื่อดูรายละเอียด</span></p>
-        <div className="grid">{D.works.map((w, i) => <TiltCard key={w.title} w={w} wide={i < 2} onOpen={setOpen} />)}</div>
+        <div className="grid">{D.works.map((w, i) => <TiltCard key={w.title} w={w} i={i} wide={i < 2} onOpen={setOpen} />)}</div>
       </div>
       {open && <Modal w={open} onClose={() => setOpen(null)} />}
     </section>

@@ -26,3 +26,6 @@ export const Lily = ({ className }) => (
     <path d="M120 96 C132 60 140 40 150 30" strokeWidth=".8" />
   </svg>
 );
+
+/* tarot-style roman numerals for card headers */
+export const roman = (n) => [['X', 10], ['IX', 9], ['V', 5], ['IV', 4], ['I', 1]].reduce((acc, [r, v]) => { while (n >= v) { acc += r; n -= v; } return acc; }, '');
