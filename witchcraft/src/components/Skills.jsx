@@ -1,4 +1,5 @@
 import { D } from '../data.js';
+import Html from './Html.jsx';
 import { Divider, Sparkle } from './Ornaments.jsx';
 
 const ICONS = [
@@ -21,8 +22,8 @@ export default function Skills() {
               <span className="glass"><svg viewBox="0 0 48 44" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">{ICONS[i]}</svg></span>
               <span className="stand" />
             </div>
-            <h3 dangerouslySetInnerHTML={{ __html: s.title }} />
-            <div className="chips">{s.chips.map((c) => <span className="chip" key={c} dangerouslySetInnerHTML={{ __html: c }} />)}</div>
+            <Html as="h3" html={s.title} />
+            <div className="chips">{s.chips.map((c) => <Html className="chip" key={c} html={c} />)}</div>
           </div>
         ))}</div>
       </div>
