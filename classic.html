@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>แอ๊นท์ — Darunee Pamonata</title>
+<meta name="description" content="ดารุณี ปะโมนะตา (แอ๊นท์) — Digital Marketing &amp; AI Specialist ประสบการณ์ 5+ ปี ด้าน Performance Marketing, AI-Powered Data Analysis, Influencer/KOL Management และ AI-Assisted Web Development">
+<meta property="og:title" content="ดารุณี ปะโมนะตา (แอ๊นท์) — Digital Marketing &amp; AI Specialist">
+<meta property="og:description" content="ประสบการณ์ 5+ ปี ด้าน Performance Marketing, AI-Powered Data Analysis และ AI-Assisted Web Development พร้อม Career Path และผลงานจริง">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="th_TH">
+<meta name="theme-color" content="#F4EADC">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,500&family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Space+Mono:wght@400;700&family=Noto+Sans+Thai:wght@300;400;500;600;700&family=Noto+Serif+Thai:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FFF6EC;
+  --ink:#3B2A1F; --ink2:#5A4232; --muted:#86705E;
+  --sky:#EEF2D9; --sky2:#C9D39A; --skydeep:#6E7E36;
+  --pink:#FCE1D1; --pink2:#F2B594; --pinkdeep:#C2602C;
+  --glass:rgba(255,255,255,0.66); --line:rgba(62,46,35,0.08);
+  --grad:linear-gradient(120deg,#C2602C 0%,#EE9D6B 100%);
+  --ff-head:'Playfair Display','Noto Serif Thai',Georgia,serif;
+  --ff-body:'Noto Sans Thai',sans-serif;
+  --ff-key:'Bricolage Grotesque','Noto Sans Thai',system-ui,sans-serif;
+  --ff-mono:'Space Mono',ui-monospace,Menlo,monospace;
+  --shadow:0 18px 50px -18px rgba(120,85,55,0.28);
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;overflow-x:hidden;}
+@supports (overflow:clip){html,body{overflow-x:clip;}}
+body{
+  background:var(--bg);color:var(--ink);font-family:var(--ff-body);overflow-x:hidden;
+  word-break:keep-all;overflow-wrap:break-word;
+  background-image:
+    radial-gradient(900px 600px at 105% 8%,rgba(242,181,148,0.45),transparent 60%),
+    radial-gradient(800px 600px at -10% 30%,rgba(201,211,154,0.45),transparent 60%),
+    radial-gradient(700px 500px at 100% 70%,rgba(244,216,138,0.35),transparent 60%),
+    radial-gradient(700px 500px at 0% 95%,rgba(242,181,148,0.4),transparent 60%);
+}
+::-webkit-scrollbar{width:6px;}
+::-webkit-scrollbar-thumb{background:linear-gradient(var(--skydeep),var(--pinkdeep));border-radius:6px;}
+a{color:inherit;}
+
+/* NAV — floating glass pill */
+nav{position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:100;display:flex;align-items:center;gap:28px;padding:9px 10px 9px 22px;background:rgba(255,255,255,0.72);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,0.9);border-radius:999px;box-shadow:0 10px 30px -12px rgba(120,85,55,0.3);width:max-content;max-width:calc(100% - 32px);}
+.nav-logo{font-family:var(--ff-head);font-weight:800;font-size:1.05rem;text-decoration:none;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;letter-spacing:0.04em;}
+.nav-links{display:flex;gap:2px;}
+.nav-links a{color:var(--ink2);font-size:0.8rem;font-weight:500;text-decoration:none;padding:7px 15px;border-radius:999px;transition:all .2s;}
+.nav-links a:hover{background:var(--sky);color:var(--ink);}
+.nav-cta{background:var(--ink)!important;color:#fff!important;}
+.nav-cta:hover{background:var(--pinkdeep)!important;}
+
+/* HERO — cream & latte macro-pad: tilted lid with screen, caramel hinge, extruded key deck (ANT / RESUME) */
+.hero{--cr0:#FFFBF5;--cr1:#F7EEE2;--cr2:#ECDDC9;--cr3:#DCC7AC;--cr4:#C9AF8F;--cr5:#B39573;--mocha:#4A382C;--mocha2:#3B2C22;--cocoa:#7A5C45;--caramel:#D9A877;--hx:#5A4232;
+  position:relative;display:flex;flex-direction:column;align-items:center;gap:22px;padding:118px 6vw 80px;overflow:hidden;text-align:center;
+  background:radial-gradient(900px 520px at 50% 62%,rgba(246,205,179,0.85),transparent 70%),radial-gradient(700px 400px at 12% 10%,rgba(201,211,154,0.45),transparent 70%),radial-gradient(600px 400px at 92% 20%,rgba(244,216,138,0.4),transparent 70%);}
+#scene{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;}
+.hero-intro,.device-wrap,.hero-hint{position:relative;z-index:2;}
+.avail{display:inline-flex;align-items:center;gap:9px;font-size:0.78rem;font-weight:500;color:var(--hx);background:rgba(255,251,245,0.85);border:1px solid #fff;padding:6px 15px;border-radius:999px;box-shadow:0 6px 18px -10px rgba(120,90,60,0.4);}
+.avail .live{width:8px;height:8px;border-radius:50%;background:#6BBF8E;box-shadow:0 0 0 4px rgba(107,191,142,0.22);animation:pulse 2.4s ease-in-out infinite;}
+@keyframes pulse{50%{box-shadow:0 0 0 7px rgba(107,191,142,0.08);}}
+.hello{font-family:var(--ff-head);font-size:clamp(2.2rem,5.4vw,3.9rem);font-weight:800;line-height:1.15;color:var(--hx);margin:14px 0 6px;animation:su .9s cubic-bezier(.16,1,.3,1) both;}
+.hello .en{display:block;font-family:var(--ff-head);font-style:italic;font-weight:500;font-size:0.38em;letter-spacing:0.02em;color:var(--cocoa);margin-top:6px;}
+.hello-role{font-size:0.86rem;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:#A87B52;margin-top:10px;animation:su .9s .08s cubic-bezier(.16,1,.3,1) both;}
+.hello-sub{font-size:0.98rem;color:#6E5A4A;line-height:1.7;margin-top:6px;animation:su .9s .12s cubic-bezier(.16,1,.3,1) both;}
+.nw{white-space:nowrap;display:inline-block;}
+
+.device-wrap{width:min(900px,100%);perspective:1400px;perspective-origin:50% 20%;margin-top:8px;animation:su 1s .18s cubic-bezier(.16,1,.3,1) both;}
+.device{position:relative;transform:rotateX(16deg);transform-origin:50% 60%;transition:transform .6s cubic-bezier(.16,1,.3,1);}
+.device::after{content:'';position:absolute;left:6%;right:6%;bottom:-46px;height:60px;border-radius:50%;background:radial-gradient(closest-side,rgba(110,80,50,0.38),transparent);filter:blur(6px);z-index:-1;}
+.case{position:relative;border-radius:34px;padding:20px;
+  background:linear-gradient(160deg,var(--cr0) 0%,var(--cr1) 35%,var(--cr2) 100%);
+  box-shadow:inset 0 2px 0 #fff,inset 0 -2px 0 rgba(150,115,80,0.25),
+    0 1px 0 var(--cr3),0 2px 0 var(--cr3),0 3px 0 var(--cr3),0 4px 0 var(--cr4),0 5px 0 var(--cr4),0 6px 0 var(--cr4),
+    0 7px 0 var(--cr4),0 8px 0 var(--cr5),0 9px 0 var(--cr5),0 10px 0 var(--cr5),0 11px 0 var(--cr5),0 12px 0 #A6866A,
+    0 40px 60px -24px rgba(110,80,50,0.55);}
+.lid{transform:perspective(1100px) rotateX(-14deg);transform-origin:50% 100%;margin:0 4%;}
+.screw{position:absolute;width:13px;height:13px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#E3D3BD 55%,#B39573);box-shadow:inset 0 -1px 1px rgba(80,50,20,0.25),0 1px 1px #fff;}
+.screw::after{content:'';position:absolute;left:3px;right:3px;top:50%;height:1.5px;margin-top:-.75px;background:#9A7B5E;transform:rotate(35deg);border-radius:1px;}
+.screw.tl{top:12px;left:12px}.screw.tr{top:12px;right:12px}.screw.bl{bottom:12px;left:12px}.screw.br{bottom:12px;right:12px}
+
+.screen{position:relative;border-radius:18px;padding:16px 22px 20px;min-height:136px;text-align:left;
+  background:radial-gradient(120% 150% at 50% -30%,#6A5141 0%,var(--mocha) 52%,var(--mocha2) 100%);
+  box-shadow:inset 0 4px 12px rgba(0,0,0,0.5),inset 0 0 0 2px rgba(255,255,255,0.05),0 1px 0 #fff,0 0 0 5px rgba(201,175,143,0.35);overflow:hidden;}
+.screen::after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,0.035) 0 1px,transparent 1px 3px),linear-gradient(115deg,rgba(255,255,255,0.1),transparent 42%);pointer-events:none;}
+.scr-top>span{white-space:nowrap;}
+.scr-top{display:flex;flex-wrap:wrap;row-gap:4px;justify-content:space-between;gap:12px;font-family:var(--ff-mono);font-size:0.66rem;letter-spacing:0.16em;text-transform:uppercase;color:#E9CDAF;}
+.scr-top .st{color:#F2B98A;display:inline-flex;align-items:center;gap:6px;}
+.scr-top .st::before{content:'';width:6px;height:6px;border-radius:50%;background:currentColor;box-shadow:0 0 8px currentColor;}
+.scr-body{display:flex;align-items:center;gap:16px;margin-top:16px;}
+.scr-body img{width:58px;height:58px;border-radius:50%;object-fit:cover;object-position:center 18%;flex-shrink:0;box-shadow:0 0 0 2px rgba(242,185,138,0.7),0 0 18px rgba(242,185,138,0.3);}
+.typed{font-family:var(--ff-mono),'Noto Sans Thai',sans-serif;text-wrap:pretty;word-break:normal;font-size:clamp(0.82rem,1.6vw,1rem);line-height:1.6;color:#FBF1E4;min-height:3.2em;text-shadow:0 0 10px rgba(242,185,138,0.35);}
+.ghost{color:transparent;text-shadow:none;}
+.tail{white-space:nowrap;}.tail i{display:inline-block;width:.5em;height:1.05em;margin-left:2px;margin-right:-.6em;vertical-align:-0.15em;background:#F2B98A;box-shadow:0 0 8px rgba(242,185,138,0.6);animation:blink 1s steps(1) infinite;}
+.caret{display:inline-block;width:.55em;height:1.05em;margin-left:2px;vertical-align:-0.15em;background:#F2B98A;animation:blink 1s steps(1) infinite;}
+@keyframes blink{50%{opacity:0;}}
+
+.hinge{position:relative;height:24px;margin:-6px auto -4px;width:32%;min-width:150px;border-radius:12px;z-index:3;
+  background:linear-gradient(180deg,rgba(255,255,255,0.55),transparent 45%,rgba(90,55,25,0.35)),repeating-linear-gradient(90deg,#E8C29A 0 5px,#C9966A 5px 7px,#F3DCC2 7px 9px);
+  box-shadow:0 4px 6px rgba(110,70,40,0.3);}
+
+.deck{display:flex;flex-direction:column;gap:14px;}
+.well{display:flex;gap:14px;padding:14px 14px 18px;border-radius:20px;background:linear-gradient(180deg,#E2D2BC,#EFE4D5);box-shadow:inset 0 4px 10px rgba(110,80,50,0.32),inset 0 -1px 0 #fff;}
+.key{--c1:#fff;--c2:#eee;--c3:#ccc;--c4:#aaa;--tx:#4E3626;
+  position:relative;flex:1;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;min-width:0;
+  padding:12px 14px 11px;border-radius:16px;text-decoration:none;color:var(--tx);cursor:pointer;
+  background:radial-gradient(130% 90% at 50% 0%,rgba(255,255,255,0.65),transparent 55%),linear-gradient(180deg,var(--c1),var(--c2));
+  box-shadow:inset 0 2px 0 rgba(255,255,255,0.9),inset 0 -3px 6px rgba(90,60,30,0.12),
+    0 2px 0 var(--c3),0 4px 0 var(--c3),0 6px 0 var(--c4),0 8px 0 var(--c4),0 10px 0 var(--c4),0 18px 18px -8px rgba(90,60,35,0.5);
+  transform:translateY(0);transition:transform .12s ease,box-shadow .12s ease,filter .2s;}
+.key:hover{filter:brightness(1.03);transform:translateY(-2px);}
+.key:active,.key.down{transform:translateY(8px);box-shadow:inset 0 2px 0 rgba(255,255,255,0.7),inset 0 -2px 4px rgba(90,60,30,0.12),0 1px 0 var(--c3),0 2px 0 var(--c4),0 6px 8px -4px rgba(90,60,35,0.45);}
+.key:focus-visible{outline:3px solid #C9966A;outline-offset:5px;}
+.key b{font-family:var(--ff-key);font-weight:800;line-height:1;font-size:clamp(1.8rem,4.4vw,3.1rem);text-shadow:0 1px 0 rgba(255,255,255,0.6);}
+.key small{font-size:0.62rem;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;opacity:.85;line-height:1.35;text-align:left;max-width:100%;white-space:nowrap;}
+.r1 .key{min-height:118px;}
+.r2 .key{min-height:96px;}
+.r2 .key b{font-size:clamp(1.5rem,3.4vw,2.4rem);}
+.k-cream{--c1:#FFFBF4;--c2:#F5E7D3;--c3:#DCC5A6;--c4:#C2A580;--tx:#3B2A1F;}
+.k-latte{--c1:#F2F5DF;--c2:#D6DFAA;--c3:#B8C27F;--c4:#98A35E;--tx:#3B2A1F;}
+.k-caramel{--c1:#F9CFA8;--c2:#EFA56C;--c3:#D8834A;--c4:#B86834;--tx:#3B2A1F;}
+.k-honey{--c1:#FCEFC6;--c2:#F4D88A;--c3:#DDBB5C;--c4:#BE9A3C;--tx:#3B2A1F;}
+.k-blush{--c1:#FDE5D8;--c2:#F5BFA2;--c3:#E09C7A;--c4:#C27B5A;--tx:#3B2A1F;}
+.k-mocha{--c1:#EDE2D3;--c2:#DCC4A6;--c3:#C2A47F;--c4:#A08460;--tx:#3B2A1F;}
+.k-enter{flex:1.5;--c1:#6A4C38;--c2:#4A3426;--c3:#3B2A1F;--c4:#24180F;--tx:#FFF6EA;flex-direction:row;align-items:center;gap:10px;}
+.k-enter b{font-family:var(--ff-body);font-size:1.8rem;font-weight:400;text-shadow:none;}
+.k-enter small{font-size:0.74rem;letter-spacing:0.1em;opacity:1;margin-left:auto;white-space:nowrap;}
+.hero-hint{font-size:0.8rem;color:#7D6656;margin-top:18px;}
+.hero-hint kbd{font-family:var(--ff-mono);font-size:0.72rem;background:#FFFBF5;border:1px solid #E2D2BC;border-bottom-width:3px;border-radius:6px;padding:1px 6px;color:#5A4232;}
+.key small .sm{display:none;}
+@media (max-width:900px){.well.r2{flex-wrap:wrap;row-gap:18px;}.r2 .key{flex:1 1 0;}.r2 .k-enter{flex:1 1 100%;min-height:64px;}}
+@media (max-width:900px){.r2 .key small .lg{display:none;}.r2 .key small .sm{display:inline;}.r2 .key{align-items:center;}.r2 .key small{text-align:center;letter-spacing:0.02em;}.r2 .k-enter{align-items:center;}}
+@media (max-width:720px){.well.r2{gap:16px 6px;}.r2 .key{padding:9px 3px 8px;}.r2 .k-enter{padding:9px 14px;}}
+@media (max-width:380px){.r2 .key small{font-size:0.46rem;letter-spacing:0;}}
+@media (max-width:720px){
+  .hero{padding:96px 16px 56px;gap:16px;}
+  .hello-sub .sep,.contact-sub .sep{display:none;}.hello-sub .nw,.contact-sub .nw{display:block;}
+  .device{transform:rotateX(10deg);}
+  .lid{transform:perspective(900px) rotateX(-8deg);margin:0 2%;}
+  .case{padding:12px;border-radius:24px;}
+  .screw{width:9px;height:9px;}.screw.tl{top:7px;left:7px}.screw.tr{top:7px;right:7px}.screw.bl{bottom:7px;left:7px}.screw.br{bottom:7px;right:7px}
+  .screen{padding:12px 14px 14px;border-radius:14px;min-height:0;}
+  .scr-top{font-size:0.56rem;letter-spacing:0.1em;}
+  .scr-body{gap:12px;margin-top:10px;}
+  .scr-body img{width:42px;height:42px;}
+  .typed{font-size:0.78rem;min-height:4.8em;}
+  .hinge{height:16px;}
+  .deck{gap:10px;}
+  .well{gap:9px;padding:10px 10px 14px;border-radius:16px;}
+  .r2 .key{flex:1 1 0;}
+  .r2 .k-enter{flex:1 1 100%;}
+  .key{padding:9px 10px 8px;border-radius:12px;}
+  .r1 .key{min-height:92px;}
+  .r2 .key{min-height:72px;}
+  .key small{font-size:0.54rem;letter-spacing:0.02em;}
+  .hero-hint{display:none;}
+}
+@keyframes su{from{opacity:0;transform:translateY(24px);}to{opacity:1;transform:none;}}
+@keyframes bob{0%,100%{transform:translateY(0);}50%{transform:translateY(-10px);}}
+
+/* CSS 3D fallback orbs (also used as accents) */
+.orb{position:absolute;border-radius:50%;pointer-events:none;z-index:0;}
+.orb.pk{background:radial-gradient(circle at 32% 28%,#fff 0%,#F6E1CF 22%,#E2BC98 62%,#C08E64 100%);box-shadow:inset -10px -14px 30px rgba(140,90,50,0.25),0 30px 50px -20px rgba(181,117,79,0.5);}
+.orb.bl{background:radial-gradient(circle at 32% 28%,#fff 0%,#FBF1E4 22%,#E8D3B8 62%,#C9AE8C 100%);box-shadow:inset -10px -14px 30px rgba(120,90,60,0.25),0 30px 50px -20px rgba(168,123,82,0.5);}
+.no-webgl #scene{display:none;}
+.hero .orb{display:none;}
+.no-webgl .hero .orb{display:block;animation:bob 7s ease-in-out infinite;}
+
+/* SECTIONS */
+section.sec{position:relative;padding:96px 6vw;}
+.sec-head{display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin-bottom:48px;}
+.sec-lbl{display:inline-flex;align-items:center;gap:10px;font-size:0.7rem;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--pinkdeep);}
+.sec-lbl::before{content:'';width:26px;height:2px;border-radius:2px;background:var(--grad);}
+.sec-title{font-family:var(--ff-head);font-size:clamp(1.8rem,3.4vw,2.8rem);font-weight:800;line-height:1.2;color:var(--ink);}
+.sec-title em{font-style:italic;font-weight:500;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;}
+.glass{background:var(--glass);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,0.95);border-radius:28px;box-shadow:var(--shadow);}
+
+/* ABOUT */
+.about-grid{display:grid;grid-template-columns:1.05fr 0.95fr;gap:36px;align-items:start;}
+.about-card{padding:40px;}
+.about-p{font-size:0.95rem;line-height:1.9;color:var(--ink2);margin-bottom:14px;}
+.edu{display:flex;flex-direction:column;gap:8px;margin-top:22px;padding-top:20px;border-top:1px dashed var(--sky2);}
+.edu span{font-size:0.88rem;color:var(--muted);}
+.edu strong{color:var(--ink);font-weight:600;}
+.sgroups{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+.sg{padding:22px;}
+.sg-h{display:flex;align-items:center;gap:10px;font-size:0.82rem;font-weight:700;color:var(--ink);margin-bottom:14px;}
+.sg-ic{width:34px;height:34px;border-radius:12px;display:grid;place-items:center;font-size:1rem;background:linear-gradient(140deg,var(--sky),var(--pink));box-shadow:inset 0 0 0 1px #fff;}
+.chips{display:flex;flex-wrap:wrap;gap:6px;}
+.chip{white-space:nowrap;font-size:0.72rem;font-weight:500;padding:5px 11px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--ink2);}
+.chip.hi{background:var(--sky);border-color:var(--sky2);color:#7A5434;}
+.chip.pk{background:var(--pink);border-color:var(--pink2);color:#8E4A2E;}
+
+/* EXPERIENCE */
+.exp-list{position:relative;display:flex;flex-direction:column;gap:22px;padding-left:34px;}
+.exp-list::before{content:'';position:absolute;left:9px;top:12px;bottom:12px;width:2px;border-radius:2px;background:linear-gradient(var(--skydeep),var(--pinkdeep));opacity:.45;}
+.exp-item{position:relative;padding:32px 36px;}
+.exp-item::before{content:'';position:absolute;left:-32px;top:38px;width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,var(--pink2) 45%,var(--pinkdeep));box-shadow:0 0 0 5px rgba(255,255,255,0.9),0 6px 14px rgba(181,117,79,0.4);}
+.exp-item.now{background:linear-gradient(135deg,rgba(255,255,255,0.88),rgba(248,231,220,0.8) 55%,rgba(244,234,220,0.85));}
+.exp-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap;margin-bottom:18px;}
+.exp-co{font-size:0.82rem;font-weight:600;color:var(--skydeep);margin-bottom:6px;}
+.exp-role{font-family:var(--ff-head);font-size:1.6rem;font-weight:800;color:var(--ink);line-height:1.2;}
+.exp-date{font-size:0.74rem;font-weight:600;color:var(--ink2);background:#fff;border:1px solid var(--line);padding:6px 14px;border-radius:999px;white-space:nowrap;}
+.exp-item.now .exp-date{background:var(--ink);color:#fff;border-color:var(--ink);}
+.dts{list-style:none;display:flex;flex-direction:column;gap:10px;}
+.dts li{position:relative;padding-left:22px;font-size:0.9rem;color:var(--ink2);line-height:1.75;}
+.dts li::before{content:'';position:absolute;left:2px;top:0.72em;width:8px;height:8px;border-radius:3px;transform:rotate(45deg);background:linear-gradient(135deg,var(--skydeep),var(--pinkdeep));opacity:.75;}
+.dts b{font-weight:600;color:var(--ink);}
+
+/* CAREER PATH */
+.path-wrap{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center;}
+.path-diagram{width:100%;max-width:560px;min-width:0;margin:0 auto;padding:30px 24px;}
+.path-wrap>*,.about-grid>*,.exp-list>*{min-width:0;}
+.path-row{position:relative;display:grid;justify-content:center;align-items:stretch;}
+.path-row.one{grid-template-columns:minmax(0,360px);}
+.path-row.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:clamp(14px,5vw,34px);}
+.path-box{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px 12px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:76px;min-width:0;transition:transform .25s,box-shadow .25s;box-shadow:0 8px 20px -14px rgba(120,85,55,0.5);}
+.path-box:hover{transform:translateY(-3px);box-shadow:0 16px 30px -16px rgba(120,85,55,0.6);}
+.path-box.now{background:linear-gradient(135deg,#C9976B,#E3B996);border:none;}
+.path-box.top{background:var(--ink);border:none;}
+.path-tag{font-size:0.6rem;font-weight:700;letter-spacing:0.04em;text-transform:uppercase;color:var(--pinkdeep);margin-bottom:5px;}
+.path-box.now .path-tag,.path-box.top .path-tag{color:#fff;opacity:.85;}
+.path-role{font-family:var(--ff-head);font-size:clamp(0.72rem,2.6vw,0.95rem);font-weight:800;color:var(--ink);line-height:1.32;}
+.path-box.now .path-role,.path-box.top .path-role{color:#fff;}
+.path-sub{font-size:0.62rem;font-weight:500;color:var(--muted);margin-top:5px;}
+.path-box.now .path-sub,.path-box.top .path-sub{color:rgba(255,255,255,0.85);}
+.path-row.two .lat{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);color:var(--pinkdeep);font-size:0.9rem;font-weight:700;background:#fff;width:26px;height:26px;border-radius:50%;border:1px solid var(--pink2);display:flex;align-items:center;justify-content:center;z-index:2;}
+.path-link{position:relative;height:30px;width:100%;}
+.path-link .vline{position:absolute;width:2px;background:var(--sky2);}
+.path-link .hline{position:absolute;height:2px;background:var(--sky2);}
+.path-link .arrow::before{content:'';position:absolute;top:-1px;left:50%;transform:translate(-50%,-100%);border-left:5px solid transparent;border-right:5px solid transparent;border-bottom:7px solid var(--sky2);}
+.path-link.merge .vl{left:25%;top:50%;height:50%;}
+.path-link.merge .vr{left:75%;top:50%;height:50%;}
+.path-link.merge .hline{left:25%;right:25%;top:50%;}
+.path-link.merge .vc{left:50%;top:0;height:50%;}
+.path-link.straight .vl{left:25%;top:0;height:100%;}
+.path-link.straight .vr{left:75%;top:0;height:100%;}
+.path-link.split .vc{left:50%;top:50%;height:50%;}
+.path-link.split .hline{left:25%;right:25%;top:50%;}
+.path-link.split .vl{left:25%;top:0;height:50%;}
+.path-link.split .vr{left:75%;top:0;height:50%;}
+.path-note{font-size:0.92rem;color:var(--ink2);line-height:1.95;padding:32px;}
+.path-note strong{color:var(--ink);font-weight:600;}
+.path-note .ic{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:14px;background:linear-gradient(140deg,var(--sky),var(--pink));font-size:1.1rem;margin-bottom:14px;box-shadow:inset 0 0 0 1px #fff;}
+
+/* PORTFOLIO */
+.port-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:22px;}
+.pcard{grid-column:span 4;display:flex;flex-direction:column;background:rgba(255,255,255,0.8);border:1px solid #fff;border-radius:24px;overflow:hidden;box-shadow:var(--shadow);transition:transform .35s cubic-bezier(.34,1.4,.64,1),box-shadow .35s;}
+.pcard:hover{transform:translateY(-8px);box-shadow:0 30px 60px -24px rgba(120,85,55,0.45);}
+.pcard.wide{grid-column:span 6;}
+.pcard.full{grid-column:span 12;}
+.pimg-w{position:relative;overflow:hidden;background:linear-gradient(140deg,var(--sky),var(--pink));}
+.pimg{width:100%;display:block;aspect-ratio:16/10;object-fit:cover;object-position:top center;transition:transform .6s;}
+.pcard.tall .pimg{aspect-ratio:4/5;}
+.pcard.full{display:grid;grid-template-columns:1.1fr 0.9fr;align-items:center;}
+.pcard.full .pimg{aspect-ratio:auto;object-fit:contain;}
+.pcard.full .pbody{padding:36px;}
+.pcard.full .ptitle{font-size:1.4rem;}
+.pphoto{margin-top:18px;}
+.pphoto img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover;border-radius:16px;box-shadow:0 12px 30px -16px rgba(120,85,55,0.45);}
+.pphoto figcaption{margin-top:8px;font-size:.78rem;color:var(--muted);}
+.pcard.full.portrait{grid-template-columns:minmax(0,0.75fr) minmax(0,1.25fr);}
+.pcard.full.portrait .pimg{aspect-ratio:3/4;object-fit:cover;object-position:center top;}
+@media (max-width:720px){.pcard.full{display:flex;}.pcard.full .pbody{padding:20px 22px 22px;}}
+.pcard:hover .pimg{transform:scale(1.04);}
+.pnum{position:absolute;top:14px;left:14px;font-family:var(--ff-head);font-weight:800;font-size:0.8rem;background:rgba(255,255,255,0.88);color:var(--ink);padding:5px 11px;border-radius:999px;}
+.pbody{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1;}
+.pbadge{white-space:nowrap;align-self:flex-start;font-size:0.62rem;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;padding:4px 11px;border-radius:999px;margin-bottom:10px;}
+.bb{background:var(--sky);color:#7A5434;}
+.bg{background:var(--pink);color:#8E4A2E;}
+.ptitle{font-size:1.02rem;font-weight:700;color:var(--ink);margin-bottom:6px;}
+.pdesc{font-size:0.82rem;color:var(--muted);line-height:1.7;margin-bottom:12px;}
+.pmetric{font-size:0.82rem;font-weight:600;color:var(--pinkdeep);margin-bottom:12px;}
+.plinks{margin-top:auto;display:flex;gap:8px;flex-wrap:wrap;}
+.plink{white-space:nowrap;display:inline-flex;align-items:center;gap:6px;font-size:0.74rem;font-weight:600;color:var(--ink);background:#fff;padding:7px 14px;border-radius:999px;text-decoration:none;border:1px solid var(--line);transition:all .2s;}
+.plink:hover{background:var(--ink);color:#fff;border-color:var(--ink);}
+
+.sec-title,.exp-role,.ptitle,.contact-h,.hello,.path-role,.contact-sub,.pdesc{text-wrap:balance;}
+@media (max-width:380px){.key small{font-size:0.5rem;letter-spacing:0;}}
+@media (max-width:420px){.sec-title{font-size:1.5rem;}.path-diagram{padding:22px 14px;}.path-row.two{column-gap:16px;}.path-box{padding:12px 8px;}.path-role{font-size:0.78rem;}}
+.exp-item,#about,#skills,#edu,#path,#port,#contact{scroll-margin-top:84px;}
+/* CONTACT */
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:0.86rem;padding:13px 24px;border-radius:999px;text-decoration:none;transition:all .25s;}
+.btn-main{background:var(--ink);color:#fff;box-shadow:0 12px 26px -12px rgba(62,46,35,0.6);}
+.btn-main:hover{background:var(--pinkdeep);transform:translateY(-2px);}
+.contact{position:relative;overflow:hidden;text-align:center;padding:72px 6vw;background:linear-gradient(135deg,#F4E8D8 0%,#FFFFFF 50%,#F6E2D4 100%);border-radius:36px;border:1px solid #fff;box-shadow:var(--shadow);}
+.contact .orb{opacity:.9;}
+.contact-in{position:relative;z-index:2;}
+.contact-h{font-family:var(--ff-head);font-size:clamp(1.8rem,4vw,3rem);font-weight:800;color:var(--ink);line-height:1.3;margin:14px 0 14px;}
+.contact-h em{font-style:italic;font-weight:500;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;}
+.contact-sub{font-size:0.95rem;color:var(--ink2);line-height:1.85;margin-bottom:34px;}
+.crow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:12px;max-width:1080px;margin:0 auto 30px;}
+@media (min-width:1100px){.crow{grid-template-columns:1fr 1.5fr 1fr 1.2fr;}}
+.ccard{background:rgba(255,255,255,0.8);border:1px solid #fff;border-radius:20px;padding:18px 14px;text-decoration:none;transition:all .22s;box-shadow:0 10px 24px -16px rgba(120,85,55,0.5);}
+.ccard:hover{transform:translateY(-4px);background:#fff;}
+.cicon{font-size:1.3rem;display:block;margin-bottom:6px;}
+.clbl{font-size:0.66rem;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:3px;}
+.cval{font-size:0.82rem;color:var(--ink);display:block;font-weight:600;white-space:nowrap;}
+
+footer{padding:30px 6vw 40px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;}
+footer p{font-size:0.75rem;color:var(--muted);}
+
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease;}
+.rv.in{opacity:1;transform:none;}
+.no-js .rv{opacity:1;transform:none;}
+
+@media (max-width:1024px){
+  .about-grid,.path-wrap{grid-template-columns:1fr;}
+  .pcard,.pcard.wide{grid-column:span 6;}
+}
+@media (max-width:720px){
+  nav{gap:10px;padding:8px 8px 8px 18px;}
+  .nav-links a:not(.nav-cta){display:none;}
+  section.sec{padding:64px 16px;}
+  .about-card,.sg,.exp-item,.path-note{padding:24px 20px;}
+  .sgroups{grid-template-columns:1fr;}
+  .exp-list{padding-left:24px;}
+  .exp-list::before{left:5px;}
+  .exp-item::before{left:-26px;}
+  .exp-role{font-size:1.3rem;}
+  .pcard,.pcard.wide,.pcard.full{grid-column:span 12;}
+  .contact{padding:48px 18px;border-radius:26px;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+}
+
+.hero-top{position:relative;z-index:2;width:min(1000px,100%);display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:44px;align-items:center;text-align:left}
+.hero-top .hero-intro{text-align:left}
+.hero-photo{position:relative;padding:8px;border-radius:28px;background:linear-gradient(160deg,#fff,rgba(255,255,255,.5));box-shadow:0 40px 80px -30px rgba(120,70,40,.55),inset 0 0 0 1px #fff}
+.hero-photo::before{content:'';position:absolute;inset:-2px;border-radius:inherit;padding:2px;background:var(--grad);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+.hero-photo img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center top;border-radius:22px;display:block}
+@media (max-width:860px){.hero-top{grid-template-columns:1fr;gap:26px;text-align:center}.hero-top .hero-intro{text-align:center}.hero-photo{max-width:340px;margin:0 auto;width:100%}}
+.w{white-space:nowrap}
+@media (max-width:400px){.contact-h{font-size:1.38rem}}
+.why-list{margin:8px 0 0;padding-left:1.2em;display:grid;gap:4px;text-align:left}
+.why-list li::marker{color:var(--gold,#b08d57)}
+</style>
+</head>
+<body class="no-js">
+
+<nav>
+  <a href="#top" class="nav-logo">ANT ✦</a>
+  <div class="nav-links">
+    <a href="#about"><span class="w">เกี่ยวกับ</span></a>
+    <a href="#exp"><span class="w">ประสบการณ์</span></a>
+    <a href="#path"><span class="w">เส้นทางอาชีพ</span></a>
+    <a href="#port"><span class="w">ผลงาน</span></a>
+    <a href="#contact" class="nav-cta"><span class="w">ติดต่อ</span></a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <span class="orb pk" style="width:120px;height:120px;top:16%;left:6%;"></span>
+  <span class="orb bl" style="width:150px;height:150px;top:10%;right:4%;animation-delay:-4s;"></span>
+
+  <div class="hero-top">
+    <div class="hero-photo"><img src="assets/hero-darunee.jpg" alt="ดารุณี ปะโมนะตา"></div>
+  <div class="hero-intro">
+    <span class="avail"><span class="live"></span><span class="w">สถานะ:</span> <span class="w">พร้อมเริ่มงานทันที</span></span>
+    <h1 class="hello"><span class="w">ดารุณี</span> <span class="w">ปะโมนะตา</span><span class="en">Darunee Pamonata</span></h1>
+    <p class="hello-role">Digital Marketing &amp; AI Specialist</p>
+    <p class="hello-sub"><span class="nw"><span class="w">ประสบการณ์มากกว่า</span> <span class="w">5 ปี</span></span><span class="sep"> · </span><span class="nw">Performance Marketing</span><span class="sep"> · </span><span class="nw">AI-Powered Data Analysis</span></p>
+  </div>
+
+  </div>
+
+  <div class="device-wrap">
+    <div class="device" id="device">
+      <div class="case lid">
+        <span class="screw tl"></span><span class="screw tr"></span><span class="screw bl"></span><span class="screw br"></span>
+        <div class="screen" aria-live="polite">
+          <div class="scr-top"><span>RESUME / DARUNEE PAMONATA</span><span class="st" id="scrState">TYPING</span></div>
+          <div class="scr-body">
+            <p class="typed"><span id="typed">Digital Marketing &amp; AI Specialist · <span class="w">ประสบการณ์มากกว่า</span> 5 <span class="tail"><span class="w">ปี</span><i></i></span></span><span id="ghost" class="ghost" aria-hidden="true"></span></p>
+          </div>
+        </div>
+      </div>
+      <div class="hinge" aria-hidden="true"></div>
+      <div class="case deck">
+        <span class="screw tl"></span><span class="screw tr"></span><span class="screw bl"></span><span class="screw br"></span>
+        <div class="well r1">
+          <a class="key k-cream" href="#about" data-k="a" data-say="ข้อมูลโดยย่อ: ผู้เชี่ยวชาญด้าน Digital Marketing ที่ใช้ AI ในการวิเคราะห์ข้อมูลและจัดทำรายงานเพื่อการตัดสินใจของผู้บริหาร"><b>A</b><small>Profile</small></a>
+          <a class="key k-caramel" href="#now" data-k="n" data-say="ตำแหน่งปัจจุบัน: Digital Marketing บริษัท ซินด้า (ประเทศไทย) จำกัด (ก.ค. 2569 – ปัจจุบัน)"><b>N</b><small>Position</small></a>
+          <a class="key k-latte" href="#skills" data-k="t" data-say="เครื่องมือและทักษะ: Facebook / TikTok / Google Ads, Google Apps Script, SEO / GEO, LINE OA, Claude, ChatGPT, Codex"><b>T</b><small>Skills</small></a>
+        </div>
+        <div class="well r2">
+          <a class="key k-honey" href="Darunee_Pamonata_Resume.pdf" download data-k="r" data-say="ดาวน์โหลดเรซูเม่ฉบับเต็ม (PDF, 3 หน้า)"><b>R</b><small><span class="lg">Resume</span><span class="sm">CV</span></small></a>
+          <a class="key k-blush" href="#history" data-k="e" data-say="ประวัติการทำงานก่อนหน้า: บริษัท อินสไปเรชั่น ดีไซน์ (2568–2569) · Bananas Investment / บริษัท ภกรณ์ คอร์ป (2563–2568)"><b>E</b><small><span class="lg">Past Roles</span><span class="sm">Jobs</span></small></a>
+          <a class="key k-mocha" href="#port" data-k="s" data-say="ผลงานที่คัดสรร: Investor Relations, TikTok Content, Landing Page และระบบที่พัฒนาด้วย AI"><b>S</b><small><span class="lg">Portfolio</span><span class="sm">Works</span></small></a>
+          <a class="key k-cream" href="#path" data-k="u" data-say="เป้าหมายสายอาชีพ: Marketing Data Analytics"><b>U</b><small><span class="lg">Career Path</span><span class="sm">Path</span></small></a>
+          <a class="key k-latte" href="https://teddyant.github.io/PortfoliobyDARUNEEPAMONATA/" target="_blank" rel="noopener" data-k="m" data-say="พอร์ตโฟลิโอ AI: ระบบที่พัฒนาด้วย AI 9 ระบบ เช่น Marketing Hub, Product Hub, Sales Dashboard (เปิดในแท็บใหม่)"><b>M</b><small><span class="lg">AI Works</span><span class="sm">AI</span></small></a>
+          <a class="key k-caramel" href="#top" role="button" data-stay="1" data-k="e2" data-say="AI × Marketing · 5+ ปี · AI Data Reporting · Executive Dashboard · 9 AI Systems · SEO / GEO"><b>E</b><small><span class="lg">Highlights</span><span class="sm">Stats</span></small></a>
+          <a class="key k-enter" href="#contact" data-k="enter" data-say="ช่องทางการติดต่อทั้งหมด: โทรศัพท์ · LINE · LinkedIn · ดาวน์โหลดเรซูเม่"><b>↵</b><small>CONTACT</small></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <p class="hero-hint"><span class="w">เลือกหัวข้อ</span><wbr><span class="w">จากแป้นด้านบน</span> <span class="w">หรือกด</span> <kbd>A</kbd> <kbd>N</kbd> <kbd>T</kbd> <kbd>R</kbd> <kbd>E</kbd> <kbd>S</kbd> <kbd>U</kbd> <kbd>M</kbd> <kbd>↵</kbd> <span class="w">บนแป้นพิมพ์</span></p>
+</header>
+
+<!-- ABOUT -->
+<section class="sec" id="about">
+  <div class="sec-head rv">
+    <span class="sec-lbl"><span class="w">เกี่ยวกับ</span></span>
+    <h2 class="sec-title"><span class="nw">Digital Marketing</span> <span class="nw">&amp; AI Specialist</span><br><em><span class="w">ประสบการณ์จริง</span> 5 <span class="w">ปี</span></em></h2>
+  </div>
+  <div class="about-grid">
+    <div class="glass about-card rv">
+      <p class="about-p"><span class="w">ประยุกต์ใช้</span> AI (Claude <span class="w">และ</span> Google Apps Script) <span class="w">เพื่อดึง</span> <span class="w">วิเคราะห์</span> <span class="w">และจัดการข้อมูล</span> Engagement <span class="w">และยอดขายแบบอัตโนมัติ</span> <span class="w">พร้อมจัดทำ</span> Dashboard <span class="w">เพื่อสนับสนุนการตัดสินใจ</span><wbr><span class="w">ของผู้บริหาร</span></p>
+      <p class="about-p"><span class="w">มีประสบการณ์ด้านการวางแผน</span><wbr><span class="w">และดูแลการตลาดออนไลน์</span> <span class="w">ครอบคลุม</span> Content Marketing, SEO, Social Media (Facebook, Line OA, TikTok <span class="w">และ</span> YouTube), <span class="w">โฆษณาออนไลน์,</span> KOL/Influencer Marketing, WordPress, Landing Page <span class="w">และ</span> AI-Assisted Web Development <span class="w">รวมถึงการประสานงานโครงการ</span><wbr><span class="w">และการพัฒนาธุรกิจ</span> <span class="w">เพื่อสนับสนุนการเติบโต</span><wbr><span class="w">ขององค์กร</span></p>
+      <div class="edu" id="edu">
+        <span>🎓 <strong><span class="w">วิศวกรรมสำรวจ</span></strong> <span class="w">ม.กรุงเทพธนบุรี</span> · <span class="w">จบ</span> 2563</span>
+        <span><strong><span class="w">ฝึกงาน:</span></strong> <span class="w">กรมชลประทาน</span> <span class="w">จ.ชลบุรี</span> 4 <span class="w">เดือน</span></span>
+        <span><strong>Part-time:</strong> THREE BEAR PASTRY</span>
+      </div>
+    </div>
+    <div class="sgroups" id="skills">
+      <div class="glass sg rv"><div class="sg-h"><span class="sg-ic">🤖</span>AI Tools &amp; Workflow</div>
+        <div class="chips"><span class="chip hi">Claude</span><span class="chip hi">ChatGPT</span><span class="chip hi">Gemini</span><span class="chip hi">NotebookLM</span><span class="chip hi">Notion AI</span><span class="chip hi">Codex</span><span class="chip hi">GitHub</span><span class="chip hi">Vercel</span></div></div>
+      <div class="glass sg rv d1"><div class="sg-h"><span class="sg-ic">📊</span>Data Analysis</div>
+        <div class="chips"><span class="chip pk">Google Apps Script</span><span class="chip pk">Data Dashboard</span><span class="chip pk">Data Visualization</span><span class="chip">Sales Report</span></div></div>
+      <div class="glass sg rv"><div class="sg-h"><span class="sg-ic">📣</span>Performance Marketing</div>
+        <div class="chips"><span class="chip">Facebook Ads</span><span class="chip">TikTok Ads</span><span class="chip">ROAS Tracking</span><span class="chip">SEO / GEO Blog</span><span class="chip">LINE OA</span><span class="chip">Content Plan</span></div></div>
+      <div class="glass sg rv d1"><div class="sg-h"><span class="sg-ic">💼</span>Marketing Ops</div>
+        <div class="chips"><span class="chip">Influencer / KOL</span><span class="chip">IR / PR</span><span class="chip">Event &amp; In-store</span><span class="chip">Production</span><span class="chip">Google Workspace</span><span class="chip">GitHub Pages</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="sec" id="exp">
+  <div class="sec-head rv">
+    <span class="sec-lbl"><span class="w">ประสบการณ์</span></span>
+    <h2 class="sec-title"><span class="w">เส้นทางการทำงาน</span> <em><span class="w">ที่ผ่านมา</span></em></h2>
+  </div>
+  <div class="exp-list">
+
+    <div class="glass exp-item now rv" id="now">
+      <div class="exp-top">
+        <div>
+          <div class="exp-co"><span class="w">บริษัท</span> <span class="w">ซินด้า</span> <span class="w">(ประเทศไทย)</span> <span class="w">จำกัด</span></div>
+          <div class="exp-role">Digital Marketing</div>
+        </div>
+        <span class="exp-date"><span class="w">ก.ค.</span> 2569 – <span class="w">ปัจจุบัน</span></span>
+      </div>
+      <ul class="dts">
+        <li><span class="w">วางแผนและยิง</span> <b>Facebook / TikTok Ads</b> <span class="w">ให้โปรโมชันห้าง</span> (HomePro, Index, Siam Paragon <span class="w">และอื่นๆ)</span> <span class="w">และเพจในเครือ</span> <span class="w">สร้าง</span> Custom Audience <span class="w">รายสาขา</span> <span class="w">วางแผนโฆษณาบน</span> ChatGPT <span class="w">และสรุป</span> MEMO <span class="w">ค่าโฆษณารายเดือน</span></li>
+        <li><span class="w">ดึงข้อมูล</span> Engagement <span class="w">และ</span> Ads <span class="w">ทุกช่องทางรายสัปดาห์/รายเดือน</span> <span class="w">จัดทำ</span> <b>Monthly Report</b> <span class="w">และวิเคราะห์ผลแคมเปญ</span></li>
+        <li><span class="w">ดูแลเว็บไซต์</span> (MakeWebEasy) <span class="w">เขียน</span> Blog <span class="w">รายเดือนและ</span> FAQ <span class="w">ตามแนวทาง</span> <b>SEO / GEO / AEO</b> <span class="w">อัปเดต</span> E-Catalog <span class="w">ทุกห้าง</span> <span class="w">และวาง</span> Tagging / Rich Menu <span class="w">ของ</span> <b>LINE OA</b></li>
+        <li><span class="w">วางแผนแคมเปญ</span><wbr><span class="w">และกิจกรรมร่วมกับห้าง</span> (Bloom While You Sleep, <span class="w">นอนปุ๊บรับปั๊บ,</span> Trade-In) <span class="w">จัดทำไฟล์เสนอกิจกรรม</span><wbr><span class="w">ให้ห้าง</span> <span class="w">บรีฟ/คู่มือ</span><wbr><span class="w">และสอนหน้างานให้</span> <b>PC <span class="w">ประจำสาขา</span></b> <span class="w">รวมถึงจัดทำ</span> Digital Year Plan 2027</li>
+        <li><span class="w">จัด</span> <b>Activity Marketing <span class="w">หน้าร้าน</span> (On-tour)</b> <span class="w">เพื่อสนับสนุนฝ่ายขาย</span> <span class="w">เกือบทุกสาขา</span><wbr><span class="w">ในกรุงเทพฯ</span> <span class="w">พัทยา</span> <span class="w">และชลบุรี</span> <span class="w">ช่วยให้ฝ่ายขาย</span><wbr><span class="w">ได้ยอดขาย</span><wbr><span class="w">กลับมาเพิ่มขึ้น</span></li>
+        <li><span class="w">เก็บและรวบรวม</span> <b>Data <span class="w">กิจกรรม</span></b><span class="w">ทั้งหมด</span> <span class="w">ทั้งข้อมูลลูกค้า</span><wbr><span class="w">จากฟอร์ม</span> PC <span class="w">ยอดผู้ร่วมกิจกรรม</span> <span class="w">และผลรายสาขา</span> <span class="w">เพื่อสรุปรายงานผลแคมเปญ</span></li>
+        <li><b><span class="w">วิเคราะห์คู่แข่ง</span></b> <span class="w">เก็บข้อมูลโฆษณา</span><wbr><span class="w">ของคู่แข่ง</span> 3 <span class="w">แบรนด์</span> <span class="w">ศึกษา</span> SEO / GEO <span class="w">ของคู่แข่ง</span> <span class="w">และลงพื้น</span><wbr><span class="w">ที่สำรวจตลาด</span> <span class="w">เพื่อใช้วางกลยุทธ์</span></li>
+        <li><span class="w">ร่วมวางแผน</span><b><span class="w">เปิดตัวสินค้าใหม่</span> <span class="w">(เก้าอี้นวด)</span></b> <span class="w">จัดทำ</span> Brand Book, Presentation, <span class="w">ตารางเปรียบเทียบรุ่นกับแบรนด์อื่น</span> <span class="w">และเว็บไซต์จำลอง</span> (Preview Product) <span class="w">ด้วย</span> AI-Assisted Development</li>
+      </ul>
+    </div>
+
+    <div class="glass exp-item rv" id="history">
+      <div class="exp-top">
+        <div>
+          <div class="exp-co"><span class="w">บริษัท</span> <span class="w">อินสไปเรชั่น</span> <span class="w">ดีไซน์</span> <span class="w">จำกัด</span></div>
+          <div class="exp-role"><span class="nw">Secretary &amp;</span> <span class="nw">Coordinating Assistant</span></div>
+        </div>
+        <span class="exp-date"><span class="w">ต.ค.</span> 2568 – <span class="w">มิ.ย.</span> 2569</span>
+      </div>
+      <ul class="dts">
+        <li><span class="w">บริหารตารางงานผู้บริหาร</span> <span class="w">นัดหมายประชุม</span> <span class="w">ประสานงานทุกแผนก</span><wbr><span class="w">ให้เสร็จตรงเวลา</span></li>
+        <li><span class="w">ใช้</span> AI (Claude/NOTEBOOKLM) <span class="w">ช่วยร่างเอกสาร</span> <span class="w">สรุปประชุม</span> <span class="w">จัดระบบข้อมูล</span> <span class="w">ลดเวลางานเอกสาร</span><wbr><span class="w">ได้อย่างมีนัยสำคัญ</span></li>
+        <li><span class="w">ดึงข้อมูลยอดขายและ</span> Engagement <span class="w">จากหลายช่องทางอัตโนมัติผ่าน</span> Google Apps Script and API</li>
+        <li><span class="w">ใช้</span> Claude <span class="w">วิเคราะห์ข้อมูล</span> <span class="w">ตีความ</span> Trend <span class="w">สร้าง</span> Data Visualization <span class="w">นำเสนอผู้บริหารรายเดือน</span></li>
+        <li><span class="w">ค้นหา</span> <span class="w">ติดต่อ</span> <span class="w">เจรจาดีลงาน</span> KOL <span class="w">จัด</span> Briefing <span class="w">และติดตาม</span> Performance <span class="w">ครบถ้วน</span></li>
+      </ul>
+    </div>
+
+    <div class="glass exp-item rv">
+      <div class="exp-top">
+        <div>
+          <div class="exp-co"><span class="nw">Bananas Investment (YouTube/TikTok)</span> | <span class="nw"><span class="w">บริษัท</span> <span class="w">ภกรณ์</span> <span class="w">คอร์ป</span> <span class="w">จำกัด</span></span></div>
+          <div class="exp-role">Coordinating Assistant</div>
+        </div>
+        <span class="exp-date">2563 – <span class="w">ต.ค.</span> 2568 (5 <span class="w">ปี)</span></span>
+      </div>
+      <ul class="dts">
+        <li><span class="w">ยิง</span> Facebook Ads and Google Ads <span class="w">เพื่อขายคอร์สหุ้น</span> Value Investing <span class="w">ติดตาม</span> ROAS <span class="w">และปรับ</span> Campaign <span class="w">ให้ได้ผลสูงสุด</span></li>
+        <li><span class="w">สร้าง</span> Landing Page <span class="w">คอร์สหุ้น</span> <span class="w">และดูแลหลังบ้านครบวงจร</span> <span class="w">ครอบคลุมระบบสมัคร</span> <span class="w">ชำระเงิน</span> <span class="w">ไปจนถึงจัดส่ง</span></li>
+        <li><span class="w">บริหาร</span> Content <span class="w">ครบทุกช่องทาง</span> (TikTok, YouTube, Facebook, Instagram, Line OA) <span class="w">และจัดทำ</span> SEO Blog</li>
+        <li><span class="w">ประสานงาน</span> IR and PR <span class="w">บริษัทจดทะเบียน</span> <span class="w">ออกงานตลาดหลักทรัพย์/กองทุน</span> <span class="w">จัด</span> Company Visit <span class="w">สำเร็จมากกว่า</span> 100 <span class="w">รอบ</span></li>
+        <li><span class="w">ออกกองถ่ายทำรายการ</span> <span class="w">ดูแลอุปกรณ์</span> <span class="w">ประสานทีม</span> <span class="w">และสนับสนุนงาน</span> IT <span class="w">ในกองถ่าย</span></li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- CAREER PATH -->
+<section class="sec" id="path">
+  <div class="sec-head rv">
+    <span class="sec-lbl"><span class="w">เส้นทางอาชีพ</span></span>
+    <h2 class="sec-title"><span class="w">สาย</span> <em class="nw">Marketing Data Analytics</em><br><span class="nw"><span class="w">จุดตัดของ</span></span> <span class="nw">Digital Marketing</span> <span class="nw"><span class="w">และ</span> Data Analysis</span></h2>
+  </div>
+  <div class="path-wrap">
+    <div class="glass path-diagram rv">
+      <div class="path-row one">
+        <div class="path-box top">
+          <div class="path-tag"><span class="w">ระยะยาว</span></div>
+          <div class="path-role">Head of Marketing Analytics<br>/ BI &amp; Marketing Director</div>
+        </div>
+      </div>
+      <div class="path-link merge"><span class="vline vl"></span><span class="vline vr"></span><span class="hline"></span><span class="vline vc arrow"></span></div>
+      <div class="path-row two">
+        <div class="path-box"><div class="path-tag">3–5 <span class="w">ปี</span></div><div class="path-role">Digital Marketing /<br>Growth Manager</div><div class="path-sub"><span class="nw">Data Strategy</span> · <span class="nw">Team Lead</span></div></div>
+        <span class="lat">⇄</span>
+        <div class="path-box"><div class="path-tag">3–5 <span class="w">ปี</span></div><div class="path-role">Marketing Analytics<br>Manager</div><div class="path-sub">Forecasting · KPI</div></div>
+      </div>
+      <div class="path-link straight"><span class="vline vl arrow"></span><span class="vline vr arrow"></span></div>
+      <div class="path-row two">
+        <div class="path-box"><div class="path-tag">1–2 <span class="w">ปี</span></div><div class="path-role">Digital Marketing<br>Analyst</div><div class="path-sub">Campaign Analytics</div></div>
+        <span class="lat">⇄</span>
+        <div class="path-box"><div class="path-tag">1–2 <span class="w">ปี</span></div><div class="path-role">Marketing Data<br>Analyst</div><div class="path-sub"><span class="nw">Dashboard</span> · <span class="nw">SQL/Sheets</span></div></div>
+      </div>
+      <div class="path-link split"><span class="vline vc"></span><span class="hline"></span><span class="vline vl arrow"></span><span class="vline vr arrow"></span></div>
+      <div class="path-row one">
+        <div class="path-box now">
+          <div class="path-tag"><span class="w">ตอนนี้</span></div>
+          <div class="path-role">Digital Marketing</div>
+          <div class="path-sub"><span class="nw">Ads · Activity Marketing</span> · <span class="nw">AI Data Reporting</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="glass path-note rv d1">
+      <span class="ic">💡</span><br>
+      <strong><span class="w">ทำไมจึงเลือกสาย</span> <span class="w">Marketing Data Analytics</span></strong>
+      <ul class="why-list">
+        <li><span class="w">มีประสบการณ์กว่า 5 ปี</span> <span class="w">ทั้งด้าน Performance Marketing</span> <span class="w">(Ads, Content, IR/PR)</span> <span class="w">และด้าน AI-Powered Data Analysis</span> <span class="w">(Google Apps Script, Dashboard,</span> <span class="w">Trend Analysis)</span></li>
+        <li><span class="w">สายงานนี้ใช้ทักษะทั้งสองด้าน</span> <span class="w">ร่วมกันได้เต็มที่</span> <span class="w">ตั้งแต่การวางแผนโฆษณา</span> <span class="w">ไปจนถึงการวิเคราะห์ข้อมูล</span> <span class="w">ด้วย AI</span></li>
+        <li><span class="w">ต่อยอดเป็นความเชี่ยวชาญเฉพาะทาง</span> <span class="w">ที่ตลาดมีความต้องการสูง</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section class="sec" id="port">
+  <div class="sec-head rv">
+    <span class="sec-lbl"><span class="w">ผลงาน</span></span>
+    <h2 class="sec-title"><span class="w">ผลงานที่</span> <em><span class="w">ภูมิใจ</span></em></h2>
+  </div>
+  <div class="port-grid">
+
+    <article class="pcard full rv">
+      <div class="pimg-w"><img class="pimg" src="assets/cover-activity-marketing.jpg" alt="Activity Marketing On-tour ที่ซินด้า" loading="lazy"><span class="pnum"><span class="w">ล่าสุด</span></span></div>
+      <div class="pbody"><span class="pbadge bg">In-store Event · Sales Support</span>
+        <h3 class="ptitle"><span class="nw">Activity Marketing</span> <span class="nw">On-tour</span></h3>
+        <p class="pdesc"><span class="w">วางแผนและจัดกิจกรรมหน้าร้านแบบ</span> On-tour <span class="w">ให้</span> <span class="w">บริษัท</span> <span class="w">ซินด้า</span> <span class="w">(ประเทศไทย)</span> <span class="w">จำกัด</span> <span class="w">เพื่อสนับสนุนฝ่ายขาย</span> <span class="w">เกือบทุกสาขา</span><wbr><span class="w">ในกรุงเทพฯ</span> <span class="w">พัทยา</span> <span class="w">และชลบุรี</span> <span class="w">ตั้งแต่วางแผนกิจกรรม</span> <span class="w">เตรียมของรางวัล</span> <span class="w">ดูแลหน้างาน</span> <span class="w">จนถึงเก็บข้อมูลลูกค้า</span> <span class="w">ช่วยให้ฝ่ายขาย</span><wbr><span class="w">ได้ยอดขาย</span><wbr><span class="w">กลับมาเพิ่มขึ้น</span></p>
+        <div class="pmetric">📍 <span class="w">กรุงเทพฯ</span> · <span class="w">พัทยา</span> · <span class="w">ชลบุรี</span></div>
+        <figure class="pphoto"><img src="assets/activity-marketing-team.jpg" alt="ทีมการตลาดและทีมขายร่วมจัดกิจกรรมหน้าร้านของซินด้า ช่วงแคมเปญ Big Brand Sale" loading="lazy"><figcaption><span class="w">ทีมการตลาดและทีมขาย</span><wbr><span class="w">ร่วมจัดกิจกรรมหน้าร้าน</span> <span class="w">ช่วงแคมเปญ</span> Big Brand Sale</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="pcard full portrait rv">
+      <div class="pimg-w"><img class="pimg" src="assets/fti-furniture-bowling-2026.jpg" alt="ผู้บริหาร SYNDA ร่วมงาน Furniture Bowling ของกลุ่มอุตสาหกรรมเฟอร์นิเจอร์ สภาอุตสาหกรรมแห่งประเทศไทย (FTI) ที่เอสพลานาด รัชดา" loading="lazy"><span class="pnum">13.12.69</span></div>
+      <div class="pbody"><span class="pbadge bb">Industry Event · FTI</span>
+        <h3 class="ptitle"><span class="nw">FTI Furniture</span> <span class="nw">Bowling</span></h3>
+        <p class="pdesc"><span class="w">ร่วมกิจกรรมโบว์ลิ่ง</span> <span class="w">ของกลุ่มอุตสาหกรรมเฟอร์นิเจอร์</span><wbr><span class="w">สภาอุตสาหกรรมแห่งประเทศไทย</span> (FTI) <span class="w">ในนาม</span> SYNDA <span class="w">ร่วมกับผู้บริหาร</span> <span class="w">และแบรนด์เฟอร์นิเจอร์</span><wbr><span class="w">ชั้นนำในอุตสาหกรรม</span></p>
+        <div class="pmetric">📍 <span class="w">เอสพลานาด</span> <span class="w">รัชดา</span> · <span class="w">13 ธ.ค. 2569</span></div>
+        <figure class="pphoto" style="margin-top:6px"><figcaption><span class="w">ผู้บริหาร</span> SYNDA <span class="w">(กลาง)</span> <span class="w">ในงาน</span> Furniture Bowling <span class="w">ของ</span> FTI Furniture Industry Club</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="pcard wide rv">
+      <div class="pimg-w"><img class="pimg" src="assets/cover-company-visit-sisb.jpg" alt="Company Visit SISB" loading="lazy"><span class="pnum">01</span></div>
+      <div class="pbody"><span class="pbadge bb">Investor Relations</span>
+        <h3 class="ptitle">Company Visit SISB</h3>
+        <p class="pdesc"><span class="w">ประสานงานกับ</span> IR <span class="w">และนักลงทุนทั้งหมด</span> · Bananas Investment</p>
+      </div>
+    </article>
+    <article class="pcard wide rv d1">
+      <div class="pimg-w"><img class="pimg" src="assets/cover-company-visit-atp30.jpg" alt="Company Visit ATP30" loading="lazy"><span class="pnum">01</span></div>
+      <div class="pbody"><span class="pbadge bb">Investor Relations</span>
+        <h3 class="ptitle">Company Visit ATP30</h3>
+        <p class="pdesc"><span class="w">ประสานงานกับ</span> IR <span class="w">และนักลงทุนทั้งหมด</span> · Bananas Investment</p>
+      </div>
+    </article>
+    <article class="pcard wide rv">
+      <div class="pimg-w"><img class="pimg" src="assets/cover-stranger-things-trend.jpg" alt="Stranger Things Trend" loading="lazy"><span class="pnum">02</span></div>
+      <div class="pbody"><span class="pbadge bg">TikTok · <span class="w">เว็บเกม</span></span>
+        <h3 class="ptitle">Stranger Things Trend</h3>
+        <p class="pdesc"><span class="w">หาไอเดีย</span> · <span class="w">เลือก</span> Trending Sound · <span class="w">ทำ</span> SEO · <span class="w">ประสาน</span> Creator <span class="w">ผลงานเว็บเกม</span><wbr><span class="w">ที่ทำเองผ่าน</span> teddyant.github.io</p>
+        <div class="pmetric">📈 349,000 views</div>
+        <div class="plinks"><a class="plink" href="https://vt.tiktok.com/ZSHwjwXvt/" target="_blank" rel="noopener">▶ TikTok</a><a class="plink" href="https://teddyant.github.io/strangerthings/" target="_blank" rel="noopener">🌐 <span class="w">เว็บเกม</span></a></div>
+      </div>
+    </article>
+    <article class="pcard wide rv d1">
+      <div class="pimg-w"><img class="pimg" src="assets/cover-pmcu-careers-connect.jpg" alt="PMCU Careers Connect" loading="lazy"><span class="pnum">02</span></div>
+      <div class="pbody"><span class="pbadge bg">Jobs Fair · TikTok</span>
+        <h3 class="ptitle">PMCU Careers Connect</h3>
+        <p class="pdesc"><span class="w">วางแผน</span> · <span class="w">ออกบูธ</span> · <span class="w">ถ่ายทำ</span> Content</p>
+        <div class="plinks"><a class="plink" href="https://vt.tiktok.com/ZSHwjvTLP/" target="_blank" rel="noopener">▶ TikTok</a></div>
+      </div>
+    </article>
+    <article class="pcard wide rv">
+      <div class="pimg-w"><img class="pimg" src="assets/cover-tookwin-landing.jpg" alt="TOOK WIN landing page" loading="lazy"><span class="pnum">03</span></div>
+      <div class="pbody"><span class="pbadge bb">Web Development</span>
+        <h3 class="ptitle">TOOK WIN Genuine Leather Shoes</h3>
+        <p class="pdesc"><span class="w">ออกแบบและพัฒนา</span> Landing Page <span class="w">ร้านรองเท้าหนังแท้</span> <span class="w">เน้นแสดงสินค้า</span> <span class="w">รีวิวจากลูกค้า</span> <span class="w">และ</span> CTA <span class="w">ที่รองรับมือถือสมบูรณ์</span></p>
+        <div class="plinks"><a href="https://tookwingenuineleathershoes.vercel.app" class="plink" target="_blank" rel="noopener">🔗 <span class="w">เข้าชมเว็บไซต์</span></a></div>
+      </div>
+    </article>
+    <article class="pcard wide rv d1">
+      <div class="pimg-w"><img class="pimg" src="assets/cover-harrypotter-quiz.jpg" alt="The Sorting Hat Quiz" loading="lazy"><span class="pnum">04</span></div>
+      <div class="pbody"><span class="pbadge bg">Game · Interactive</span>
+        <h3 class="ptitle">The Sorting Hat Quiz</h3>
+        <p class="pdesc"><span class="w">เกมตอบคำถาม</span> 10 <span class="w">ข้อในธีม</span> Harry Potter <span class="w">เพื่อคัดเลือกเข้าบ้าน</span> Hogwarts UI <span class="w">สวยงาม</span> <span class="w">รองรับไทยและอังกฤษ</span></p>
+        <div class="plinks"><a href="https://teddyant.github.io/harrypotter/" class="plink" target="_blank" rel="noopener">🔗 <span class="w">เล่นเกม</span></a></div>
+      </div>
+    </article>
+    <article class="pcard wide rv">
+      <div class="pimg-w"><img class="pimg" src="assets/cover-strangerthings-quiz.jpg" alt="Stranger Things Quiz" loading="lazy"><span class="pnum">05</span></div>
+      <div class="pbody"><span class="pbadge bg">Game · Interactive</span>
+        <h3 class="ptitle">Stranger Things Quiz</h3>
+        <p class="pdesc"><span class="w">เกมตอบคำถาม</span> <span class="w">"คุณคือตัวละครคนไหน?"</span> <span class="w">ต่อยอดจากคอนเทนต์</span> TikTok <span class="w">ที่มียอดเข้าชมสูง</span></p>
+        <div class="pmetric">📈 349,000 views</div>
+        <div class="plinks"><a class="plink" href="https://vt.tiktok.com/ZSQjxbFK8/" target="_blank" rel="noopener">▶ TikTok</a><a class="plink" href="https://teddyant.github.io/strangerthings" target="_blank" rel="noopener">🌐 <span class="w">เว็บเกม</span></a></div>
+      </div>
+    </article>
+    <article class="pcard wide rv d1">
+      <div class="pimg-w"><img class="pimg" src="assets/cover-ai-assisted-development.jpg" alt="AI-Assisted Development" loading="lazy"><span class="pnum">06</span></div>
+      <div class="pbody"><span class="pbadge bb">AI Tools · Internal Systems</span>
+        <h3 class="ptitle">AI-Assisted Development</h3>
+        <p class="pdesc"><span class="w">รวมผลงานระบบ</span><wbr><span class="w">และเครื่องมือ</span><wbr><span class="w">ที่พัฒนาขึ้น</span><wbr><span class="w">เพื่อใช้งานจริง</span><wbr><span class="w">ในองค์กร</span> <span class="w">ผสาน</span> AI <span class="w">เข้ากับกระบวนการทำงาน</span><wbr><span class="w">เพื่อเพิ่มประสิทธิภาพ</span><wbr><span class="w">และลดงานซ้ำซ้อน</span></p>
+        <div class="plinks"><a href="https://teddyant.github.io/PortfoliobyDARUNEEPAMONATA/" class="plink" target="_blank" rel="noopener">🔗 <span class="w">ดูผลงานทั้งหมด</span></a></div>
+      </div>
+    </article>
+
+    <article class="pcard full rv">
+      <div class="pimg-w"><img class="pimg" src="assets/cover-teddyant-world.jpg" alt="TEDDYANT World" loading="lazy"><span class="pnum">07</span></div>
+      <div class="pbody"><span class="pbadge bg">Three.js 3D · Web Game</span>
+        <h3 class="ptitle"><span class="nw">Welcome to my</span> <span class="nw">TEDDYANT World</span></h3>
+        <p class="pdesc"><span class="w">เว็บคริสต์มาส</span><wbr><span class="w">และปีใหม่</span> 2027 <span class="w">สไตล์บล็อก</span> LEGO <span class="w">แบบ</span> 3D <span class="w">ชื่อเว็บต่อตัวเอง</span><wbr><span class="w">จากตัวต่อ</span> <span class="w">แล้วเปิดเข้าสู่ปราสาทหิมะ</span><wbr><span class="w">พร้อมเพลงกล่องดนตรี</span> <span class="w">มีมินิเกม</span> 3 <span class="w">แบบ:</span> <span class="w">เดินเก็บดาว</span><wbr><span class="w">และของขวัญ,</span> Broom Chase <span class="w">ขี่ไม้กวาดไล่จับดาวทอง</span> <span class="w">และ</span> The Missing Star <span class="w">เกมนักสืบสำหรับเด็ก</span> <span class="w">(ไทย</span> / <span class="w">อังกฤษ)</span> <span class="w">เล่นได้ทั้งมือถือ</span><wbr><span class="w">และคอมพิวเตอร์</span></p>
+        <div class="plinks">
+          <a href="https://welcometomyteddyantworld.vercel.app/index.html" class="plink" target="_blank" rel="noopener">🎄 <span class="w">เข้าเว็บ</span></a>
+          <a href="https://welcometomyteddyantworld.vercel.app/broom/index.html" class="plink" target="_blank" rel="noopener">🧹 Broom Chase</a>
+          <a href="https://welcometomyteddyantworld.vercel.app/mystery/index.html" class="plink" target="_blank" rel="noopener">⭐ The Missing Star</a>
+        </div>
+      </div>
+    </article>
+
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="sec" id="contact">
+  <div class="contact rv">
+    <span class="orb pk" style="width:180px;height:180px;top:-60px;left:-50px;"></span>
+    <span class="orb bl" style="width:110px;height:110px;bottom:-30px;right:6%;"></span>
+    <span class="orb pk" style="width:44px;height:44px;top:22%;right:16%;"></span>
+    <div class="contact-in">
+      <span class="sec-lbl"><span class="w">ติดต่อ</span></span>
+      <h2 class="contact-h"><span class="nw"><span class="w">พร้อมเรียนรู้</span></span><span class="nw"><span class="w">และพัฒนาตนเอง</span></span><br><em><span class="nw"><span class="w">และร่วมเป็นแรงขับเคลื่อน</span></span><span class="nw"><span class="w">ให้บริษัทเติบโต</span></span></em></h2>
+      <p class="contact-sub"><span class="nw"><span class="w">พร้อมเริ่มงานทันที</span></span><span class="sep"> · </span><span class="nw"><span class="w">ยินดีรับงาน</span><wbr><span class="w">ในกรุงเทพฯ</span> <span class="w">และฝั่งธนบุรี</span></span></p>
+      <div class="crow">
+        <a href="tel:0611293757" class="ccard"><span class="cicon">📞</span><span class="clbl"><span class="w">โทรศัพท์</span></span><span class="cval">061-129-3757</span></a>
+        <a href="mailto:darunee.pamo@hotmail.com" class="ccard"><span class="cicon">✉️</span><span class="clbl"><span class="w">อีเมล</span></span><span class="cval">darunee.pamo@hotmail.com</span></a>
+        <a href="#contact" class="ccard"><span class="cicon">💬</span><span class="clbl">LINE ID</span><span class="cval">0611293757</span></a>
+        <a href="https://www.linkedin.com/in/darunee-pamonata-966363418/" target="_blank" rel="noopener" class="ccard"><span class="cicon">🔗</span><span class="clbl">LinkedIn</span><span class="cval">darunee-pamonata</span></a>
+      </div>
+      <a href="Darunee_Pamonata_Resume.pdf" download class="btn btn-main">⬇ <span class="w">ดาวน์โหลดเรซูเม่</span> (PDF)</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p><span class="w">ดารุณี</span> <span class="w">ปะโมนะตา</span> <span class="w">(แอ๊นท์)</span></p>
+  <p><span class="nw">Digital Marketing &amp; AI Specialist</span> · <span class="nw"><span class="w">สมุทรปราการ</span> <span class="w">(ฝั่งธนบุรี)</span></span></p>
+</footer>
+
+<script>
+document.body.classList.remove('no-js');
+const obs=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');obs.unobserve(x.target);}}),{threshold:0.08});
+document.querySelectorAll('.rv').forEach(el=>obs.observe(el));
+</script>
+<script>
+(function(){
+  const out=document.getElementById('typed'),ghost=document.getElementById('ghost'),state=document.getElementById('scrState');
+  const device=document.getElementById('device'),wrap=device&&device.parentElement;
+  if(!out)return;
+  const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const idle=['Digital Marketing & AI Specialist · ประสบการณ์มากกว่า 5 ปี',
+    'ตำแหน่งปัจจุบัน: Digital Marketing บริษัท ซินด้า (ประเทศไทย) จำกัด',
+    'ความเชี่ยวชาญ: Performance Marketing · AI-Powered Analytics · Data Reporting · SEO / GEO',
+    'เลือกหัวข้อจากแป้นด้านล่างเพื่อดูรายละเอียด'];
+  let timer=null,cycle=null,idx=0;
+  function render(seg,i){
+    out.textContent=seg.slice(0,Math.max(0,i-1)).join('');
+    const t=document.createElement('span');t.className='tail';t.textContent=seg[i-1]||'';t.appendChild(document.createElement('i'));out.appendChild(t);
+    ghost.textContent=seg.slice(i).join('');
+  }
+  function type(text,done){
+    clearTimeout(timer);
+    if(reduce){render([text],1);state.textContent='READY';done&&done();return;}
+    const seg=window.Intl&&Intl.Segmenter?[...new Intl.Segmenter('th',{granularity:'grapheme'}).segment(text)].map(x=>x.segment):Array.from(text);
+    state.textContent='TYPING';let i=0;out.textContent='';ghost.textContent=text;
+    (function step(){i++;render(seg,i);
+      if(i<seg.length){timer=setTimeout(step,18);}else{state.textContent='READY';done&&done();}})();
+  }
+  function startCycle(delay){clearTimeout(cycle);cycle=setTimeout(function next(){
+    type(idle[idx%idle.length],()=>{idx++;cycle=setTimeout(next,3200);});},delay||0);}
+  const keys=[...document.querySelectorAll('.key')];
+  keys.forEach(k=>{
+    const say=()=>{clearTimeout(cycle);type(k.dataset.say||'');};
+    k.addEventListener('mouseenter',say);k.addEventListener('focus',say);
+    k.addEventListener('mouseleave',()=>startCycle(2600));k.addEventListener('blur',()=>startCycle(2600));
+    if(k.dataset.stay)k.addEventListener('click',e=>{e.preventDefault();clearTimeout(cycle);type(k.dataset.say||'',()=>startCycle(6000));});
+  });
+  startCycle(900);
+
+  const map={};keys.forEach(k=>{const c=k.dataset.k;if(c&&!(c in map))map[c]=k;});
+  document.addEventListener('keydown',e=>{
+    if(e.metaKey||e.ctrlKey||e.altKey||e.repeat)return;
+    const t=e.target;if(t&&(t.isContentEditable||/INPUT|TEXTAREA|SELECT/.test(t.tagName)))return;
+    const top=document.getElementById('top').getBoundingClientRect();if(top.bottom<80)return;
+    const k=e.key==='Enter'?(t&&t.classList&&t.classList.contains('key')?null:map.enter):map[(e.key||'').toLowerCase()];
+    if(!k)return;e.preventDefault();
+    k.classList.add('down');clearTimeout(cycle);type(k.dataset.say||'');
+    setTimeout(()=>{k.classList.remove('down');k.click();},260);
+  });
+
+  if(!reduce&&wrap&&window.matchMedia('(hover:hover)').matches){
+    wrap.addEventListener('pointermove',e=>{const r=wrap.getBoundingClientRect();
+      const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+      device.style.transform=`rotateX(${9-y*6}deg) rotateY(${x*7}deg)`;});
+    wrap.addEventListener('pointerleave',()=>{device.style.transform='';});
+  }
+})();
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){try{
+  const canvas=document.getElementById('scene');
+  const fail=()=>document.body.classList.add('no-webgl');
+  if(!window.THREE){fail();return;}
+  let renderer;
+  try{renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});}catch(e){fail();return;}
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,2));
+  renderer.outputEncoding=THREE.sRGBEncoding;
+  const scene=new THREE.Scene();
+  const camera=new THREE.PerspectiveCamera(35,1,0.1,100);
+  camera.position.set(0,0,16);
+
+  scene.add(new THREE.HemisphereLight(0xffffff,0xE5C7A8,0.55));
+  const key=new THREE.DirectionalLight(0xffffff,0.75);key.position.set(5,8,10);scene.add(key);
+  const pinkL=new THREE.PointLight(0xFFCFA8,0.8,40);pinkL.position.set(-8,-4,6);scene.add(pinkL);
+  const blueL=new THREE.PointLight(0xFFE6CC,0.9,40);blueL.position.set(8,4,6);scene.add(blueL);
+
+  const mat=(c)=>new THREE.MeshPhysicalMaterial({color:c,roughness:0.28,metalness:0.05,clearcoat:1,clearcoatRoughness:0.15,sheen:0});
+  const PINK=0xEFA56C, BLUE=0xC9D39A, PINK2=0xF5BFA2, BLUE2=0xF4D88A, WHITE=0xFFF6EC;
+  const items=[
+    {g:new THREE.TorusGeometry(1.15,0.42,48,120),m:mat(PINK),p:[5.4,2.6,-1],s:1},
+    {g:new THREE.SphereGeometry(0.9,64,64),m:mat(BLUE),p:[-6.8,1.4,-3],s:1},
+    {g:new THREE.IcosahedronGeometry(0.85,0),m:mat(BLUE2),p:[6.4,-3,0],s:1,flat:true},
+    {g:new THREE.TorusKnotGeometry(0.62,0.22,160,24),m:mat(BLUE),p:[-0.4,-3.6,-1],s:1},
+    {g:new THREE.SphereGeometry(0.45,48,48),m:mat(PINK2),p:[6.4,0.2,1],s:1},
+    {g:new THREE.TorusGeometry(0.55,0.2,32,80),m:mat(PINK),p:[-7.6,-4.3,-2],s:1},
+    {g:new THREE.OctahedronGeometry(0.55,0),m:mat(WHITE),p:[4.6,4.3,-1],s:1,flat:true},
+    {g:new THREE.SphereGeometry(0.28,32,32),m:mat(BLUE2),p:[-5.4,-1.8,2],s:1},
+  ];
+  const meshes=items.map((it,i)=>{
+    if(it.flat){it.m.flatShading=true;}
+    const m=new THREE.Mesh(it.g,it.m);
+    m.position.set(...it.p);
+    m.rotation.set(Math.random()*3,Math.random()*3,0);
+    m.userData={base:new THREE.Vector3(...it.p),sp:0.25+Math.random()*0.35,ph:i*1.3};
+    scene.add(m);return m;
+  });
+
+  let w=0,h=0;
+  function resize(){
+    const r=canvas.getBoundingClientRect();w=r.width;h=r.height;
+    renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();
+    const narrow=w<1024;
+    // on narrow screens push shapes to the edges, keep them smaller
+    meshes.forEach(m=>{const b=m.userData.base;const sx=narrow?Math.min(w/1024,1)*0.9+0.25:1;m.position.x=b.x*sx;m.scale.setScalar(narrow?0.7:1);});
+  }
+  window.addEventListener('resize',resize);resize();
+
+  let mx=0,my=0;
+  window.addEventListener('pointermove',e=>{mx=(e.clientX/window.innerWidth-0.5);my=(e.clientY/window.innerHeight-0.5);});
+  const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let visible=true;
+  new IntersectionObserver(e=>{visible=e[0].isIntersecting;}).observe(canvas);
+  const clock=new THREE.Clock();
+  function tick(){
+    requestAnimationFrame(tick);
+    if(!visible)return;
+    const t=reduce?0:clock.getElapsedTime();
+    meshes.forEach(m=>{
+      const d=m.userData;
+      m.rotation.x+=reduce?0:0.003*d.sp*3;
+      m.rotation.y+=reduce?0:0.004*d.sp*3;
+      m.position.y=d.base.y*(w<1024?1.25:1)+Math.sin(t*d.sp+d.ph)*0.25;
+    });
+    camera.position.x+=(mx*1.2-camera.position.x)*0.04;
+    camera.position.y+=(-my*0.8-camera.position.y)*0.04;
+    camera.lookAt(0,0,0);
+    renderer.render(scene,camera);
+  }
+  tick();
+}catch(e){document.body.classList.add('no-webgl');}})();
+</script>
+</body>
+</html>
