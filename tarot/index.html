@@ -176,14 +176,21 @@ h2{font-size:clamp(2.2rem,4.2vw,3.4rem);letter-spacing:-.01em}
 .nd.dark{width:82%;background:linear-gradient(150deg,var(--mint3),#4B8577);color:#fff;border-color:var(--mint3)}.nd.dark .yr{color:var(--gold3)}
 .nd.cur{width:82%;border:2px solid var(--gold);background:#FFFDF6;box-shadow:0 0 24px rgba(232,214,168,.6)}
 .ar{font-size:0;line-height:1;color:var(--gold)}.ar::before{content:'✦';font-size:.9rem}
+.why-h{margin:0 0 8px;font-size:1rem}
+.why ul{margin:0;padding-left:20px;display:grid;gap:6px}
+.why li::marker{color:var(--gold2);content:'✧  '}
 .why{padding:24px;border:1px solid var(--gold3);border-radius:16px;background:rgba(255,255,255,.85);font-size:.94rem;line-height:1.85;box-shadow:var(--shadow)}
 
 /* gallery */
 .works{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 26px}
 .work .front{display:flex;flex-direction:column;padding:16px 16px 18px}
-.art{display:block;width:100%;padding:0;border:1px solid var(--gold);border-radius:44px 44px 10px 10px;overflow:hidden;position:relative;background:var(--sky)}
-.art img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .9s}
-.work.portrait .art img{object-position:center 25%}
+.art{display:block;width:100%;padding:0;border:1px solid var(--gold);border-radius:14px;overflow:hidden;position:relative;background:var(--sky)}
+.art img{width:100%;height:auto;transition:transform .9s}
+.work.feat{grid-column:span 2}
+.thumbs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px}
+.thumbs button{padding:0;border:1px solid var(--gold3);border-radius:8px;overflow:hidden;background:var(--sky)}
+.thumbs img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .5s}
+.thumbs button:hover img{transform:scale(1.06)}
 .work:hover .art img{transform:scale(1.05)}
 .badge{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);font-size:.78rem;padding:2px 12px;border-radius:999px;background:rgba(31,65,71,.85);color:#fff;white-space:nowrap}
 .work-info{display:flex;flex-direction:column;gap:6px;flex:1;padding:14px 6px 0;text-align:center;align-items:center}
@@ -218,7 +225,10 @@ dialog::backdrop{background:rgba(31,65,71,.45);backdrop-filter:blur(5px)}
 dialog[open] .sheet{animation:card-in .6s cubic-bezier(.2,.7,.2,1)}
 @keyframes card-in{from{transform:perspective(1200px) rotateY(-90deg) scale(.9);opacity:0}}
 .sheet{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);border:1px solid var(--gold);border-radius:18px;background:linear-gradient(165deg,#FFFEF9,#EFF8F5);overflow:auto;max-height:calc(100svh - 24px)}
-.m-img img{width:100%;height:100%;min-height:300px;object-fit:cover}
+.m-img{display:flex;flex-direction:column;gap:8px;padding:14px;background:linear-gradient(160deg,var(--sky),var(--mint));align-self:stretch;justify-content:center}
+.m-img>img{width:100%;max-height:calc(100svh - 160px);object-fit:contain;border-radius:10px}
+.m-img .thumbs{margin:0}
+.m-img .thumbs button.on{outline:2px solid var(--gold2)}
 .m-body{padding:30px 28px;display:flex;flex-direction:column;gap:8px}
 .m-body h3{font-size:2rem;border:0}
 .m-body .desc{font-size:.95rem}
@@ -258,9 +268,10 @@ dialog[open] .sheet{animation:card-in .6s cubic-bezier(.2,.7,.2,1)}
   .about,.path{grid-template-columns:minmax(0,1fr)}
   .profile{position:relative;top:0}
   .photo-card{max-width:340px}
-  .sheet{grid-template-columns:1fr}.m-img img{max-height:46vh;min-height:0}
+  .sheet{grid-template-columns:1fr}.m-img>img{max-height:52vh}
 }
 @media (max-width:640px){
+  .work.feat{grid-column:auto}
   h2{font-size:1.95rem}.section-head .symbol{width:44px;height:44px;font-size:1.3rem}.section-head::after{display:none}
   .works,.skills-grid{grid-template-columns:1fr}
   .pair{grid-template-columns:1fr;gap:8px}.nd.dark,.nd.cur{width:100%}
@@ -425,21 +436,26 @@ dialog[open] .sheet{animation:card-in .6s cubic-bezier(.2,.7,.2,1)}
       <div class="pair"><div class="nd"><span class="yr">1–2 <span class="w">ปี</span></span><b><span class="nw">Digital Marketing</span> <span class="nw">Analyst</span></b><small>Campaign Analytics</small></div><div class="nd"><span class="yr">1–2 <span class="w">ปี</span></span><b><span class="nw">Marketing Data</span> <span class="nw">Analyst</span></b><small>Dashboard · SQL / Sheets</small></div></div>
       <div class="ar">▲</div>
       <div class="nd cur"><span class="yr"><span class="w">ตอนนี้</span></span><b><span class="nw">Digital Marketing</span></b><small>Ads · Activity Marketing · AI Data Reporting</small></div>
-    </div><div class="why" data-edit="path.why"><b><span class="w">ทำไมถึงเลือกสายนี้:</span></b> <span class="w">จากประสบการณ์</span> 5+ <span class="w">ปีที่มีทั้งฝั่ง</span> Performance Marketing (Ads, Content, IR/PR) <span class="w">และฝั่ง</span> <span class="w">AI-Powered</span> Data Analysis (Google Apps Script, Dashboard, Trend Analysis) — <span class="w">การเลือกไปทาง</span> <b>Digital Marketing <span class="w">อย่างเดียว</span></b> <span class="w">จะทิ้งจุดแข็งเรื่องข้อมูล</span><wbr><span class="w">ที่สร้างมา</span> <span class="w">ส่วนการกระโดดไปสาย</span> <b>Data Analysis <span class="w">ล้วน</span></b> <span class="w">ต้องแข่งกับผู้จบสาย</span> Data/CS <span class="w">โดยตรงซึ่งไม่ใช่จุดแข็ง</span><wbr><span class="w">ของเรา</span> <span class="w">ทางที่ได้เปรียบ</span><wbr><span class="w">ที่สุดคือ</span> <b>Marketing Data Analytics</b> — <span class="w">ใช้ทักษะ</span> Ads + AI Data <span class="w">ที่มีอยู่</span><wbr><span class="w">แล้วต่อยอด</span><wbr><span class="w">เป็นความเชี่ยวชาญเฉพาะทาง</span> <span class="w">ซึ่งตลาดต้องการสูง</span><wbr><span class="w">และมีคู่แข่งน้อยกว่า</span><wbr><span class="w">การเลือกทางใดทางหนึ่ง</span><wbr><span class="w">แบบสุดขั้ว</span></div></div>
+    </div><div class="why" data-edit="path.why"><p class="why-h"><b>ทำไมจึงเลือกสาย Marketing Data Analytics</b></p>
+<ul>
+<li><span class="w">มีประสบการณ์กว่า 5 ปี</span><wbr><span class="w">ทั้งด้าน</span> Performance Marketing (Ads, Content, IR/PR) <span class="w">และด้าน</span> AI-Powered Data Analysis (Google Apps Script, Dashboard, Trend Analysis)</li>
+<li><span class="w">สายงานนี้ใช้ทักษะทั้งสองด้าน</span><wbr><span class="w">ร่วมกันได้เต็มที่</span><wbr><span class="w">ตั้งแต่การวางแผนโฆษณา</span><wbr><span class="w">ไปจนถึงการวิเคราะห์ข้อมูล</span><wbr><span class="w">ด้วย AI</span></li>
+<li><span class="w">ต่อยอดเป็นความเชี่ยวชาญเฉพาะทาง</span><wbr><span class="w">ที่ตลาดมีความต้องการสูง</span></li>
+</ul></div></div>
 </section>
 
 <section id="works">
   <div class="section-head"><span class="symbol">✦</span><div><h2>The Gallery of Cards</h2><p class="sub"><span class="w">ผลงานที่คัดสรร</span> · <span class="w">แตะไพ่เพื่อดูรายละเอียด</span></p></div></div>
-  <div class="works"><article class="tcard work deal" style="--d:0" data-i="0">
+  <div class="works"><article class="tcard work deal feat" style="--d:0" data-i="0">
   <div class="inner"><div class="face front">
     <span class="ribbon">I</span>
-    <button class="art" type="button" data-open aria-label="ดูรายละเอียด Activity Marketing On-tour"><img data-img="work0" src="images/cover-activity-marketing.jpg" alt="Activity Marketing On-tour" loading="lazy"><span class="badge"><span class="w">ล่าสุด</span></span></button>
+    <button class="art" type="button" data-open aria-label="ดูรายละเอียด Activity Marketing On-tour"><img data-img="work0" src="images/activity-marketing-team.jpg" alt="Activity Marketing On-tour" loading="lazy"><span class="badge"><span class="w">ล่าสุด</span></span></button><div class="thumbs"><button type="button" data-open data-show="0" aria-label="ดูรูปที่ 1"><img src="images/activity-marketing-team.jpg" alt="ทีมการตลาดและทีมขายร่วมจัดกิจกรรมหน้าร้านของซินด้า ช่วงแคมเปญ Big Brand Sale" loading="lazy"></button><button type="button" data-open data-show="1" aria-label="ดูรูปที่ 2"><img src="images/activity-ontour-team.jpg" alt="ทีมงานกิจกรรม On-tour หน้าร้าน" loading="lazy"></button><button type="button" data-open data-show="2" aria-label="ดูรูปที่ 3"><img src="images/activity-ontour-store.jpg" alt="บรรยากาศกิจกรรม On-tour ภายในร้าน" loading="lazy"></button></div>
     <label class="upload" hidden><input type="file" accept="image/*" data-upload="work0"><span>📷 <span class="w">เปลี่ยนรูปผลงาน</span></span></label>
     <div class="work-info">
       <span class="kind" data-edit="work0.tag" data-single><span class="w">In-store</span> Event · Sales Support</span>
       <h3 data-edit="work0.title" data-single>Activity Marketing <span class="w">On-tour</span></h3>
       <p class="desc" data-edit="work0.desc"><span class="w">วางแผนและจัดกิจกรรมหน้าร้านแบบ</span> <span class="w">On-tour</span> <span class="w">ให้</span> <span class="w">บริษัท</span> <span class="w">ซินด้า</span> <span class="w">(ประเทศไทย)</span> <span class="w">จำกัด</span> <span class="w">เพื่อสนับสนุนฝ่ายขาย</span> <span class="w">เกือบทุกสาขา</span><wbr><span class="w">ในกรุงเทพฯ</span> <span class="w">พัทยา</span> <span class="w">และชลบุรี</span> <span class="w">ตั้งแต่วางแผนกิจกรรม</span> <span class="w">เตรียมของรางวัล</span> <span class="w">ดูแลหน้างาน</span> <span class="w">จนถึงเก็บข้อมูลลูกค้า</span> <span class="w">ช่วยให้ฝ่ายขาย</span><wbr><span class="w">ได้ยอดขาย</span><wbr><span class="w">กลับมาเพิ่มขึ้น</span></p>
-      <p class="stat" data-edit="work0.stat"><span class="w">กรุงเทพฯ</span> · <span class="w">พัทยา</span> · <span class="w">ชลบุรี</span></p><dl class="meta"><dt>Role</dt><dd data-edit="work0.role"><span class="w">วางแผนกิจกรรม</span> · <span class="w">ดูแลหน้างาน</span> · <span class="w">เก็บข้อมูลลูกค้า</span></dd><dt>Tools</dt><dd data-edit="work0.tools"><span class="w">In-store</span> Event · PC Brief · <span class="w">ฟอร์มเก็บข้อมูล</span></dd></dl><figure class="extra"><img src="images/activity-marketing-team.jpg" alt="ทีมการตลาดและทีมขายร่วมจัดกิจกรรมหน้าร้านของซินด้า ช่วงแคมเปญ Big Brand Sale" loading="lazy"><figcaption><span class="w">ทีมการตลาดและทีมขาย</span><wbr><span class="w">ร่วมจัดกิจกรรมหน้าร้าน</span> <span class="w">ช่วงแคมเปญ</span> Big Brand Sale</figcaption></figure>
+      <p class="stat" data-edit="work0.stat"><span class="w">กรุงเทพฯ</span> · <span class="w">พัทยา</span> · <span class="w">ชลบุรี</span></p><dl class="meta"><dt>Role</dt><dd data-edit="work0.role"><span class="w">วางแผนกิจกรรม</span> · <span class="w">ดูแลหน้างาน</span> · <span class="w">เก็บข้อมูลลูกค้า</span></dd><dt>Tools</dt><dd data-edit="work0.tools"><span class="w">In-store</span> Event · PC Brief · <span class="w">ฟอร์มเก็บข้อมูล</span></dd></dl><p class="cap"><span class="w">ทีมการตลาดและทีมขาย</span><wbr><span class="w">ร่วมจัดกิจกรรมหน้าร้าน</span> <span class="w">ช่วงแคมเปญ</span> Big Brand Sale</p>
       <button class="more" type="button" data-open>ดูรายละเอียด <span aria-hidden="true">→</span></button>
     </div>
   </div><div class="face back" aria-hidden="true"></div></div>
@@ -459,7 +475,7 @@ dialog[open] .sheet{animation:card-in .6s cubic-bezier(.2,.7,.2,1)}
 </article><article class="tcard work deal" style="--d:2" data-i="2">
   <div class="inner"><div class="face front">
     <span class="ribbon">III</span>
-    <button class="art" type="button" data-open aria-label="ดูรายละเอียด Company Visit SISB"><img data-img="work2" src="images/cover-company-visit-sisb.jpg" alt="Company Visit SISB" loading="lazy"></button>
+    <button class="art" type="button" data-open aria-label="ดูรายละเอียด Company Visit SISB"><img data-img="work2" src="images/company-visit-sisb.jpg" alt="Company Visit SISB" loading="lazy"></button>
     <label class="upload" hidden><input type="file" accept="image/*" data-upload="work2"><span>📷 <span class="w">เปลี่ยนรูปผลงาน</span></span></label>
     <div class="work-info">
       <span class="kind" data-edit="work2.tag" data-single>Investor Relations</span>
@@ -472,7 +488,7 @@ dialog[open] .sheet{animation:card-in .6s cubic-bezier(.2,.7,.2,1)}
 </article><article class="tcard work deal" style="--d:0" data-i="3">
   <div class="inner"><div class="face front">
     <span class="ribbon">IV</span>
-    <button class="art" type="button" data-open aria-label="ดูรายละเอียด Company Visit ATP30"><img data-img="work3" src="images/cover-company-visit-atp30.jpg" alt="Company Visit ATP30" loading="lazy"></button>
+    <button class="art" type="button" data-open aria-label="ดูรายละเอียด Company Visit ATP30"><img data-img="work3" src="images/company-visit-atp30.jpg" alt="Company Visit ATP30" loading="lazy"></button>
     <label class="upload" hidden><input type="file" accept="image/*" data-upload="work3"><span>📷 <span class="w">เปลี่ยนรูปผลงาน</span></span></label>
     <div class="work-info">
       <span class="kind" data-edit="work3.tag" data-single>Investor Relations</span>
@@ -789,10 +805,19 @@ dialog[open] .sheet{animation:card-in .6s cubic-bezier(.2,.7,.2,1)}
   const modal = $('#modal');
   $$('.work').forEach((card) => card.addEventListener('click', (e) => {
     if (!e.target.closest('[data-open]') || editing()) return;
-    const im = $('.art img', card);
-    $('.m-img', modal).innerHTML = `<img src="${im.src}" alt="${im.alt}">`;
+    const im = $('.art img', card), th = $('.thumbs', card), box = $('.m-img', modal);
+    box.replaceChildren(im.cloneNode());
+    const big = box.firstChild; big.removeAttribute('data-img'); big.loading = 'eager';
+    if (th) {
+      const strip = th.cloneNode(true); box.append(strip);
+      const show = (k) => { const t = $$('img', strip)[k]; big.src = t.src; big.alt = t.alt; $$('button', strip).forEach((b, j) => b.classList.toggle('on', j === k)); };
+      $$('button', strip).forEach((b, k) => { b.removeAttribute('data-open'); b.addEventListener('click', () => show(k)); });
+      const pick = e.target.closest('[data-show]');
+      if (pick) show(+pick.dataset.show);
+    }
     const info = $('.work-info', card).cloneNode(true);
     $$('[data-edit]', info).forEach((n) => { n.removeAttribute('data-edit'); n.removeAttribute('contenteditable'); });
+    $$('.thumbs', info).forEach((n) => n.remove());
     $('.m-body', modal).replaceChildren(...info.childNodes);
     modal.showModal(); burstAt($('.sheet', modal), 20);
   }));
