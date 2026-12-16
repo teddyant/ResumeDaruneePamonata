@@ -3,20 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#070B14">
+<meta name="theme-color" content="#DDEFFC">
 <title>Darunee Pamonata · The Tarot Résumé</title>
 <meta name="description" content="Resume และ Portfolio ของ ดารุณี ปะโมนะตา — Digital Marketing &amp; AI Specialist ในธีม Tarot Fantasy">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Noto+Sans+Thai:wght@400;500;600;700&family=Noto+Serif+Thai:wght@500;600;700&display=swap">
 <style>
-/* The Tarot Résumé — grimoire night: champagne gold, mint and pastel-blue glow on midnight ink */
+/* The Tarot Résumé — baby blue, navy ink and champagne-gold lines, with a large Wheel of Fortune */
 :root{
-  --night:#070B14;--night2:#0C1422;--pearl:#F6F3EA;--pearl2:#0A111D;--mint:#1B3A3A;--mint2:#5FAF9A;--mint3:#8FDCC5;--sky:#14263A;--sky2:#A9D0EA;
-  --gold:#C9A961;--gold2:#E6C98A;--gold3:rgba(230,201,138,.32);--ink:#EEF4F1;--ink2:#AFC4C3;--line:rgba(201,169,97,.2);
-  --glass:linear-gradient(160deg,rgba(26,40,58,.78),rgba(10,17,29,.86));
+  --night:#DDEFFC;--night2:#EAF5FD;--pearl:#FFFFFF;--pearl2:#EAF5FD;--mint:#D6EEF9;--mint2:#9CCBEA;--mint3:#2F6FA8;--sky:#CFE6F8;--sky2:#A9D0EA;
+  --gold:#C3A15E;--gold2:#8E6B2C;--gold3:#E5D3A6;--ink:#1B3150;--ink2:#46607E;--line:#C6DDF0;
+  --glass:linear-gradient(165deg,#FFFFFF,#F3F9FE 60%,#EAF4FC);
   --ff-c:'Cinzel','Cormorant Garamond','Noto Serif Thai',Georgia,serif;
   --ff-d:'Cormorant Garamond','Noto Serif Thai',Georgia,serif;--ff-th:'Noto Serif Thai','Cormorant Garamond',serif;--ff-b:'Noto Sans Thai',system-ui,sans-serif;
-  --shadow:0 24px 50px -28px rgba(0,0,0,.9);
+  --shadow:0 18px 40px -26px rgba(27,49,80,.45);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
@@ -289,163 +289,117 @@ dialog[open] .sheet{animation:card-in .6s cubic-bezier(.2,.7,.2,1)}
 @media (max-width:400px){.facts{grid-template-columns:1fr}.brand>span:last-child em{display:none}.hero h1{font-size:3rem}.clist{flex-direction:column;align-items:center}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .deal .inner{transform:none}.rv{opacity:1;transform:none}}
 
-/* ===================== grimoire layer: night, rune circle, 3D deck, glowing glass ===================== */
-body{color:var(--ink);background:radial-gradient(60% 40% at 85% 8%,rgba(95,175,154,.16),transparent 70%),radial-gradient(50% 35% at 5% 45%,rgba(169,208,234,.12),transparent 70%),radial-gradient(60% 40% at 90% 85%,rgba(201,169,97,.1),transparent 70%),linear-gradient(180deg,#070B14,#0A1220 45%,#070B14);background-attachment:fixed}
-body::before{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-#flies{position:fixed;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+/* ===================== baby-blue layer: big wheel, 3D deck, calm and readable ===================== */
+body{color:var(--ink);background:radial-gradient(70% 45% at 85% 5%,#F4FAFF,transparent 70%),linear-gradient(180deg,#DDEFFC,#E8F4FD 40%,#DCEEFB);background-attachment:fixed}
 main,footer,.hero{position:relative;z-index:2}
-header{background:rgba(7,11,20,.78);border-bottom-color:var(--line)}
-.brand{color:var(--ink);font-family:var(--ff-c);letter-spacing:.16em}
-.sigil{background:radial-gradient(circle,#1d3340,#0b1420);color:var(--gold2);box-shadow:0 0 18px rgba(230,201,138,.35)}
-.nav-links{color:var(--ink2)}.nav-links a:hover{color:var(--gold2)}
-.mobile-toggle{color:var(--gold2)}
-.btn{color:#241C0C;background:linear-gradient(120deg,#C9A961,#F3DFA9 50%,#C9A961);box-shadow:0 0 0 1px rgba(243,223,169,.3),0 10px 28px -12px rgba(230,201,138,.8)}
-.btn:hover{box-shadow:0 0 30px rgba(243,223,169,.55)}
-.outline{background:rgba(14,24,38,.7);color:var(--ink);border-color:rgba(143,220,197,.45);box-shadow:none}
-.outline:hover{border-color:var(--mint3);box-shadow:0 0 22px rgba(143,220,197,.35)}
-.ghost,.hero .ghost{background:transparent;color:var(--ink2);border-color:var(--line)}
-.edit-banner{background:linear-gradient(90deg,#10302F,#132A40);border-bottom-color:var(--gold3)}
-.editing [data-edit]:focus{background:rgba(143,220,197,.1)}
-.upload{background:rgba(10,17,29,.9);color:var(--ink)}
-:focus-visible{outline-color:var(--mint3)}
+header{background:rgba(234,245,253,.92);border-bottom-color:var(--line)}
+.brand{color:var(--ink);font-family:var(--ff-c);letter-spacing:.14em}
+.brand em{color:var(--gold2)}
+.sigil{background:linear-gradient(160deg,#fff,var(--sky));color:var(--gold2);box-shadow:none}
+.nav-links{color:var(--ink2)}.nav-links a:hover{color:var(--ink)}
+.btn{color:#2E2410;background:linear-gradient(120deg,#E6D3A2,#F6EBCF 50%,#E0C890);box-shadow:0 8px 20px -12px rgba(142,107,44,.6)}
+.btn::after{display:none}
+.btn:hover{box-shadow:0 10px 24px -10px rgba(142,107,44,.6)}
+.outline{background:#fff;color:var(--ink);border-color:var(--mint2);box-shadow:none}
+.outline:hover{border-color:var(--mint3)}
+.ghost,.hero .ghost{background:transparent;color:var(--ink2);border-color:var(--mint2)}
+.edit-banner{background:linear-gradient(90deg,#D6EEF9,#E7F3FC)}
 
-/* hero: rune circle + floating 3D deck */
+/* hero: big Wheel of Fortune behind a 3D deck (no spinning, no sparkles) */
 .hero{background:transparent;border-bottom-color:var(--line);min-height:min(760px,calc(100svh - 74px))}
-.hero-inner{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);align-items:center;gap:clamp(16px,3vw,40px);padding-block:56px 70px}
+.hero-inner{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(16px,3vw,40px);padding-block:48px 64px}
 .hero-copy{grid-column:1;grid-row:1;min-width:0}
-.stage{grid-column:2;grid-row:1;position:relative;aspect-ratio:1;width:min(100%,520px);justify-self:center;perspective:1100px;display:grid;place-items:center}
-.rune{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:var(--gold);stroke-width:1;filter:drop-shadow(0 0 6px rgba(230,201,138,.45));opacity:.85}
-.rune .r1{transform-origin:200px 200px;animation:spin 90s linear infinite}
-.rune .tk{stroke-width:.8;opacity:.7}
-.rune .r2{transform-origin:200px 200px;animation:spin 60s linear infinite reverse}
-.rune text{fill:var(--gold2);stroke:none;font-size:15px;letter-spacing:4px;font-family:serif;opacity:.85}
-.rune .r3{transform-origin:200px 200px;animation:spin 140s linear infinite;stroke:var(--mint3);opacity:.75}
-.rune .dot{stroke-dasharray:2 6;stroke:var(--gold2)}
-@keyframes spin{to{transform:rotate(360deg)}}
-.stage::before{content:'';position:absolute;inset:18%;border-radius:50%;background:radial-gradient(circle,rgba(243,223,169,.28),rgba(95,175,154,.12) 45%,transparent 70%)}
-.deck{position:relative;width:44%;aspect-ratio:290/498;transform-style:preserve-3d;transform:rotateX(var(--rx,6deg)) rotateY(var(--ry,-10deg));transition:transform .6s cubic-bezier(.2,.7,.2,1)}
-.hc{position:absolute;inset:0;border-radius:12px;border:1px solid var(--gold);overflow:hidden;box-shadow:0 30px 50px -20px rgba(0,0,0,.9),0 0 26px rgba(230,201,138,.25)}
-.hc.c{transform:translateZ(60px);animation:floatc 7s ease-in-out infinite}
+.stage{grid-column:2;grid-row:1;position:relative;aspect-ratio:1;width:min(100%,600px);justify-self:center;perspective:1100px;display:grid;place-items:center}
+.rune{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:#2F5A86;stroke-width:1.6}
+.rune .rim{stroke-width:3;stroke:var(--gold)}
+.rune .tk{stroke-width:1.2;stroke:#4C78A3}
+.rune .num text{fill:#1F4470;stroke:none;font-family:var(--ff-c);font-weight:700;font-size:15px;text-anchor:middle;dominant-baseline:middle}
+.rune .sp{stroke:var(--gold);stroke-width:2.4}
+.rune .k{fill:#F6EBCF;stroke:var(--gold);stroke-width:2}
+.rune .thin{stroke-width:1;stroke-dasharray:3 5}
+.stage::before{content:'';position:absolute;inset:3%;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.95),rgba(255,255,255,.55) 60%,rgba(207,230,248,.4))}
+.deck{position:relative;width:30%;aspect-ratio:290/498;transform-style:preserve-3d;transform:rotateX(var(--rx,4deg)) rotateY(var(--ry,-8deg));transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.hc{position:absolute;inset:0;border-radius:10px;border:1px solid var(--gold);overflow:hidden;box-shadow:0 24px 36px -20px rgba(27,49,80,.55)}
+.hc.c{transform:translateZ(50px)}
 .hc.c img{width:100%;height:100%;object-fit:cover}
-.hc.c::after{content:'';position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.45) 50%,transparent 65%);transform:translateX(-100%);animation:sheen 6s ease-in-out infinite}
-.hc.l,.hc.r{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:radial-gradient(circle at 50% 42%,rgba(243,223,169,.2),transparent 45%),repeating-conic-gradient(from 0deg at 50% 42%,rgba(201,169,97,.16) 0 5deg,transparent 5deg 15deg),linear-gradient(170deg,#173040,#0B1522)}
+.hc.l,.hc.r{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:linear-gradient(170deg,#FFFFFF,#DCEEFB)}
 .hc.l{padding-right:46%}.hc.r{padding-left:46%}
-.hc.l::before,.hc.r::before{content:'';position:absolute;inset:7px;border:1px solid var(--gold3);border-radius:8px}
-.hc span{font-size:clamp(2.2rem,5vw,3.6rem);line-height:1;color:var(--gold2);text-shadow:0 0 18px rgba(243,223,169,.7)}
-.hc b{font-family:var(--ff-c);font-size:clamp(.55rem,1vw,.72rem);letter-spacing:.2em;color:var(--gold2);white-space:nowrap}
-.hc.l{transform:translateX(-62%) translateZ(-30px) rotateZ(-12deg) rotateY(18deg);animation:floatl 8s ease-in-out infinite}
-.hc.r{transform:translateX(62%) translateZ(-30px) rotateZ(12deg) rotateY(-18deg);animation:floatr 9s ease-in-out infinite}
-.hc.r span{color:var(--mint3);text-shadow:0 0 18px rgba(143,220,197,.7)}
-@keyframes floatc{50%{transform:translateZ(60px) translateY(-12px)}}
-@keyframes floatl{50%{transform:translateX(-62%) translateZ(-30px) rotateZ(-14deg) rotateY(18deg) translateY(-8px)}}
-@keyframes floatr{50%{transform:translateX(62%) translateZ(-30px) rotateZ(10deg) rotateY(-18deg) translateY(-10px)}}
-@keyframes sheen{0%,55%{transform:translateX(-100%)}80%,100%{transform:translateX(100%)}}
-.status{background:rgba(14,24,38,.7);border-color:rgba(143,220,197,.4);color:var(--ink)}
-.status i{background:#6FE0B6;box-shadow:0 0 0 3px rgba(111,224,182,.2),0 0 10px #6FE0B6}
+.hc.l::before,.hc.r::before{content:'';position:absolute;inset:6px;border:1px solid var(--gold3);border-radius:7px}
+.hc span{font-size:clamp(1.8rem,3.6vw,2.8rem);line-height:1;color:var(--gold2)}
+.hc.r span{color:#2F6FA8}
+.hc b{font-family:var(--ff-c);font-size:clamp(.5rem,.9vw,.66rem);letter-spacing:.16em;color:var(--ink);white-space:nowrap}
+.hc.l{transform:translateX(-62%) translateZ(-20px) rotateZ(-11deg) rotateY(16deg)}
+.hc.r{transform:translateX(62%) translateZ(-20px) rotateZ(11deg) rotateY(-16deg)}
+.status{background:#fff;border-color:var(--mint2);color:var(--ink)}
+.status i{animation:none;background:#3FA37A;box-shadow:0 0 0 3px rgba(63,163,122,.2)}
 .eyebrow{color:var(--gold2)}
-.hero h1{font-family:var(--ff-c);font-weight:600;font-size:clamp(2.7rem,5.6vw,5.2rem);line-height:1;letter-spacing:.02em;color:transparent;background:linear-gradient(180deg,#FFF7E2 0%,#F3DFA9 45%,#C9A961 100%);-webkit-background-clip:text;background-clip:text;text-shadow:none;filter:drop-shadow(0 0 22px rgba(243,223,169,.28))}
-.hero h1 span+span{font-style:normal;font-size:.78em;padding-left:.5em;background:linear-gradient(180deg,#E4FFF6,#8FDCC5);-webkit-background-clip:text;background-clip:text}
+.hero h1{font-family:var(--ff-c);font-weight:700;font-size:clamp(2.7rem,5.4vw,5rem);line-height:1.02;letter-spacing:.02em;color:#1B3150;text-shadow:none}
+.hero h1 span+span{font-style:normal;font-size:.78em;padding-left:.5em;color:#2F6FA8}
 .th-name{color:var(--gold2)}
-.role{color:var(--ink);font-family:var(--ff-d)}
+.role{color:var(--ink)}
 .intro{color:var(--ink2)}
-.spark{box-shadow:0 0 10px 2px rgba(243,223,169,.8)}
 
-/* section heads: Cinzel + small turning sigil */
-h2{font-family:var(--ff-c);font-weight:600;letter-spacing:.03em;color:#F6EBD0;font-size:clamp(1.9rem,3.6vw,3rem)}
-h3{color:var(--ink)}
-.sub{color:var(--ink2)}
-.section-head .symbol{position:relative;color:var(--gold2);background:radial-gradient(circle,#1C3442,#0A121F);box-shadow:0 0 24px rgba(230,201,138,.3)}
-.section-head .symbol::after{content:'';position:absolute;inset:-7px;border-radius:50%;border:1px dashed rgba(230,201,138,.55);animation:spin 24s linear infinite}
+/* sections */
+h2{font-family:var(--ff-c);font-weight:700;letter-spacing:.02em;color:#1B3150;font-size:clamp(1.9rem,3.6vw,3rem)}
+.section-head .symbol{color:var(--gold2);background:radial-gradient(circle,#fff,var(--sky));box-shadow:none}
 .section-head::after{background:linear-gradient(90deg,var(--gold),transparent)}
-section{border-bottom-color:var(--line)}
-.path-sub{color:var(--ink2)}
+.lead{color:#1B3150}
+.bodycopy p{color:#2B4565}
+.desc{color:#34506F;text-align:left;width:100%}
+.work .cap{text-align:left;width:100%}
 
-/* glowing glass tarot cards, tilt in 3D toward the pointer */
+/* cards: white with gold frame, lean toward the pointer in 3D */
 .tcard{transform:perspective(1200px) rotateX(var(--tx,0deg)) rotateY(var(--ty,0deg));transition:transform .5s cubic-bezier(.2,.7,.2,1)}
 .tcard.lit{transition:transform .12s}
-.face{background:var(--glass);border-color:rgba(201,169,97,.55);box-shadow:var(--shadow),inset 0 1px 0 rgba(255,255,255,.06)}
-.face::before{border-color:var(--gold3)}
-.face.front::after{content:'';position:absolute;inset:-1px;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .35s;background:radial-gradient(340px circle at var(--mx,50%) var(--my,30%),rgba(243,223,169,.16),transparent 60%);border:1px solid transparent}
-.tcard.lit .face.front::after{opacity:1}
-.tcard.lit .face.front{border-color:var(--gold2);box-shadow:var(--shadow),0 0 34px -6px rgba(230,201,138,.45)}
-.face.back{background:radial-gradient(circle at 50% 50%,rgba(243,223,169,.35) 0 10%,transparent 11%),repeating-conic-gradient(from 0deg,rgba(201,169,97,.2) 0 6deg,transparent 6deg 18deg),radial-gradient(circle,#173040,#0A1320 70%)}
-.face.back::after{background:rgba(10,17,29,.85);color:var(--gold2)}
-.ribbon{color:#0A1320;background:linear-gradient(180deg,#F3DFA9,#C9A961)}
-.arcana{color:var(--gold2)}
-.frame{background:var(--sky);border-color:var(--gold)}
-.plate{border-top-color:var(--gold3)}
-.reading{background:rgba(10,17,29,.88);border-color:var(--gold)}
-.reading small,.profile figcaption{color:var(--ink2)}
-.bodycopy p{color:#D6E3E1}
-.lead{color:#F6EBD0}
-.detail,.entry ul,.why,.nd{background:var(--glass);border-color:var(--line);box-shadow:var(--shadow)}
-.detail{border-top-color:var(--gold)}
-.detail div{border-bottom-color:rgba(201,169,97,.14)}
-.detail .v{color:var(--ink)}
-.fact{background:linear-gradient(160deg,rgba(27,58,58,.55),rgba(10,17,29,.8));border-color:var(--gold3)}
-.fact>b{color:var(--mint3);text-shadow:0 0 18px rgba(143,220,197,.4)}
-.emblem{border-color:rgba(143,220,197,.3);background:radial-gradient(ellipse at 50% 42%,rgba(243,223,169,.22),#0F2230 75%)}
-.skill:nth-child(2) .emblem{background:radial-gradient(ellipse at 50% 42%,rgba(191,221,245,.22),#0F1E30 75%)}
-.skill:nth-child(4) .emblem{background:radial-gradient(ellipse at 50% 42%,rgba(143,220,197,.2),#0E2229 75%)}
-.emblem::before,.emblem::after{border-color:rgba(143,220,197,.4)}
-.emblem::before{animation:spin 30s linear infinite;border-style:dashed}
-.emblem span{color:var(--gold2);text-shadow:0 0 18px rgba(243,223,169,.6)}
-.tag{background:rgba(95,175,154,.14);border-color:rgba(143,220,197,.35);color:#CFEFE5}
-.timeline{border-left-color:var(--gold)}
-.entry::before{background:var(--night2);text-shadow:0 0 10px rgba(243,223,169,.7)}
-.entry .co{color:var(--ink2)}
-.entry time small{color:var(--ink2)}
-.ach{background:linear-gradient(90deg,rgba(27,58,58,.8),rgba(20,38,58,.8));border:1px solid rgba(143,220,197,.25)}
-.nd small{color:var(--ink2)}
-.nd.dark{background:linear-gradient(150deg,#1F5A50,#173E48);color:#fff;border-color:var(--mint2)}
-.nd.cur{background:rgba(26,34,30,.9);border-color:var(--gold);box-shadow:0 0 28px rgba(230,201,138,.35)}
-.art{background:var(--sky);border-color:rgba(201,169,97,.6)}
-.badge{background:rgba(7,11,20,.85);border:1px solid var(--gold3)}
-.work h3{border-block-color:var(--gold3)}
-.desc{color:#CCDAD8;text-align:left;width:100%}
-.work .cap{text-align:left;width:100%}
-.stat{color:var(--mint3)}
-.meta{border-top-color:var(--line)}
-.extra img{border-color:var(--gold3)}
-.extra figcaption,.cap{color:var(--ink2)}
-.links a{background:rgba(14,24,38,.8);border-color:rgba(143,220,197,.4);color:var(--ink)}
-.links a:hover{background:rgba(95,175,154,.25)}
-.more{color:var(--gold2)}
+.tcard.lit .face.front{box-shadow:0 26px 44px -24px rgba(27,49,80,.5)}
+.face{background:var(--glass)}
+.face.back{background:radial-gradient(circle at 50% 50%,#fff 0 12%,transparent 13%),repeating-conic-gradient(from 0deg,rgba(195,161,94,.25) 0 6deg,transparent 6deg 18deg),radial-gradient(circle,#EAF5FD,#BFDDF5 75%)}
+.ribbon{color:#fff;background:linear-gradient(180deg,#5B93C6,#2F6FA8)}
+.emblem{border-color:var(--mint2);background:radial-gradient(ellipse at 50% 42%,#FFFBEF,var(--sky) 75%)}
+.skill:nth-child(2) .emblem,.skill:nth-child(4) .emblem{background:radial-gradient(ellipse at 50% 42%,#fff,#D6EAF9 75%)}
+.emblem::before,.emblem::after{border-color:#9CC3E3}
+.emblem span{animation:none;text-shadow:none}
+.tag{background:#E3F1FC;border-color:#B7D6EF;color:#1F4470}
+.entry::before{background:var(--night2)}
+.ach{background:linear-gradient(90deg,#DDEFFC,#EEF7FD);border:1px solid var(--line)}
+.fact{background:linear-gradient(160deg,#fff,#EEF7FD);border-color:var(--gold3)}
+.fact>b{color:#2F6FA8}
+.stat{color:#2F6FA8}
+.nd.dark{background:linear-gradient(150deg,#3D7DB8,#2F6FA8);border-color:#2F6FA8}
+.nd.cur{background:#FFFDF6;box-shadow:none}
+.detail div{border-bottom-color:#E1EDF7}
+.links a{background:#fff;border-color:var(--mint2)}
+.links a:hover{background:var(--sky)}
+.badge{background:rgba(27,49,80,.85)}
 /* activity: the main photo plus two different ones, each shown once, never cropped */
 .trio{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}
-.trio button{padding:0;border:1px solid rgba(201,169,97,.5);border-radius:12px;overflow:hidden;background:var(--sky)}
+.trio button{padding:0;border:1px solid var(--gold);border-radius:12px;overflow:hidden;background:var(--sky)}
 .trio img{width:100%;height:auto;transition:transform .6s}
-.trio button:hover img{transform:scale(1.04)}
-.contact{background:radial-gradient(ellipse at center,rgba(95,175,154,.18),transparent 65%)}
-.contact p{color:var(--ink2)}
-.clist b{color:var(--gold2)}
-footer{color:var(--ink2);border-top-color:var(--line)}
+.trio button:hover img{transform:scale(1.03)}
+.contact{background:radial-gradient(ellipse at center,rgba(255,255,255,.9),transparent 65%)}
 dialog{color:var(--ink)}
-dialog::backdrop{background:rgba(3,6,12,.72)}
-.toast:not(.show){visibility:hidden;transition:transform .4s,visibility 0s .4s}
-.sheet{background:linear-gradient(165deg,#111D2C,#09111C);border-color:var(--gold)}
-.m-img{background:linear-gradient(160deg,#10263A,#0E2A2A)}
+dialog::backdrop{background:rgba(27,49,80,.45)}
+.sheet{background:linear-gradient(165deg,#fff,#EEF7FD)}
+.m-img{background:linear-gradient(160deg,#DDEFFC,#CFE6F8)}
 .m-img.many{justify-content:flex-start;overflow:auto;max-height:calc(100svh - 24px)}
 .m-img.many>img{max-height:none}
-.m-body .desc{color:#D6E3E1}
-.x{background:#0A1320;color:var(--gold2)}
-.fx i{background:radial-gradient(circle,#fff,#F3DCA0 60%,transparent 70%)}
-.fx i.st{color:#F3DFA9}
-.toast{background:#F3DFA9;color:#1A1408}
+.toast:not(.show){visibility:hidden;transition:transform .4s,visibility 0s .4s}
+.fx{display:none}
 @media (max-width:860px){
-  .nav-links{background:#0A111D;border-bottom-color:var(--line)}
-  .nav-links a{border-bottom-color:rgba(201,169,97,.14)}
+  .nav-links{background:#EAF5FD}
   .hero{min-height:0}
-  .hero-inner{grid-template-columns:minmax(0,1fr);padding-block:24px 56px;gap:4px}
-  .stage{grid-column:1;width:min(100%,380px)}
+  .hero-inner{grid-template-columns:minmax(0,1fr);padding-block:20px 56px;gap:8px}
+  .stage{grid-column:1;width:min(100%,440px)}
   .hero-copy{grid-column:1;grid-row:2}
+  .deck{width:32%}
   .m-img.many{max-height:none;overflow:visible}
 }
-@media (max-width:400px){.hero h1{font-size:2.35rem}.stage{width:min(100%,320px)}}
+@media (max-width:640px){.works,.skills-grid{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:400px){.hero h1{font-size:2.35rem}.meta{grid-template-columns:minmax(0,1fr)}.meta dd{margin-bottom:4px}}
 @media (max-width:340px){.hero h1{font-size:2.1rem}}
-@media (prefers-reduced-motion:reduce){.deck,.tcard{transform:none}#flies{display:none}}
+@media (prefers-reduced-motion:reduce){.deck,.tcard{transform:none}}
 @media print{
-  #flies,.stage,body::before{display:none!important}
+  .stage{display:none!important}
   body,.face,.detail,.entry ul,.why,.nd,.fact{background:#fff!important;color:#1F4147!important}
   .hero h1,h2,.lead,.bodycopy p,.desc{color:#1F4147!important;-webkit-text-fill-color:#1F4147;filter:none}
   header,.edit-banner,.hero-art,.starfield,.actions,.upload,.more,.fx,.toast,footer,.mobile-toggle,figcaption,.face.back,.ribbon,dialog{display:none!important}
@@ -466,7 +420,6 @@ dialog::backdrop{background:rgba(3,6,12,.72)}
 </head>
 <body>
 <a class="skip" href="#about">ข้ามไปที่ประวัติ</a>
-<canvas id="flies" aria-hidden="true"></canvas>
 <header id="top"><nav>
   <a class="brand" href="#home"><span class="sigil" aria-hidden="true">☾</span><span>DARUNEE <em>PAMONATA</em></span></a>
   <div class="nav-links" id="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Journey</a><a href="#path">Path</a><a href="#works">Gallery</a><a href="#contact">Contact</a></div>
@@ -480,13 +433,12 @@ dialog::backdrop{background:rgba(3,6,12,.72)}
 </div>
 
 <div class="hero" id="home">
-  <div class="starfield" id="stars" aria-hidden="true"></div>
   <div class="hero-inner">
     <div class="stage" id="stage" aria-hidden="true">
-      <svg class="rune" viewBox="0 0 400 400"><defs><path id="rp" d="M200,200 m-160,0 a160,160 0 1,1 320,0 a160,160 0 1,1 -320,0"/></defs><g class="r1"><circle cx="200" cy="200" r="194"/><circle cx="200" cy="200" r="186"/><g class="tk"><line x1="200" y1="14" x2="200" y2="30" transform="rotate(0 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(5 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(10 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(15 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(20 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(25 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(30 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(35 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(40 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(45 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(50 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(55 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(60 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(65 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(70 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(75 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(80 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(85 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(90 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(95 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(100 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(105 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(110 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(115 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(120 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(125 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(130 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(135 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(140 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(145 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(150 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(155 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(160 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(165 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(170 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(175 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(180 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(185 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(190 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(195 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(200 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(205 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(210 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(215 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(220 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(225 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(230 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(235 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(240 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(245 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(250 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(255 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(260 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(265 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(270 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(275 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(280 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(285 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(290 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(295 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(300 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(305 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(310 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(315 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(320 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(325 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(330 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(335 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(340 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(345 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(350 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(355 200 200)"/></g></g><g class="r2"><circle cx="200" cy="200" r="172"/><circle cx="200" cy="200" r="148"/><text><textPath href="#rp">ᚠᚢᚦᚨᚱᚲᚷᚹᚺᚾᛁᛃᛇᛈᛉᛊᛏᛒᛖᛗᛚᛜᛞᛟ ✦ ᚠᚢᚦᚨᚱᚲᚷᚹᚺᚾᛁᛃᛇᛈᛉᛊᛏᛒᛖᛗᛚᛜᛞᛟ ✦ </textPath></text></g><g class="r3"><polygon points="200.0,50.0 265.1,335.1 82.7,106.5 346.2,233.4 53.8,233.4 317.3,106.5 134.9,335.1"/><circle cx="200" cy="200" r="66"/><circle cx="200" cy="200" r="58" class="dot"/></g></svg>
+      <svg class="rune" viewBox="0 0 400 400"><circle cx="200" cy="200" r="196" class="rim"/><circle cx="200" cy="200" r="186"/><g class="tk"><line x1="200" y1="10" x2="200" y2="26" transform="rotate(0 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(6 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(12 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(18 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(24 200 200)"/><line x1="200" y1="10" x2="200" y2="26" transform="rotate(30 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(36 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(42 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(48 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(54 200 200)"/><line x1="200" y1="10" x2="200" y2="26" transform="rotate(60 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(66 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(72 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(78 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(84 200 200)"/><line x1="200" y1="10" x2="200" y2="26" transform="rotate(90 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(96 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(102 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(108 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(114 200 200)"/><line x1="200" y1="10" x2="200" y2="26" transform="rotate(120 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(126 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(132 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(138 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(144 200 200)"/><line x1="200" y1="10" x2="200" y2="26" transform="rotate(150 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(156 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(162 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(168 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(174 200 200)"/><line x1="200" y1="10" x2="200" y2="26" transform="rotate(180 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(186 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(192 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(198 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(204 200 200)"/><line x1="200" y1="10" x2="200" y2="26" transform="rotate(210 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(216 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(222 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(228 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(234 200 200)"/><line x1="200" y1="10" x2="200" y2="26" transform="rotate(240 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(246 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(252 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(258 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(264 200 200)"/><line x1="200" y1="10" x2="200" y2="26" transform="rotate(270 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(276 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(282 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(288 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(294 200 200)"/><line x1="200" y1="10" x2="200" y2="26" transform="rotate(300 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(306 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(312 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(318 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(324 200 200)"/><line x1="200" y1="10" x2="200" y2="26" transform="rotate(330 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(336 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(342 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(348 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(354 200 200)"/></g><circle cx="200" cy="200" r="146"/><g class="num"><text x="200.0" y="37.0">I</text><text x="281.5" y="58.8">II</text><text x="341.2" y="118.5">III</text><text x="363.0" y="200.0">IV</text><text x="341.2" y="281.5">V</text><text x="281.5" y="341.2">VI</text><text x="200.0" y="363.0">VII</text><text x="118.5" y="341.2">VIII</text><text x="58.8" y="281.5">IX</text><text x="37.0" y="200.0">X</text><text x="58.8" y="118.5">XI</text><text x="118.5" y="58.8">XII</text></g><g class="sp"><line x1="200.0" y1="148.0" x2="200.0" y2="54.0"/><line x1="236.8" y1="163.2" x2="303.2" y2="96.8"/><line x1="252.0" y1="200.0" x2="346.0" y2="200.0"/><line x1="236.8" y1="236.8" x2="303.2" y2="303.2"/><line x1="200.0" y1="252.0" x2="200.0" y2="346.0"/><line x1="163.2" y1="236.8" x2="96.8" y2="303.2"/><line x1="148.0" y1="200.0" x2="54.0" y2="200.0"/><line x1="163.2" y1="163.2" x2="96.8" y2="96.8"/><circle cx="200.0" cy="54.0" r="5" class="k"/><circle cx="303.2" cy="96.8" r="5" class="k"/><circle cx="346.0" cy="200.0" r="5" class="k"/><circle cx="303.2" cy="303.2" r="5" class="k"/><circle cx="200.0" cy="346.0" r="5" class="k"/><circle cx="96.8" cy="303.2" r="5" class="k"/><circle cx="54.0" cy="200.0" r="5" class="k"/><circle cx="96.8" cy="96.8" r="5" class="k"/></g><circle cx="200" cy="200" r="104" class="thin"/><circle cx="200" cy="200" r="52"/><circle cx="200" cy="200" r="40" class="thin"/></svg>
       <div class="deck" id="deck">
-        <div class="hc l"><span>☽</span><b>THE MOON</b></div>
-        <div class="hc r"><span>✶</span><b>THE STAR</b></div>
+        <div class="hc l"><span>☽</span></div>
+        <div class="hc r"><span>✶</span></div>
         <div class="hc c"><img src="images/card-sun.jpg" alt=""></div>
       </div>
     </div>
@@ -515,9 +467,9 @@ dialog::backdrop{background:rgba(3,6,12,.72)}
         <div class="inner"><div class="face front">
           <span class="ribbon">XIX</span>
           <div class="frame"><img data-img="profile" src="images/hero-darunee.jpg" alt="ดารุณี ปะโมนะตา"></div>
-          <div class="plate"><span class="arcana">THE SUN</span><b data-edit="profile.name" data-single>Darunee Pamonata</b></div>
+          <div class="plate"><span class="arcana">THE SUN</span><b data-edit="profile.name" data-single><span class="w">Darunee Pamonata</span></b></div>
         </div><div class="face back">
-          <div class="reading"><span class="big">✦</span><p class="q">“Good marketing starts with good data.”</p><p><span class="w">การตลาดที่ดี</span> <span class="w">เริ่มจากข้อมูลที่ดี</span></p><small><span class="w">แตะเพื่อพลิกกลับ</span></small></div>
+          <div class="reading"><span class="big">✦</span><p class="q"><span class="w">“Good marketing starts</span> <span class="w">with good data.”</span></p><p><span class="w">การตลาดที่ดี</span> <span class="w">เริ่มจากข้อมูลที่ดี</span></p><small><span class="w">แตะเพื่อพลิกกลับ</span></small></div>
         </div></div>
       </div>
       <figcaption><span class="w">แตะไพ่เพื่อพลิก</span> ✧</figcaption>
@@ -526,11 +478,11 @@ dialog::backdrop{background:rgba(3,6,12,.72)}
     <div>
       <p class="lead" data-edit="about.lead"><span class="nw">Digital Marketing</span> <span class="nw">&amp; AI Specialist</span> <span class="w">ประสบการณ์จริง 5 ปี</span></p>
       <div class="bodycopy">
-        <p data-edit="about.p0"><span class="w">ประยุกต์ใช้</span> AI (Claude <span class="w">และ</span> Google Apps Script) <span class="w">เพื่อดึง</span> <span class="w">วิเคราะห์</span> <span class="w">และจัดการข้อมูล</span> Engagement <span class="w">และยอดขายแบบอัตโนมัติ</span> <span class="w">พร้อมจัดทำ</span> <b>Dashboard</b> <span class="w">เพื่อสนับสนุนการตัดสินใจ</span><wbr><span class="w">ของผู้บริหาร</span></p>
-        <p data-edit="about.p1"><span class="w">มีประสบการณ์ด้านการวางแผน</span><wbr><span class="w">และดูแลการตลาดออนไลน์</span> <span class="w">ครอบคลุม</span> Content Marketing, SEO, Social Media (Facebook, LINE OA, TikTok <span class="w">และ</span> YouTube), <span class="w">โฆษณาออนไลน์,</span> KOL / Influencer Marketing, WordPress, Landing Page <span class="w">และ</span> <b><span class="w">AI-Assisted</span> Web Development</b> <span class="w">รวมถึงการประสานงานโครงการ</span><wbr><span class="w">และการพัฒนาธุรกิจ</span> <span class="w">เพื่อสนับสนุนการเติบโต</span><wbr><span class="w">ขององค์กร</span></p>
+        <p data-edit="about.p0"><span class="w">ประยุกต์ใช้</span> <span class="w">AI (Claude</span> <span class="w">และ</span> <span class="w">Google Apps Script)</span> <span class="w">เพื่อดึง</span> <span class="w">วิเคราะห์</span> <span class="w">และจัดการข้อมูล</span> Engagement <span class="w">และยอดขายแบบอัตโนมัติ</span> <span class="w">พร้อมจัดทำ</span> <b>Dashboard</b> <span class="w">เพื่อสนับสนุนการตัดสินใจ</span><wbr><span class="w">ของผู้บริหาร</span></p>
+        <p data-edit="about.p1"><span class="w">มีประสบการณ์ด้านการวางแผน</span><wbr><span class="w">และดูแลการตลาดออนไลน์</span> <span class="w">ครอบคลุม</span> <span class="w">Content Marketing,</span> <span class="w">SEO,</span> <span class="w">Social Media (Facebook,</span> <span class="w">LINE OA,</span> <span class="w">TikTok</span> <span class="w">และ</span> YouTube), <span class="w">โฆษณาออนไลน์,</span> <span class="w">KOL /</span> <span class="w">Influencer Marketing,</span> <span class="w">WordPress,</span> <span class="w">Landing Page</span> <span class="w">และ</span> <b><span class="w">AI-Assisted</span> <span class="w">Web Development</span></b> <span class="w">รวมถึงการประสานงานโครงการ</span><wbr><span class="w">และการพัฒนาธุรกิจ</span> <span class="w">เพื่อสนับสนุนการเติบโต</span><wbr><span class="w">ขององค์กร</span></p>
         <p data-edit="about.interest"><b><span class="w">ความสนใจด้านอาชีพ:</span></b> <span class="nw"><span class="w">สาย</span> Marketing Data Analytics</span> <span class="nw">— <span class="w">จุดตัดของ</span> Digital Marketing</span> <span class="nw"><span class="w">และ</span> Data Analysis</span></p>
       </div>
-      <div class="detail"><div><span class="k"><span class="w">ตำแหน่งปัจจุบัน</span></span><span class="v" data-edit="detail.cur">Digital Marketing</span></div><div><span class="k"><span class="w">บริษัท</span></span><span class="v" data-edit="detail.company"><span class="w">บริษัท ซินด้า</span> <span class="w">(ประเทศไทย) จำกัด</span></span></div><div><span class="k"><span class="w">การศึกษา</span></span><span class="v" data-edit="detail.edu0"><span class="w">วิศวกรรมสำรวจ</span> <span class="w">ม.กรุงเทพธนบุรี</span> · <span class="w">จบ</span> 2563</span></div><div><span class="k"><span class="w">ฝึกงาน</span></span><span class="v" data-edit="detail.edu1"><span class="w">กรมชลประทาน</span> <span class="w">จ.ชลบุรี</span> 4 <span class="w">เดือน</span></span></div><div><span class="k"><span class="w">Part-time</span></span><span class="v" data-edit="detail.edu2">THREE BEAR PASTRY</span></div><div><span class="k"><span class="w">ภาษา</span></span><span class="v" data-edit="detail.edu3"><span class="w">ไทย</span> (Native) · <span class="w">อังกฤษ</span> <span class="w">(อ่าน/เขียนได้ดี)</span></span></div></div>
+      <div class="detail"><div><span class="k"><span class="w">ตำแหน่งปัจจุบัน</span></span><span class="v" data-edit="detail.cur"><span class="w">Digital Marketing</span></span></div><div><span class="k"><span class="w">บริษัท</span></span><span class="v" data-edit="detail.company"><span class="w">บริษัท ซินด้า</span> <span class="w">(ประเทศไทย) จำกัด</span></span></div><div><span class="k"><span class="w">การศึกษา</span></span><span class="v" data-edit="detail.edu0"><span class="w">วิศวกรรมสำรวจ</span> <span class="w">ม.กรุงเทพธนบุรี</span> · <span class="w">จบ</span> 2563</span></div><div><span class="k"><span class="w">ฝึกงาน</span></span><span class="v" data-edit="detail.edu1"><span class="w">กรมชลประทาน</span> <span class="w">จ.ชลบุรี</span> 4 <span class="w">เดือน</span></span></div><div><span class="k"><span class="w">Part-time</span></span><span class="v" data-edit="detail.edu2"><span class="w">THREE BEAR PASTRY</span></span></div><div><span class="k"><span class="w">ภาษา</span></span><span class="v" data-edit="detail.edu3"><span class="w">ไทย</span> <span class="w">(Native) ·</span> <span class="w">อังกฤษ</span> <span class="w">(อ่าน/เขียนได้ดี)</span></span></div></div>
       <div class="facts"><div class="fact"><b data-edit="fact0.b" data-single>5+</b><span data-edit="fact0.t"><span class="nw"><span class="w">ปี</span> <span class="w">ประสบการณ์</span></span> <span class="nw">Digital Marketing</span></span></div><div class="fact"><b data-edit="fact1.b" data-single>9</b><span data-edit="fact1.t"><span class="nw"><span class="w">ระบบที่พัฒนาด้วย</span> AI</span> <span class="nw"><span class="w">ใช้งานจริง</span></span></span></div><div class="fact"><b data-edit="fact2.b" data-single>100+</b><span data-edit="fact2.t"><span class="nw"><span class="w">รอบ</span> Company Visit</span> <span class="nw">(IR / PR)</span></span></div><div class="fact"><b data-edit="fact3.b" data-single><span class="w">On-tour</span></b><span data-edit="fact3.t"><span class="nw"><span class="w">กิจกรรมหน้าร้าน</span></span> <span class="nw"><span class="w">กรุงเทพฯ</span> · <span class="w">พัทยา</span> · <span class="w">ชลบุรี</span></span></span></div></div>
     </div>
   </div>
@@ -543,7 +495,7 @@ dialog::backdrop{background:rgba(3,6,12,.72)}
     <span class="ribbon">I</span>
     <div class="emblem" aria-hidden="true"><span>☀</span><i>✧</i></div>
     <div class="arcana">THE MAGICIAN</div>
-    <h3 data-edit="skill0.title" data-single>AI Tools &amp; Workflow</h3>
+    <h3 data-edit="skill0.title" data-single><span class="w">AI Tools &amp; Workflow</span></h3>
     <div class="tags"><span class="tag" data-edit="skill0.c0" data-single>Claude</span><span class="tag" data-edit="skill0.c1" data-single>ChatGPT</span><span class="tag" data-edit="skill0.c2" data-single>Gemini</span><span class="tag" data-edit="skill0.c3" data-single>NotebookLM</span><span class="tag" data-edit="skill0.c4" data-single>Notion AI</span><span class="tag" data-edit="skill0.c5" data-single>Codex</span><span class="tag" data-edit="skill0.c6" data-single>GitHub</span><span class="tag" data-edit="skill0.c7" data-single>Vercel</span></div>
   </div><div class="face back" aria-hidden="true"></div></div>
 </article><article class="tcard skill deal" style="--d:1">
@@ -551,7 +503,7 @@ dialog::backdrop{background:rgba(3,6,12,.72)}
     <span class="ribbon">II</span>
     <div class="emblem" aria-hidden="true"><span>☽</span><i>✧</i></div>
     <div class="arcana">THE HIGH PRIESTESS</div>
-    <h3 data-edit="skill1.title" data-single>Data Analysis</h3>
+    <h3 data-edit="skill1.title" data-single><span class="w">Data Analysis</span></h3>
     <div class="tags"><span class="tag" data-edit="skill1.c0" data-single>Google Apps Script</span><span class="tag" data-edit="skill1.c1" data-single>Data Dashboard</span><span class="tag" data-edit="skill1.c2" data-single>Data Visualization</span><span class="tag" data-edit="skill1.c3" data-single>Sales Report</span><span class="tag" data-edit="skill1.c4" data-single>Monthly Report</span></div>
   </div><div class="face back" aria-hidden="true"></div></div>
 </article><article class="tcard skill deal" style="--d:2">
@@ -559,7 +511,7 @@ dialog::backdrop{background:rgba(3,6,12,.72)}
     <span class="ribbon">VII</span>
     <div class="emblem" aria-hidden="true"><span>✶</span><i>✧</i></div>
     <div class="arcana">THE CHARIOT</div>
-    <h3 data-edit="skill2.title" data-single>Performance Marketing</h3>
+    <h3 data-edit="skill2.title" data-single><span class="w">Performance Marketing</span></h3>
     <div class="tags"><span class="tag" data-edit="skill2.c0" data-single>Facebook Ads</span><span class="tag" data-edit="skill2.c1" data-single>TikTok Ads</span><span class="tag" data-edit="skill2.c2" data-single>Google Ads</span><span class="tag" data-edit="skill2.c3" data-single>ROAS Tracking</span><span class="tag" data-edit="skill2.c4" data-single>Custom Audience</span><span class="tag" data-edit="skill2.c5" data-single>SEO / GEO Blog</span><span class="tag" data-edit="skill2.c6" data-single>LINE OA</span><span class="tag" data-edit="skill2.c7" data-single>Content Plan</span></div>
   </div><div class="face back" aria-hidden="true"></div></div>
 </article><article class="tcard skill deal" style="--d:3">
@@ -567,7 +519,7 @@ dialog::backdrop{background:rgba(3,6,12,.72)}
     <span class="ribbon">IV</span>
     <div class="emblem" aria-hidden="true"><span>♔</span><i>✧</i></div>
     <div class="arcana">THE EMPEROR</div>
-    <h3 data-edit="skill3.title" data-single>Marketing Ops</h3>
+    <h3 data-edit="skill3.title" data-single><span class="w">Marketing Ops</span></h3>
     <div class="tags"><span class="tag" data-edit="skill3.c0" data-single>Activity Marketing</span><span class="tag" data-edit="skill3.c1" data-single>Influencer / KOL</span><span class="tag" data-edit="skill3.c2" data-single>IR / PR</span><span class="tag" data-edit="skill3.c3" data-single>Event &amp; <span class="w">In-store</span></span><span class="tag" data-edit="skill3.c4" data-single>PC Brief</span><span class="tag" data-edit="skill3.c5" data-single>Production</span><span class="tag" data-edit="skill3.c6" data-single>Google Workspace</span><span class="tag" data-edit="skill3.c7" data-single>GitHub Pages</span></div>
   </div><div class="face back" aria-hidden="true"></div></div>
 </article></div>
@@ -576,23 +528,23 @@ dialog::backdrop{background:rgba(3,6,12,.72)}
 <section id="experience">
   <div class="section-head"><span class="symbol">⌛</span><div><h2>The Journey</h2><p class="sub">ประสบการณ์การทำงาน</p></div></div>
   <div class="timeline"><article class="entry cur" id="now">
-  <time><span data-edit="job0.yr" data-single>2569 – <span class="w">ปัจจุบัน</span></span> <small data-edit="job0.dt" data-single><span class="w">ก.ค.</span> 2569 – <span class="w">ปัจจุบัน</span></small></time>
-  <h3 data-edit="job0.title" data-single>Digital Marketing</h3>
+  <time><span data-edit="job0.yr" data-single><span class="w">2569 –</span> <span class="w">ปัจจุบัน</span></span> <small data-edit="job0.dt" data-single><span class="w">ก.ค.</span> <span class="w">2569 –</span> <span class="w">ปัจจุบัน</span></small></time>
+  <h3 data-edit="job0.title" data-single><span class="w">Digital Marketing</span></h3>
   <p class="co" data-edit="job0.co"><span class="nw"><span class="w">บริษัท</span> <span class="w">ซินด้า</span> <span class="w">(ประเทศไทย)</span> <span class="w">จำกัด</span></span></p>
-  <ul><li data-edit="job0.i0"><span class="w">วางแผนและยิง</span> <b>Facebook / TikTok Ads</b> <span class="w">ให้โปรโมชันห้าง</span> (HomePro, Index, Siam Paragon <span class="w">และอื่นๆ)</span> <span class="w">และเพจในเครือ</span> <span class="w">สร้าง</span> Custom Audience <span class="w">รายสาขา</span> <span class="w">วางแผนโฆษณาบน</span> ChatGPT <span class="w">และสรุป</span> MEMO <span class="w">ค่าโฆษณารายเดือน</span></li><li data-edit="job0.i1"><span class="w">ดึงข้อมูล</span> Engagement <span class="w">และ</span> Ads <span class="w">ทุกช่องทางรายสัปดาห์/รายเดือน</span> <span class="w">จัดทำ</span> <b>Monthly Report</b> <span class="w">และวิเคราะห์ผลแคมเปญ</span></li><li data-edit="job0.i2"><span class="w">ดูแลเว็บไซต์</span> (MakeWebEasy) <span class="w">เขียน</span> Blog <span class="w">รายเดือนและ</span> FAQ <span class="w">ตามแนวทาง</span> <b>SEO / GEO / AEO</b> <span class="w">อัปเดต</span> <span class="w">E-Catalog</span> <span class="w">ทุกห้าง</span> <span class="w">และวาง</span> Tagging / Rich Menu <span class="w">ของ</span> <b>LINE OA</b></li><li data-edit="job0.i3"><span class="w">วางแผนแคมเปญ</span><wbr><span class="w">และกิจกรรมร่วมกับห้าง</span> (Bloom While You Sleep, <span class="w">นอนปุ๊บรับปั๊บ,</span> <span class="w">Trade-In</span>) <span class="w">จัดทำไฟล์เสนอกิจกรรม</span><wbr><span class="w">ให้ห้าง</span> <span class="w">บรีฟ/คู่มือ</span><wbr><span class="w">และสอนหน้างานให้</span> <b>PC <span class="w">ประจำสาขา</span></b> <span class="w">รวมถึงจัดทำ</span> Digital Year Plan 2027</li><li data-edit="job0.i4"><span class="w">จัด</span> <b>Activity Marketing <span class="w">หน้าร้าน</span> (<span class="w">On-tour</span>)</b> <span class="w">เพื่อสนับสนุนฝ่ายขาย</span> <span class="w">เกือบทุกสาขา</span><wbr><span class="w">ในกรุงเทพฯ</span> <span class="w">พัทยา</span> <span class="w">และชลบุรี</span> <span class="w">ช่วยให้ฝ่ายขาย</span><wbr><span class="w">ได้ยอดขาย</span><wbr><span class="w">กลับมาเพิ่มขึ้น</span></li><li data-edit="job0.i5"><span class="w">เก็บและรวบรวม</span> <b>Data <span class="w">กิจกรรม</span></b><span class="w">ทั้งหมด</span> <span class="w">ทั้งข้อมูลลูกค้า</span><wbr><span class="w">จากฟอร์ม</span> PC <span class="w">ยอดผู้ร่วมกิจกรรม</span> <span class="w">และผลรายสาขา</span> <span class="w">เพื่อสรุปรายงานผลแคมเปญ</span></li><li data-edit="job0.i6"><b><span class="w">วิเคราะห์คู่แข่ง</span></b> <span class="w">เก็บข้อมูลโฆษณา</span><wbr><span class="w">ของคู่แข่ง</span> 3 <span class="w">แบรนด์</span> <span class="w">ศึกษา</span> SEO / GEO <span class="w">ของคู่แข่ง</span> <span class="w">และลงพื้น</span><wbr><span class="w">ที่สำรวจตลาด</span> <span class="w">เพื่อใช้วางกลยุทธ์</span></li><li data-edit="job0.i7"><span class="w">ร่วมวางแผน</span><b><span class="w">เปิดตัวสินค้าใหม่</span> <span class="w">(เก้าอี้นวด)</span></b> <span class="w">จัดทำ</span> Brand Book, Presentation, <span class="w">ตารางเปรียบเทียบรุ่นกับแบรนด์อื่น</span> <span class="w">และเว็บไซต์จำลอง</span> (Preview Product) <span class="w">ด้วย</span> <span class="w">AI-Assisted</span> Development</li></ul>
+  <ul><li data-edit="job0.i0"><span class="w">วางแผนและยิง</span> <b><span class="w">Facebook /</span> <span class="w">TikTok Ads</span></b> <span class="w">ให้โปรโมชันห้าง</span> <span class="w">(HomePro,</span> <span class="w">Index,</span> <span class="w">Siam Paragon</span> <span class="w">และอื่นๆ)</span> <span class="w">และเพจในเครือ</span> <span class="w">สร้าง</span> <span class="w">Custom Audience</span> <span class="w">รายสาขา</span> <span class="w">วางแผนโฆษณาบน</span> ChatGPT <span class="w">และสรุป</span> MEMO <span class="w">ค่าโฆษณารายเดือน</span></li><li data-edit="job0.i1"><span class="w">ดึงข้อมูล</span> Engagement <span class="w">และ</span> Ads <span class="w">ทุกช่องทางรายสัปดาห์/รายเดือน</span> <span class="w">จัดทำ</span> <b><span class="w">Monthly Report</span></b> <span class="w">และวิเคราะห์ผลแคมเปญ</span></li><li data-edit="job0.i2"><span class="w">ดูแลเว็บไซต์</span> (MakeWebEasy) <span class="w">เขียน</span> Blog <span class="w">รายเดือนและ</span> FAQ <span class="w">ตามแนวทาง</span> <b><span class="w">SEO /</span> <span class="w">GEO /</span> <span class="w">AEO</span></b> <span class="w">อัปเดต</span> <span class="w">E-Catalog</span> <span class="w">ทุกห้าง</span> <span class="w">และวาง</span> <span class="w">Tagging /</span> <span class="w">Rich Menu</span> <span class="w">ของ</span> <b><span class="w">LINE OA</span></b></li><li data-edit="job0.i3"><span class="w">วางแผนแคมเปญ</span><wbr><span class="w">และกิจกรรมร่วมกับห้าง</span> <span class="w">(Bloom While You Sleep,</span> <span class="w">นอนปุ๊บรับปั๊บ,</span> <span class="w">Trade-In</span>) <span class="w">จัดทำไฟล์เสนอกิจกรรม</span><wbr><span class="w">ให้ห้าง</span> <span class="w">บรีฟ/คู่มือ</span><wbr><span class="w">และสอนหน้างานให้</span> <b>PC <span class="w">ประจำสาขา</span></b> <span class="w">รวมถึงจัดทำ</span> <span class="w">Digital Year Plan 2027</span></li><li data-edit="job0.i4"><span class="w">จัด</span> <b><span class="w">Activity Marketing</span> <span class="w">หน้าร้าน</span> (<span class="w">On-tour</span>)</b> <span class="w">เพื่อสนับสนุนฝ่ายขาย</span> <span class="w">เกือบทุกสาขา</span><wbr><span class="w">ในกรุงเทพฯ</span> <span class="w">พัทยา</span> <span class="w">และชลบุรี</span> <span class="w">ช่วยให้ฝ่ายขาย</span><wbr><span class="w">ได้ยอดขาย</span><wbr><span class="w">กลับมาเพิ่มขึ้น</span></li><li data-edit="job0.i5"><span class="w">เก็บและรวบรวม</span> <b>Data <span class="w">กิจกรรม</span></b><span class="w">ทั้งหมด</span> <span class="w">ทั้งข้อมูลลูกค้า</span><wbr><span class="w">จากฟอร์ม</span> PC <span class="w">ยอดผู้ร่วมกิจกรรม</span> <span class="w">และผลรายสาขา</span> <span class="w">เพื่อสรุปรายงานผลแคมเปญ</span></li><li data-edit="job0.i6"><b><span class="w">วิเคราะห์คู่แข่ง</span></b> <span class="w">เก็บข้อมูลโฆษณา</span><wbr><span class="w">ของคู่แข่ง</span> 3 <span class="w">แบรนด์</span> <span class="w">ศึกษา</span> <span class="w">SEO /</span> <span class="w">GEO</span> <span class="w">ของคู่แข่ง</span> <span class="w">และลงพื้น</span><wbr><span class="w">ที่สำรวจตลาด</span> <span class="w">เพื่อใช้วางกลยุทธ์</span></li><li data-edit="job0.i7"><span class="w">ร่วมวางแผน</span><b><span class="w">เปิดตัวสินค้าใหม่</span> <span class="w">(เก้าอี้นวด)</span></b> <span class="w">จัดทำ</span> <span class="w">Brand Book,</span> <span class="w">Presentation,</span> <span class="w">ตารางเปรียบเทียบรุ่นกับแบรนด์อื่น</span> <span class="w">และเว็บไซต์จำลอง</span> <span class="w">(Preview Product)</span> <span class="w">ด้วย</span> <span class="w">AI-Assisted</span> Development</li></ul>
   <p class="ach"><em>Achievement</em> <span data-edit="job0.ach"><span class="w">ฝ่ายขายได้ยอดขาย</span><wbr><span class="w">กลับมาเพิ่มขึ้น</span> <span class="w">จากกิจกรรม</span> <span class="w">On-tour</span></span></p>
 </article><article class="entry" id="history">
-  <time><span data-edit="job1.yr" data-single>2568 – 2569</span> <small data-edit="job1.dt" data-single><span class="w">ต.ค.</span> 2568 – <span class="w">มิ.ย.</span> 2569</small></time>
+  <time><span data-edit="job1.yr" data-single><span class="w">2568 – 2569</span></span> <small data-edit="job1.dt" data-single><span class="w">ต.ค.</span> <span class="w">2568 –</span> <span class="w">มิ.ย.</span> 2569</small></time>
   <h3 data-edit="job1.title" data-single><span class="nw">Secretary &amp;</span> <span class="nw">Coordinating Assistant</span></h3>
   <p class="co" data-edit="job1.co"><span class="nw"><span class="w">บริษัท</span> <span class="w">อินสไปเรชั่น</span> <span class="w">ดีไซน์</span> <span class="w">จำกัด</span></span></p>
-  <ul><li data-edit="job1.i0"><span class="w">บริหารตารางงานผู้บริหาร</span> <span class="w">นัดหมายประชุม</span> <span class="w">ประสานงานทุกแผนก</span><wbr><span class="w">ให้เสร็จตรงเวลา</span></li><li data-edit="job1.i1"><span class="w">ใช้</span> AI (Claude / NotebookLM) <span class="w">ช่วยร่างเอกสาร</span> <span class="w">สรุปประชุม</span> <span class="w">จัดระบบข้อมูล</span> <span class="w">ลดเวลางานเอกสารได้อย่างมีนัยสำคัญ</span></li><li data-edit="job1.i2"><span class="w">ดึงข้อมูลยอดขายและ</span> Engagement <span class="w">จากหลายช่องทางอัตโนมัติผ่าน</span> <b>Google Apps Script <span class="w">และ</span> API</b></li><li data-edit="job1.i3"><span class="w">ใช้</span> Claude <span class="w">วิเคราะห์ข้อมูล</span> <span class="w">ตีความ</span> Trend <span class="w">สร้าง</span> <b>Data Visualization</b> <span class="w">นำเสนอผู้บริหารรายเดือน</span></li><li data-edit="job1.i4"><span class="w">ค้นหา</span> <span class="w">ติดต่อ</span> <span class="w">เจรจาดีลงาน</span> <b>KOL</b> <span class="w">จัด</span> Briefing <span class="w">และติดตาม</span> Performance <span class="w">ครบถ้วน</span></li></ul>
+  <ul><li data-edit="job1.i0"><span class="w">บริหารตารางงานผู้บริหาร</span> <span class="w">นัดหมายประชุม</span> <span class="w">ประสานงานทุกแผนก</span><wbr><span class="w">ให้เสร็จตรงเวลา</span></li><li data-edit="job1.i1"><span class="w">ใช้</span> <span class="w">AI (Claude /</span> <span class="w">NotebookLM)</span> <span class="w">ช่วยร่างเอกสาร</span> <span class="w">สรุปประชุม</span> <span class="w">จัดระบบข้อมูล</span> <span class="w">ลดเวลางานเอกสารได้อย่างมีนัยสำคัญ</span></li><li data-edit="job1.i2"><span class="w">ดึงข้อมูลยอดขายและ</span> Engagement <span class="w">จากหลายช่องทางอัตโนมัติผ่าน</span> <b><span class="w">Google Apps Script</span> <span class="w">และ</span> API</b></li><li data-edit="job1.i3"><span class="w">ใช้</span> Claude <span class="w">วิเคราะห์ข้อมูล</span> <span class="w">ตีความ</span> Trend <span class="w">สร้าง</span> <b><span class="w">Data Visualization</span></b> <span class="w">นำเสนอผู้บริหารรายเดือน</span></li><li data-edit="job1.i4"><span class="w">ค้นหา</span> <span class="w">ติดต่อ</span> <span class="w">เจรจาดีลงาน</span> <b>KOL</b> <span class="w">จัด</span> Briefing <span class="w">และติดตาม</span> Performance <span class="w">ครบถ้วน</span></li></ul>
   <p class="ach"><em>Achievement</em> <span data-edit="job1.ach"><span class="w">ลดเวลางานเอกสาร</span><wbr><span class="w">ได้อย่างมีนัยสำคัญ</span> <span class="w">ด้วย</span> AI</span></p>
 </article><article class="entry">
-  <time><span data-edit="job2.yr" data-single>2563 – 2568</span> <small data-edit="job2.dt" data-single>2563 – <span class="w">ต.ค.</span> 2568 (5 <span class="w">ปี)</span></small></time>
-  <h3 data-edit="job2.title" data-single>Coordinating Assistant</h3>
+  <time><span data-edit="job2.yr" data-single><span class="w">2563 – 2568</span></span> <small data-edit="job2.dt" data-single><span class="w">2563 –</span> <span class="w">ต.ค.</span> <span class="w">2568 (5</span> <span class="w">ปี)</span></small></time>
+  <h3 data-edit="job2.title" data-single><span class="w">Coordinating Assistant</span></h3>
   <p class="co" data-edit="job2.co"><span class="nw">Bananas Investment (YouTube/TikTok)</span> <span class="nw">|</span> <span class="nw"><span class="w">บริษัท</span> <span class="w">ภกรณ์</span> <span class="w">คอร์ป</span> <span class="w">จำกัด</span></span></p>
-  <ul><li data-edit="job2.i0"><span class="w">ยิง</span> <b>Facebook Ads <span class="w">และ</span> Google Ads</b> <span class="w">เพื่อขายคอร์สหุ้น</span> Value Investing <span class="w">ติดตาม</span> ROAS <span class="w">และปรับ</span> Campaign <span class="w">ให้ได้ผลสูงสุด</span></li><li data-edit="job2.i1"><span class="w">สร้าง</span> Landing Page <span class="w">คอร์สหุ้น</span> <span class="w">และดูแลหลังบ้านครบวงจร</span> <span class="w">ครอบคลุมระบบสมัคร</span> <span class="w">ชำระเงิน</span> <span class="w">ไปจนถึงจัดส่ง</span></li><li data-edit="job2.i2"><span class="w">บริหาร</span> Content <span class="w">ครบทุกช่องทาง</span> (TikTok, YouTube, Facebook, Instagram, LINE OA) <span class="w">และจัดทำ</span> SEO Blog</li><li data-edit="job2.i3"><span class="w">ประสานงาน</span> <b>IR <span class="w">และ</span> PR</b> <span class="w">บริษัทจดทะเบียน</span> <span class="w">ออกงานตลาดหลักทรัพย์/กองทุน</span> <span class="w">จัด</span> <b>Company Visit <span class="w">สำเร็จมากกว่า</span> 100 <span class="w">รอบ</span></b></li><li data-edit="job2.i4"><span class="w">ออกกองถ่ายทำรายการ</span> <span class="w">ดูแลอุปกรณ์</span> <span class="w">ประสานทีม</span> <span class="w">และสนับสนุนงาน</span> IT <span class="w">ในกองถ่าย</span></li></ul>
-  <p class="ach"><em>Achievement</em> <span data-edit="job2.ach"><span class="w">จัด</span> Company Visit <span class="w">สำเร็จมากกว่า</span> 100 <span class="w">รอบ</span></span></p>
+  <ul><li data-edit="job2.i0"><span class="w">ยิง</span> <b><span class="w">Facebook Ads</span> <span class="w">และ</span> <span class="w">Google Ads</span></b> <span class="w">เพื่อขายคอร์สหุ้น</span> <span class="w">Value Investing</span> <span class="w">ติดตาม</span> ROAS <span class="w">และปรับ</span> Campaign <span class="w">ให้ได้ผลสูงสุด</span></li><li data-edit="job2.i1"><span class="w">สร้าง</span> <span class="w">Landing Page</span> <span class="w">คอร์สหุ้น</span> <span class="w">และดูแลหลังบ้านครบวงจร</span> <span class="w">ครอบคลุมระบบสมัคร</span> <span class="w">ชำระเงิน</span> <span class="w">ไปจนถึงจัดส่ง</span></li><li data-edit="job2.i2"><span class="w">บริหาร</span> Content <span class="w">ครบทุกช่องทาง</span> <span class="w">(TikTok,</span> <span class="w">YouTube,</span> <span class="w">Facebook,</span> <span class="w">Instagram,</span> <span class="w">LINE OA)</span> <span class="w">และจัดทำ</span> <span class="w">SEO Blog</span></li><li data-edit="job2.i3"><span class="w">ประสานงาน</span> <b>IR <span class="w">และ</span> PR</b> <span class="w">บริษัทจดทะเบียน</span> <span class="w">ออกงานตลาดหลักทรัพย์/กองทุน</span> <span class="w">จัด</span> <b><span class="w">Company Visit</span> <span class="w">สำเร็จมากกว่า</span> 100 <span class="w">รอบ</span></b></li><li data-edit="job2.i4"><span class="w">ออกกองถ่ายทำรายการ</span> <span class="w">ดูแลอุปกรณ์</span> <span class="w">ประสานทีม</span> <span class="w">และสนับสนุนงาน</span> IT <span class="w">ในกองถ่าย</span></li></ul>
+  <p class="ach"><em>Achievement</em> <span data-edit="job2.ach"><span class="w">จัด</span> <span class="w">Company Visit</span> <span class="w">สำเร็จมากกว่า</span> 100 <span class="w">รอบ</span></span></p>
 </article></div>
 </section>
 
@@ -602,14 +554,14 @@ dialog::backdrop{background:rgba(3,6,12,.72)}
   <div class="path"><div class="tree">
       <div class="nd dark"><span class="yr"><span class="w">ระยะยาว</span></span><b><span class="nw">Head of Marketing Analytics</span> <span class="nw">/ BI &amp; Marketing Director</span></b></div>
       <div class="ar">▲</div>
-      <div class="pair"><div class="nd"><span class="yr">3–5 <span class="w">ปี</span></span><b><span class="nw">Digital Marketing /</span> <span class="nw">Growth Manager</span></b><small>Data Strategy · Team Lead</small></div><div class="nd"><span class="yr">3–5 <span class="w">ปี</span></span><b><span class="nw">Marketing Analytics</span> <span class="nw">Manager</span></b><small>Forecasting · KPI</small></div></div>
+      <div class="pair"><div class="nd"><span class="yr">3–5 <span class="w">ปี</span></span><b><span class="nw">Digital Marketing /</span> <span class="nw">Growth Manager</span></b><small><span class="w">Data Strategy ·</span> <span class="w">Team Lead</span></small></div><div class="nd"><span class="yr">3–5 <span class="w">ปี</span></span><b><span class="nw">Marketing Analytics</span> <span class="nw">Manager</span></b><small><span class="w">Forecasting ·</span> <span class="w">KPI</span></small></div></div>
       <div class="ar">▲</div>
-      <div class="pair"><div class="nd"><span class="yr">1–2 <span class="w">ปี</span></span><b><span class="nw">Digital Marketing</span> <span class="nw">Analyst</span></b><small>Campaign Analytics</small></div><div class="nd"><span class="yr">1–2 <span class="w">ปี</span></span><b><span class="nw">Marketing Data</span> <span class="nw">Analyst</span></b><small>Dashboard · SQL / Sheets</small></div></div>
+      <div class="pair"><div class="nd"><span class="yr">1–2 <span class="w">ปี</span></span><b><span class="nw">Digital Marketing</span> <span class="nw">Analyst</span></b><small><span class="w">Campaign Analytics</span></small></div><div class="nd"><span class="yr">1–2 <span class="w">ปี</span></span><b><span class="nw">Marketing Data</span> <span class="nw">Analyst</span></b><small><span class="w">Dashboard ·</span> <span class="w">SQL /</span> <span class="w">Sheets</span></small></div></div>
       <div class="ar">▲</div>
-      <div class="nd cur"><span class="yr"><span class="w">ตอนนี้</span></span><b><span class="nw">Digital Marketing</span></b><small>Ads · Activity Marketing · AI Data Reporting</small></div>
+      <div class="nd cur"><span class="yr"><span class="w">ตอนนี้</span></span><b><span class="nw">Digital Marketing</span></b><small><span class="w">Ads ·</span> <span class="w">Activity Marketing ·</span> <span class="w">AI Data Reporting</span></small></div>
     </div><div class="why" data-edit="path.why"><p class="why-h"><b><span class="w">ทำไมจึงเลือกสาย</span> <span class="w">Marketing Data Analytics</span></b></p>
 <ul>
-<li><span class="w">มีประสบการณ์กว่า 5 ปี</span><wbr><span class="w">ทั้งด้าน</span> Performance Marketing (Ads, Content, IR/PR) <span class="w">และด้าน</span> AI-Powered Data Analysis (Google Apps Script, Dashboard, Trend Analysis)</li>
+<li><span class="w">มีประสบการณ์กว่า 5 ปี</span><wbr><span class="w">ทั้งด้าน</span> <span class="w">Performance Marketing</span> <span class="w">(Ads,</span> <span class="w">Content,</span> <span class="w">IR/PR)</span> <span class="w">และด้าน</span> <span class="w">AI-Powered Data Analysis</span> <span class="w">(Google Apps Script,</span> <span class="w">Dashboard,</span> <span class="w">Trend Analysis)</span></li>
 <li><span class="w">สายงานนี้ใช้ทักษะทั้งสองด้าน</span><wbr><span class="w">ร่วมกันได้เต็มที่</span><wbr><span class="w">ตั้งแต่การวางแผนโฆษณา</span><wbr><span class="w">ไปจนถึงการวิเคราะห์ข้อมูล</span><wbr><span class="w">ด้วย AI</span></li>
 <li><span class="w">ต่อยอดเป็นความเชี่ยวชาญเฉพาะทาง</span><wbr><span class="w">ที่ตลาดมีความต้องการสูง</span></li>
 </ul></div></div>
@@ -624,9 +576,9 @@ dialog::backdrop{background:rgba(3,6,12,.72)}
     <label class="upload" hidden><input type="file" accept="image/*" data-upload="work0"><span>📷 <span class="w">เปลี่ยนรูปผลงาน</span></span></label>
     <div class="work-info">
       <span class="kind" data-edit="work0.tag" data-single><span class="w">In-store</span> Event · Sales Support</span>
-      <h3 data-edit="work0.title" data-single>Activity Marketing <span class="w">On-tour</span></h3>
+      <h3 data-edit="work0.title" data-single><span class="w">Activity Marketing</span> <span class="w">On-tour</span></h3>
       <p class="desc" data-edit="work0.desc"><span class="w">วางแผนและจัดกิจกรรมหน้าร้านแบบ</span> <span class="w">On-tour</span> <span class="w">ให้</span> <span class="w">บริษัท</span> <span class="w">ซินด้า</span> <span class="w">(ประเทศไทย)</span> <span class="w">จำกัด</span> <span class="w">เพื่อสนับสนุนฝ่ายขาย</span> <span class="w">เกือบทุกสาขา</span><wbr><span class="w">ในกรุงเทพฯ</span> <span class="w">พัทยา</span> <span class="w">และชลบุรี</span> <span class="w">ตั้งแต่วางแผนกิจกรรม</span> <span class="w">เตรียมของรางวัล</span> <span class="w">ดูแลหน้างาน</span> <span class="w">จนถึงเก็บข้อมูลลูกค้า</span> <span class="w">ช่วยให้ฝ่ายขาย</span><wbr><span class="w">ได้ยอดขาย</span><wbr><span class="w">กลับมาเพิ่มขึ้น</span></p>
-      <p class="stat" data-edit="work0.stat"><span class="w">กรุงเทพฯ</span> · <span class="w">พัทยา</span> · <span class="w">ชลบุรี</span></p><dl class="meta"><dt>Role</dt><dd data-edit="work0.role"><span class="w">วางแผนกิจกรรม</span> · <span class="w">ดูแลหน้างาน</span> · <span class="w">เก็บข้อมูลลูกค้า</span></dd><dt>Tools</dt><dd data-edit="work0.tools"><span class="w">In-store</span> Event · PC Brief · <span class="w">ฟอร์มเก็บข้อมูล</span></dd></dl><p class="cap"><span class="w">ทีมการตลาดและทีมขาย</span><wbr><span class="w">ร่วมจัดกิจกรรมหน้าร้าน</span> <span class="w">ช่วงแคมเปญ</span> Big Brand Sale</p>
+      <p class="stat" data-edit="work0.stat"><span class="w">กรุงเทพฯ</span> · <span class="w">พัทยา</span> · <span class="w">ชลบุรี</span></p><dl class="meta"><dt>Role</dt><dd data-edit="work0.role"><span class="w">วางแผนกิจกรรม</span> · <span class="w">ดูแลหน้างาน</span> · <span class="w">เก็บข้อมูลลูกค้า</span></dd><dt>Tools</dt><dd data-edit="work0.tools"><span class="w">In-store</span> <span class="w">Event ·</span> <span class="w">PC Brief ·</span> <span class="w">ฟอร์มเก็บข้อมูล</span></dd></dl><p class="cap"><span class="w">ทีมการตลาดและทีมขาย</span><wbr><span class="w">ร่วมจัดกิจกรรมหน้าร้าน</span> <span class="w">ช่วงแคมเปญ</span> <span class="w">Big Brand Sale</span></p>
       <button class="more" type="button" data-open>ดูรายละเอียด <span aria-hidden="true">→</span></button>
     </div>
   </div><div class="face back" aria-hidden="true"></div></div>
@@ -637,9 +589,9 @@ dialog::backdrop{background:rgba(3,6,12,.72)}
     <label class="upload" hidden><input type="file" accept="image/*" data-upload="work1"><span>📷 <span class="w">เปลี่ยนรูปผลงาน</span></span></label>
     <div class="work-info">
       <span class="kind" data-edit="work1.tag" data-single>Industry Event · FTI</span>
-      <h3 data-edit="work1.title" data-single>FTI Furniture Bowling</h3>
+      <h3 data-edit="work1.title" data-single><span class="w">FTI Furniture Bowling</span></h3>
       <p class="desc" data-edit="work1.desc"><span class="w">ร่วมกิจกรรมโบว์ลิ่ง</span> <span class="w">ของกลุ่มอุตสาหกรรมเฟอร์นิเจอร์</span><wbr><span class="w">สภาอุตสาหกรรมแห่งประเทศไทย</span> (FTI) <span class="w">ในนาม</span> SYNDA <span class="w">ร่วมกับผู้บริหาร</span> <span class="w">และแบรนด์เฟอร์นิเจอร์</span><wbr><span class="w">ชั้นนำในอุตสาหกรรม</span></p>
-      <p class="stat" data-edit="work1.stat"><span class="w">เอสพลานาด</span> <span class="w">รัชดา</span> · <span class="w">13 ธ.ค. 2569</span></p><p class="cap"><span class="w">ผู้บริหาร</span> SYNDA <span class="w">(กลาง)</span> <span class="w">ในงาน</span> Furniture Bowling <span class="w">ของ</span> FTI Furniture Industry Club</p>
+      <p class="stat" data-edit="work1.stat"><span class="w">เอสพลานาด</span> <span class="w">รัชดา</span> · <span class="w">13 ธ.ค. 2569</span></p><p class="cap"><span class="w">ผู้บริหาร</span> SYNDA <span class="w">(กลาง)</span> <span class="w">ในงาน</span> <span class="w">Furniture Bowling</span> <span class="w">ของ</span> <span class="w">FTI Furniture Industry</span> <span class="w">Club</span></p>
       <button class="more" type="button" data-open>ดูรายละเอียด <span aria-hidden="true">→</span></button>
     </div>
   </div><div class="face back" aria-hidden="true"></div></div>
@@ -650,9 +602,9 @@ dialog::backdrop{background:rgba(3,6,12,.72)}
     <label class="upload" hidden><input type="file" accept="image/*" data-upload="work2"><span>📷 <span class="w">เปลี่ยนรูปผลงาน</span></span></label>
     <div class="work-info">
       <span class="kind" data-edit="work2.tag" data-single>Investor Relations</span>
-      <h3 data-edit="work2.title" data-single>Company Visit SISB</h3>
-      <p class="desc" data-edit="work2.desc"><span class="w">ประสานงานกับ</span> IR <span class="w">และนักลงทุนทั้งหมด</span> · Bananas Investment</p>
-      <dl class="meta"><dt>Role</dt><dd data-edit="work2.role"><span class="w">ประสานงาน</span> IR <span class="w">และนักลงทุน</span></dd><dt>Tools</dt><dd data-edit="work2.tools">IR / PR · Event</dd></dl>
+      <h3 data-edit="work2.title" data-single><span class="w">Company Visit SISB</span></h3>
+      <p class="desc" data-edit="work2.desc"><span class="w">ประสานงานกับ</span> IR <span class="w">และนักลงทุนทั้งหมด</span> <span class="w">·</span> <span class="w">Bananas Investment</span></p>
+      <dl class="meta"><dt>Role</dt><dd data-edit="work2.role"><span class="w">ประสานงาน</span> IR <span class="w">และนักลงทุน</span></dd><dt>Tools</dt><dd data-edit="work2.tools"><span class="w">IR /</span> <span class="w">PR ·</span> <span class="w">Event</span></dd></dl>
       <button class="more" type="button" data-open>ดูรายละเอียด <span aria-hidden="true">→</span></button>
     </div>
   </div><div class="face back" aria-hidden="true"></div></div>
@@ -663,9 +615,9 @@ dialog::backdrop{background:rgba(3,6,12,.72)}
     <label class="upload" hidden><input type="file" accept="image/*" data-upload="work3"><span>📷 <span class="w">เปลี่ยนรูปผลงาน</span></span></label>
     <div class="work-info">
       <span class="kind" data-edit="work3.tag" data-single>Investor Relations</span>
-      <h3 data-edit="work3.title" data-single>Company Visit ATP30</h3>
-      <p class="desc" data-edit="work3.desc"><span class="w">ประสานงานกับ</span> IR <span class="w">และนักลงทุนทั้งหมด</span> · Bananas Investment</p>
-      <dl class="meta"><dt>Role</dt><dd data-edit="work3.role"><span class="w">ประสานงาน</span> IR <span class="w">และนักลงทุน</span></dd><dt>Tools</dt><dd data-edit="work3.tools">IR / PR · Event</dd></dl>
+      <h3 data-edit="work3.title" data-single><span class="w">Company Visit ATP30</span></h3>
+      <p class="desc" data-edit="work3.desc"><span class="w">ประสานงานกับ</span> IR <span class="w">และนักลงทุนทั้งหมด</span> <span class="w">·</span> <span class="w">Bananas Investment</span></p>
+      <dl class="meta"><dt>Role</dt><dd data-edit="work3.role"><span class="w">ประสานงาน</span> IR <span class="w">และนักลงทุน</span></dd><dt>Tools</dt><dd data-edit="work3.tools"><span class="w">IR /</span> <span class="w">PR ·</span> <span class="w">Event</span></dd></dl>
       <button class="more" type="button" data-open>ดูรายละเอียด <span aria-hidden="true">→</span></button>
     </div>
   </div><div class="face back" aria-hidden="true"></div></div>
@@ -676,9 +628,9 @@ dialog::backdrop{background:rgba(3,6,12,.72)}
     <label class="upload" hidden><input type="file" accept="image/*" data-upload="work4"><span>📷 <span class="w">เปลี่ยนรูปผลงาน</span></span></label>
     <div class="work-info">
       <span class="kind" data-edit="work4.tag" data-single>TikTok · <span class="w">เว็บเกม</span></span>
-      <h3 data-edit="work4.title" data-single>Stranger Things Trend</h3>
-      <p class="desc" data-edit="work4.desc"><span class="w">หาไอเดีย</span> · <span class="w">เลือก</span> Trending Sound · <span class="w">ทำ</span> SEO · <span class="w">ประสาน</span> Creator <span class="w">ผลงานเว็บเกม</span><wbr><span class="w">ที่ทำเองผ่าน</span> teddyant.github.io</p>
-      <p class="stat" data-edit="work4.stat">349,000 views</p><dl class="meta"><dt>Role</dt><dd data-edit="work4.role"><span class="w">หาไอเดีย</span> · <span class="w">ประสาน</span> Creator</dd><dt>Tools</dt><dd data-edit="work4.tools">TikTok · Trending Sound · SEO</dd></dl><div class="links"><a href="https://vt.tiktok.com/ZSHwjwXvt/" target="_blank" rel="noopener">TikTok ↗</a><a href="https://teddyant.github.io/strangerthings/" target="_blank" rel="noopener"><span class="w">เว็บเกม</span> ↗</a></div>
+      <h3 data-edit="work4.title" data-single><span class="w">Stranger Things Trend</span></h3>
+      <p class="desc" data-edit="work4.desc"><span class="w">หาไอเดีย</span> · <span class="w">เลือก</span> <span class="w">Trending Sound ·</span> <span class="w">ทำ</span> <span class="w">SEO ·</span> <span class="w">ประสาน</span> Creator <span class="w">ผลงานเว็บเกม</span><wbr><span class="w">ที่ทำเองผ่าน</span> teddyant.github.io</p>
+      <p class="stat" data-edit="work4.stat"><span class="w">349,000 views</span></p><dl class="meta"><dt>Role</dt><dd data-edit="work4.role"><span class="w">หาไอเดีย</span> · <span class="w">ประสาน</span> Creator</dd><dt>Tools</dt><dd data-edit="work4.tools"><span class="w">TikTok ·</span> <span class="w">Trending Sound ·</span> <span class="w">SEO</span></dd></dl><div class="links"><a href="https://vt.tiktok.com/ZSHwjwXvt/" target="_blank" rel="noopener"><span class="w">TikTok ↗</span></a><a href="https://teddyant.github.io/strangerthings/" target="_blank" rel="noopener"><span class="w">เว็บเกม</span> ↗</a></div>
       <button class="more" type="button" data-open>ดูรายละเอียด <span aria-hidden="true">→</span></button>
     </div>
   </div><div class="face back" aria-hidden="true"></div></div>
@@ -689,9 +641,9 @@ dialog::backdrop{background:rgba(3,6,12,.72)}
     <label class="upload" hidden><input type="file" accept="image/*" data-upload="work5"><span>📷 <span class="w">เปลี่ยนรูปผลงาน</span></span></label>
     <div class="work-info">
       <span class="kind" data-edit="work5.tag" data-single>Jobs Fair · TikTok</span>
-      <h3 data-edit="work5.title" data-single>PMCU Careers Connect</h3>
+      <h3 data-edit="work5.title" data-single><span class="w">PMCU Careers Connect</span></h3>
       <p class="desc" data-edit="work5.desc"><span class="w">วางแผน</span> · <span class="w">ออกบูธ</span> · <span class="w">ถ่ายทำ</span> Content</p>
-      <dl class="meta"><dt>Role</dt><dd data-edit="work5.role"><span class="w">วางแผน</span> · <span class="w">ออกบูธ</span> · <span class="w">ถ่ายทำ</span></dd><dt>Tools</dt><dd data-edit="work5.tools">TikTok · Booth</dd></dl><div class="links"><a href="https://vt.tiktok.com/ZSHwjvTLP/" target="_blank" rel="noopener">TikTok ↗</a></div>
+      <dl class="meta"><dt>Role</dt><dd data-edit="work5.role"><span class="w">วางแผน</span> · <span class="w">ออกบูธ</span> · <span class="w">ถ่ายทำ</span></dd><dt>Tools</dt><dd data-edit="work5.tools"><span class="w">TikTok ·</span> <span class="w">Booth</span></dd></dl><div class="links"><a href="https://vt.tiktok.com/ZSHwjvTLP/" target="_blank" rel="noopener"><span class="w">TikTok ↗</span></a></div>
       <button class="more" type="button" data-open>ดูรายละเอียด <span aria-hidden="true">→</span></button>
     </div>
   </div><div class="face back" aria-hidden="true"></div></div>
@@ -702,9 +654,9 @@ dialog::backdrop{background:rgba(3,6,12,.72)}
     <label class="upload" hidden><input type="file" accept="image/*" data-upload="work6"><span>📷 <span class="w">เปลี่ยนรูปผลงาน</span></span></label>
     <div class="work-info">
       <span class="kind" data-edit="work6.tag" data-single>Web Development</span>
-      <h3 data-edit="work6.title" data-single>TOOK WIN Genuine Leather Shoes</h3>
-      <p class="desc" data-edit="work6.desc"><span class="w">ออกแบบและพัฒนา</span> Landing Page <span class="w">ร้านรองเท้าหนังแท้</span> <span class="w">เน้นแสดงสินค้า</span> <span class="w">รีวิวจากลูกค้า</span> <span class="w">และ</span> CTA <span class="w">ที่รองรับมือถือสมบูรณ์</span></p>
-      <dl class="meta"><dt>Role</dt><dd data-edit="work6.role"><span class="w">ออกแบบและพัฒนา</span></dd><dt>Tools</dt><dd data-edit="work6.tools"><span class="w">AI-Assisted</span> Dev · Vercel</dd></dl><div class="links"><a href="https://tookwingenuineleathershoes.vercel.app" target="_blank" rel="noopener"><span class="w">เข้าชมเว็บไซต์</span> ↗</a></div>
+      <h3 data-edit="work6.title" data-single><span class="w">TOOK WIN Genuine Leather</span> <span class="w">Shoes</span></h3>
+      <p class="desc" data-edit="work6.desc"><span class="w">ออกแบบและพัฒนา</span> <span class="w">Landing Page</span> <span class="w">ร้านรองเท้าหนังแท้</span> <span class="w">เน้นแสดงสินค้า</span> <span class="w">รีวิวจากลูกค้า</span> <span class="w">และ</span> CTA <span class="w">ที่รองรับมือถือสมบูรณ์</span></p>
+      <dl class="meta"><dt>Role</dt><dd data-edit="work6.role"><span class="w">ออกแบบและพัฒนา</span></dd><dt>Tools</dt><dd data-edit="work6.tools"><span class="w">AI-Assisted</span> <span class="w">Dev ·</span> <span class="w">Vercel</span></dd></dl><div class="links"><a href="https://tookwingenuineleathershoes.vercel.app" target="_blank" rel="noopener"><span class="w">เข้าชมเว็บไซต์</span> ↗</a></div>
       <button class="more" type="button" data-open>ดูรายละเอียด <span aria-hidden="true">→</span></button>
     </div>
   </div><div class="face back" aria-hidden="true"></div></div>
@@ -715,9 +667,9 @@ dialog::backdrop{background:rgba(3,6,12,.72)}
     <label class="upload" hidden><input type="file" accept="image/*" data-upload="work7"><span>📷 <span class="w">เปลี่ยนรูปผลงาน</span></span></label>
     <div class="work-info">
       <span class="kind" data-edit="work7.tag" data-single>Game · Interactive</span>
-      <h3 data-edit="work7.title" data-single>The Sorting Hat Quiz</h3>
-      <p class="desc" data-edit="work7.desc"><span class="w">เกมตอบคำถาม</span> 10 <span class="w">ข้อในธีม</span> Harry Potter <span class="w">เพื่อคัดเลือกเข้าบ้าน</span> Hogwarts UI <span class="w">สวยงาม</span> <span class="w">รองรับไทยและอังกฤษ</span></p>
-      <dl class="meta"><dt>Role</dt><dd data-edit="work7.role"><span class="w">ออกแบบและพัฒนาเกม</span></dd><dt>Tools</dt><dd data-edit="work7.tools"><span class="w">AI-Assisted</span> Dev · GitHub Pages</dd></dl><div class="links"><a href="https://teddyant.github.io/harrypotter/" target="_blank" rel="noopener"><span class="w">เล่นเกม</span> ↗</a></div>
+      <h3 data-edit="work7.title" data-single><span class="w">The Sorting Hat Quiz</span></h3>
+      <p class="desc" data-edit="work7.desc"><span class="w">เกมตอบคำถาม</span> 10 <span class="w">ข้อในธีม</span> <span class="w">Harry Potter</span> <span class="w">เพื่อคัดเลือกเข้าบ้าน</span> <span class="w">Hogwarts UI</span> <span class="w">สวยงาม</span> <span class="w">รองรับไทยและอังกฤษ</span></p>
+      <dl class="meta"><dt>Role</dt><dd data-edit="work7.role"><span class="w">ออกแบบและพัฒนาเกม</span></dd><dt>Tools</dt><dd data-edit="work7.tools"><span class="w">AI-Assisted</span> <span class="w">Dev ·</span> <span class="w">GitHub Pages</span></dd></dl><div class="links"><a href="https://teddyant.github.io/harrypotter/" target="_blank" rel="noopener"><span class="w">เล่นเกม</span> ↗</a></div>
       <button class="more" type="button" data-open>ดูรายละเอียด <span aria-hidden="true">→</span></button>
     </div>
   </div><div class="face back" aria-hidden="true"></div></div>
@@ -728,9 +680,9 @@ dialog::backdrop{background:rgba(3,6,12,.72)}
     <label class="upload" hidden><input type="file" accept="image/*" data-upload="work8"><span>📷 <span class="w">เปลี่ยนรูปผลงาน</span></span></label>
     <div class="work-info">
       <span class="kind" data-edit="work8.tag" data-single>Game · Interactive</span>
-      <h3 data-edit="work8.title" data-single>Stranger Things Quiz</h3>
+      <h3 data-edit="work8.title" data-single><span class="w">Stranger Things Quiz</span></h3>
       <p class="desc" data-edit="work8.desc"><span class="w">เกมตอบคำถาม</span> <span class="w">"คุณคือตัวละครคนไหน?"</span> <span class="w">ต่อยอดจากคอนเทนต์</span> TikTok <span class="w">ที่มียอดเข้าชมสูง</span></p>
-      <p class="stat" data-edit="work8.stat">349,000 views</p><dl class="meta"><dt>Role</dt><dd data-edit="work8.role"><span class="w">ออกแบบและพัฒนาเกม</span></dd><dt>Tools</dt><dd data-edit="work8.tools">TikTok · GitHub Pages</dd></dl><div class="links"><a href="https://vt.tiktok.com/ZSQjxbFK8/" target="_blank" rel="noopener">TikTok ↗</a><a href="https://teddyant.github.io/strangerthings" target="_blank" rel="noopener"><span class="w">เว็บเกม</span> ↗</a></div>
+      <p class="stat" data-edit="work8.stat"><span class="w">349,000 views</span></p><dl class="meta"><dt>Role</dt><dd data-edit="work8.role"><span class="w">ออกแบบและพัฒนาเกม</span></dd><dt>Tools</dt><dd data-edit="work8.tools"><span class="w">TikTok ·</span> <span class="w">GitHub Pages</span></dd></dl><div class="links"><a href="https://vt.tiktok.com/ZSQjxbFK8/" target="_blank" rel="noopener"><span class="w">TikTok ↗</span></a><a href="https://teddyant.github.io/strangerthings" target="_blank" rel="noopener"><span class="w">เว็บเกม</span> ↗</a></div>
       <button class="more" type="button" data-open>ดูรายละเอียด <span aria-hidden="true">→</span></button>
     </div>
   </div><div class="face back" aria-hidden="true"></div></div>
@@ -743,7 +695,7 @@ dialog::backdrop{background:rgba(3,6,12,.72)}
       <span class="kind" data-edit="work9.tag" data-single>AI Tools · Internal Systems</span>
       <h3 data-edit="work9.title" data-single><span class="w">AI-Assisted</span> Development</h3>
       <p class="desc" data-edit="work9.desc"><span class="w">รวมผลงานระบบ</span><wbr><span class="w">และเครื่องมือ</span><wbr><span class="w">ที่พัฒนาขึ้น</span><wbr><span class="w">เพื่อใช้งานจริง</span><wbr><span class="w">ในองค์กร</span> <span class="w">ผสาน</span> AI <span class="w">เข้ากับกระบวนการทำงาน</span><wbr><span class="w">เพื่อเพิ่มประสิทธิภาพ</span><wbr><span class="w">และลดงานซ้ำซ้อน</span></p>
-      <dl class="meta"><dt>Role</dt><dd data-edit="work9.role"><span class="w">พัฒนาระบบภายในองค์กร</span></dd><dt>Tools</dt><dd data-edit="work9.tools">Claude · Apps Script · GitHub</dd></dl><div class="links"><a href="https://teddyant.github.io/PortfoliobyDARUNEEPAMONATA/" target="_blank" rel="noopener"><span class="w">ดูผลงานทั้งหมด</span> ↗</a></div>
+      <dl class="meta"><dt>Role</dt><dd data-edit="work9.role"><span class="w">พัฒนาระบบภายในองค์กร</span></dd><dt>Tools</dt><dd data-edit="work9.tools"><span class="w">Claude ·</span> <span class="w">Apps Script ·</span> <span class="w">GitHub</span></dd></dl><div class="links"><a href="https://teddyant.github.io/PortfoliobyDARUNEEPAMONATA/" target="_blank" rel="noopener"><span class="w">ดูผลงานทั้งหมด</span> ↗</a></div>
       <button class="more" type="button" data-open>ดูรายละเอียด <span aria-hidden="true">→</span></button>
     </div>
   </div><div class="face back" aria-hidden="true"></div></div>
@@ -754,9 +706,9 @@ dialog::backdrop{background:rgba(3,6,12,.72)}
     <label class="upload" hidden><input type="file" accept="image/*" data-upload="work10"><span>📷 <span class="w">เปลี่ยนรูปผลงาน</span></span></label>
     <div class="work-info">
       <span class="kind" data-edit="work10.tag" data-single>Three.js 3D · Web Game</span>
-      <h3 data-edit="work10.title" data-single>Welcome to my TEDDYANT World</h3>
-      <p class="desc" data-edit="work10.desc"><span class="w">เว็บคริสต์มาส</span><wbr><span class="w">และปีใหม่</span> 2027 <span class="w">สไตล์บล็อก</span> LEGO <span class="w">แบบ</span> 3D <span class="w">ชื่อเว็บต่อตัวเอง</span><wbr><span class="w">จากตัวต่อ</span> <span class="w">แล้วเปิดเข้าสู่ปราสาทหิมะ</span><wbr><span class="w">พร้อมเพลงกล่องดนตรี</span> <span class="w">มีมินิเกม</span> 3 <span class="w">แบบ:</span> <span class="w">เดินเก็บดาว</span><wbr><span class="w">และของขวัญ,</span> Broom Chase <span class="w">ขี่ไม้กวาดไล่จับดาวทอง</span> <span class="w">และ</span> The Missing Star <span class="w">เกมนักสืบสำหรับเด็ก</span> <span class="w">(ไทย</span> / <span class="w">อังกฤษ)</span> <span class="w">เล่นได้ทั้งมือถือ</span><wbr><span class="w">และคอมพิวเตอร์</span></p>
-      <dl class="meta"><dt>Role</dt><dd data-edit="work10.role"><span class="w">ออกแบบและพัฒนา</span></dd><dt>Tools</dt><dd data-edit="work10.tools">Three.js · Vercel</dd></dl><div class="links"><a href="https://welcometomyteddyantworld.vercel.app/index.html" target="_blank" rel="noopener"><span class="w">เข้าเว็บ</span> ↗</a><a href="https://welcometomyteddyantworld.vercel.app/broom/index.html" target="_blank" rel="noopener">Broom Chase ↗</a><a href="https://welcometomyteddyantworld.vercel.app/mystery/index.html" target="_blank" rel="noopener">The Missing Star ↗</a></div>
+      <h3 data-edit="work10.title" data-single><span class="w">Welcome to my TEDDYANT</span> <span class="w">World</span></h3>
+      <p class="desc" data-edit="work10.desc"><span class="w">เว็บคริสต์มาส</span><wbr><span class="w">และปีใหม่</span> 2027 <span class="w">สไตล์บล็อก</span> LEGO <span class="w">แบบ</span> 3D <span class="w">ชื่อเว็บต่อตัวเอง</span><wbr><span class="w">จากตัวต่อ</span> <span class="w">แล้วเปิดเข้าสู่ปราสาทหิมะ</span><wbr><span class="w">พร้อมเพลงกล่องดนตรี</span> <span class="w">มีมินิเกม</span> 3 <span class="w">แบบ:</span> <span class="w">เดินเก็บดาว</span><wbr><span class="w">และของขวัญ,</span> <span class="w">Broom Chase</span> <span class="w">ขี่ไม้กวาดไล่จับดาวทอง</span> <span class="w">และ</span> <span class="w">The Missing Star</span> <span class="w">เกมนักสืบสำหรับเด็ก</span> <span class="w">(ไทย</span> / <span class="w">อังกฤษ)</span> <span class="w">เล่นได้ทั้งมือถือ</span><wbr><span class="w">และคอมพิวเตอร์</span></p>
+      <dl class="meta"><dt>Role</dt><dd data-edit="work10.role"><span class="w">ออกแบบและพัฒนา</span></dd><dt>Tools</dt><dd data-edit="work10.tools"><span class="w">Three.js ·</span> <span class="w">Vercel</span></dd></dl><div class="links"><a href="https://welcometomyteddyantworld.vercel.app/index.html" target="_blank" rel="noopener"><span class="w">เข้าเว็บ</span> ↗</a><a href="https://welcometomyteddyantworld.vercel.app/broom/index.html" target="_blank" rel="noopener"><span class="w">Broom Chase ↗</span></a><a href="https://welcometomyteddyantworld.vercel.app/mystery/index.html" target="_blank" rel="noopener"><span class="w">The Missing Star ↗</span></a></div>
       <button class="more" type="button" data-open>ดูรายละเอียด <span aria-hidden="true">→</span></button>
     </div>
   </div><div class="face back" aria-hidden="true"></div></div>
@@ -766,7 +718,7 @@ dialog::backdrop{background:rgba(3,6,12,.72)}
 <section class="contact" id="contact">
   <span class="symbol">✧</span>
   <h2>Let’s create magic.</h2>
-  <p data-edit="contact.intro"><span class="w">ยินดีพูดคุยเรื่องงาน</span> Digital Marketing <span class="w">และ</span> Marketing Data</p>
+  <p data-edit="contact.intro"><span class="w">ยินดีพูดคุยเรื่องงาน</span> <span class="w">Digital Marketing</span> <span class="w">และ</span> <span class="w">Marketing Data</span></p>
   <ul class="clist">
     <li><b>Tel</b> <span data-edit="contact.tel" data-single>061-129-3757</span></li>
     <li><b>Email</b> <span data-edit="contact.email" data-single id="email">darunee.pamo@hotmail.com</span></li>
@@ -796,17 +748,7 @@ dialog::backdrop{background:rgba(3,6,12,.72)}
 
   /* ---------- small helpers ---------- */
   const toast = (msg) => { const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove('show'), 2200); };
-  function burst(x, y, n = 16) {
-    if (calm) return;
-    const fx = $('#fx');
-    for (let i = 0; i < n; i++) {
-      const p = document.createElement('i');
-      const a = Math.random() * Math.PI * 2, d = 40 + Math.random() * 70;
-      if (i % 3 === 0) p.className = 'st';
-      p.style.cssText = `left:${x}px;top:${y}px;--x:${Math.cos(a) * d}px;--y:${Math.sin(a) * d}px;--s:${(i % 3 === 0 ? 10 : 4) + Math.random() * 6}px;animation-delay:${Math.random() * 0.12}s`;
-      fx.append(p); setTimeout(() => p.remove(), 1200);
-    }
-  }
+  const burst = () => {}; // sparkles removed by request: calm, readable page
   const burstAt = (el, n) => { const r = el.getBoundingClientRect(); burst(r.left + r.width / 2, r.top + Math.min(r.height / 2, 220), n); };
 
   /* keeps only the tags the résumé text uses: phrase spans, bold, line breaks */
@@ -963,31 +905,7 @@ dialog::backdrop{background:rgba(3,6,12,.72)}
   photo.addEventListener('click', (e) => { if (!e.target.closest('[data-edit]') || !editing()) turn(); });
   photo.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); turn(); } });
 
-  const stars = $('#stars');
-  for (let i = 0; i < 46; i++) {
-    const s = document.createElement('i'), n = 1.5 + Math.random() * 2.5;
-    s.className = 'spark';
-    s.style.cssText = `left:${Math.random() * 100}%;top:${Math.random() * 100}%;width:${n}px;height:${n}px;animation-delay:${Math.random() * 5}s`;
-    stars.append(s);
-  }
-  $('.hero').addEventListener('pointerdown', (e) => { if (!e.target.closest('a,button,[data-edit]')) burst(e.clientX, e.clientY, 12); });
-
-  /* ---------- grimoire: fireflies, floating deck, glowing glass ---------- */
-  const cv = $('#flies'), cx = cv.getContext('2d'), cols = ['#F3DFA9', '#A8E6D2', '#BFDDF5'];
-  let flies = [], W = 0, Hh = 0;
-  const size = () => { const r = Math.min(devicePixelRatio || 1, 2); W = innerWidth; Hh = innerHeight; cv.width = W * r; cv.height = Hh * r; cx.setTransform(r, 0, 0, r, 0, 0); flies = Array.from({ length: Math.round(Math.min(46, W / 26)) }, () => ({ x: Math.random() * W, y: Math.random() * Hh, v: 0.15 + Math.random() * 0.35, a: Math.random() * 6.3, r: 0.8 + Math.random() * 1.8, c: cols[(Math.random() * 3) | 0] })); };
-  const fly = (t) => {
-    cx.clearRect(0, 0, W, Hh);
-    for (const f of flies) {
-      f.a += 0.01; f.y -= f.v; f.x += Math.sin(f.a) * 0.4; if (f.y < -10) { f.y = Hh + 10; f.x = Math.random() * W; }
-      cx.globalAlpha = 0.35 + 0.65 * Math.abs(Math.sin(t / 900 + f.a * 3)); cx.fillStyle = f.c; cx.shadowColor = f.c; cx.shadowBlur = 10;
-      cx.beginPath(); cx.arc(f.x, f.y, f.r, 0, 6.3); cx.fill();
-    }
-    requestAnimationFrame(fly);
-  };
-  size(); addEventListener('resize', size);
-  if (!calm) requestAnimationFrame(fly);
-
+  /* ---------- 3D: deck and cards lean toward the pointer ---------- */
   const fine = matchMedia('(hover:hover) and (pointer:fine)').matches && !calm;
   const stage = $('#stage');
   if (fine) {
