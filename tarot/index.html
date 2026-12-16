@@ -3,18 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#F4FBF8">
+<meta name="theme-color" content="#070B14">
 <title>Darunee Pamonata · The Tarot Résumé</title>
 <meta name="description" content="Resume และ Portfolio ของ ดารุณี ปะโมนะตา — Digital Marketing &amp; AI Specialist ในธีม Tarot Fantasy">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Noto+Sans+Thai:wght@400;500;600;700&family=Noto+Serif+Thai:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Noto+Sans+Thai:wght@400;500;600;700&family=Noto+Serif+Thai:wght@500;600;700&display=swap">
 <style>
-/* The Tarot Résumé — mint green, pastel sky, pearl white and champagne gold */
+/* The Tarot Résumé — grimoire night: champagne gold, mint and pastel-blue glow on midnight ink */
 :root{
-  --pearl:#FBFAF5;--pearl2:#F4FBF8;--mint:#D3EEE4;--mint2:#A8D7C6;--mint3:#5E9C8C;--sky:#DAECF7;--sky2:#A9D0EA;
-  --gold:#C8AA6A;--gold2:#9A7B40;--gold3:#E8D6A8;--ink:#1F4147;--ink2:#4D6F72;--line:#CDE4DC;
+  --night:#070B14;--night2:#0C1422;--pearl:#F6F3EA;--pearl2:#0A111D;--mint:#1B3A3A;--mint2:#5FAF9A;--mint3:#8FDCC5;--sky:#14263A;--sky2:#A9D0EA;
+  --gold:#C9A961;--gold2:#E6C98A;--gold3:rgba(230,201,138,.32);--ink:#EEF4F1;--ink2:#AFC4C3;--line:rgba(201,169,97,.2);
+  --glass:linear-gradient(160deg,rgba(26,40,58,.78),rgba(10,17,29,.86));
+  --ff-c:'Cinzel','Cormorant Garamond','Noto Serif Thai',Georgia,serif;
   --ff-d:'Cormorant Garamond','Noto Serif Thai',Georgia,serif;--ff-th:'Noto Serif Thai','Cormorant Garamond',serif;--ff-b:'Noto Sans Thai',system-ui,sans-serif;
-  --shadow:0 18px 40px -26px rgba(31,65,71,.45);
+  --shadow:0 24px 50px -28px rgba(0,0,0,.9);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
@@ -286,7 +288,166 @@ dialog[open] .sheet{animation:card-in .6s cubic-bezier(.2,.7,.2,1)}
 @media (max-width:360px){.lead{font-size:1.32rem}.entry .co .nw{white-space:normal;display:inline}.timeline{margin-left:4px;padding-left:18px}.entry::before{left:-30px}.entry ul{padding:12px 10px}.entry li{font-size:.9rem;padding-left:16px}.bodycopy p,.why{font-size:.94rem}}
 @media (max-width:400px){.facts{grid-template-columns:1fr}.brand>span:last-child em{display:none}.hero h1{font-size:3rem}.clist{flex-direction:column;align-items:center}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .deal .inner{transform:none}.rv{opacity:1;transform:none}}
+
+/* ===================== grimoire layer: night, rune circle, 3D deck, glowing glass ===================== */
+body{color:var(--ink);background:radial-gradient(60% 40% at 85% 8%,rgba(95,175,154,.16),transparent 70%),radial-gradient(50% 35% at 5% 45%,rgba(169,208,234,.12),transparent 70%),radial-gradient(60% 40% at 90% 85%,rgba(201,169,97,.1),transparent 70%),linear-gradient(180deg,#070B14,#0A1220 45%,#070B14);background-attachment:fixed}
+body::before{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+#flies{position:fixed;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+main,footer,.hero{position:relative;z-index:2}
+header{background:rgba(7,11,20,.78);border-bottom-color:var(--line)}
+.brand{color:var(--ink);font-family:var(--ff-c);letter-spacing:.16em}
+.sigil{background:radial-gradient(circle,#1d3340,#0b1420);color:var(--gold2);box-shadow:0 0 18px rgba(230,201,138,.35)}
+.nav-links{color:var(--ink2)}.nav-links a:hover{color:var(--gold2)}
+.mobile-toggle{color:var(--gold2)}
+.btn{color:#241C0C;background:linear-gradient(120deg,#C9A961,#F3DFA9 50%,#C9A961);box-shadow:0 0 0 1px rgba(243,223,169,.3),0 10px 28px -12px rgba(230,201,138,.8)}
+.btn:hover{box-shadow:0 0 30px rgba(243,223,169,.55)}
+.outline{background:rgba(14,24,38,.7);color:var(--ink);border-color:rgba(143,220,197,.45);box-shadow:none}
+.outline:hover{border-color:var(--mint3);box-shadow:0 0 22px rgba(143,220,197,.35)}
+.ghost,.hero .ghost{background:transparent;color:var(--ink2);border-color:var(--line)}
+.edit-banner{background:linear-gradient(90deg,#10302F,#132A40);border-bottom-color:var(--gold3)}
+.editing [data-edit]:focus{background:rgba(143,220,197,.1)}
+.upload{background:rgba(10,17,29,.9);color:var(--ink)}
+:focus-visible{outline-color:var(--mint3)}
+
+/* hero: rune circle + floating 3D deck */
+.hero{background:transparent;border-bottom-color:var(--line);min-height:min(760px,calc(100svh - 74px))}
+.hero-inner{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);align-items:center;gap:clamp(16px,3vw,40px);padding-block:56px 70px}
+.hero-copy{grid-column:1;grid-row:1;min-width:0}
+.stage{grid-column:2;grid-row:1;position:relative;aspect-ratio:1;width:min(100%,520px);justify-self:center;perspective:1100px;display:grid;place-items:center}
+.rune{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:var(--gold);stroke-width:1;filter:drop-shadow(0 0 6px rgba(230,201,138,.45));opacity:.85}
+.rune .r1{transform-origin:200px 200px;animation:spin 90s linear infinite}
+.rune .tk{stroke-width:.8;opacity:.7}
+.rune .r2{transform-origin:200px 200px;animation:spin 60s linear infinite reverse}
+.rune text{fill:var(--gold2);stroke:none;font-size:15px;letter-spacing:4px;font-family:serif;opacity:.85}
+.rune .r3{transform-origin:200px 200px;animation:spin 140s linear infinite;stroke:var(--mint3);opacity:.75}
+.rune .dot{stroke-dasharray:2 6;stroke:var(--gold2)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.stage::before{content:'';position:absolute;inset:18%;border-radius:50%;background:radial-gradient(circle,rgba(243,223,169,.28),rgba(95,175,154,.12) 45%,transparent 70%)}
+.deck{position:relative;width:44%;aspect-ratio:290/498;transform-style:preserve-3d;transform:rotateX(var(--rx,6deg)) rotateY(var(--ry,-10deg));transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.hc{position:absolute;inset:0;border-radius:12px;border:1px solid var(--gold);overflow:hidden;box-shadow:0 30px 50px -20px rgba(0,0,0,.9),0 0 26px rgba(230,201,138,.25)}
+.hc.c{transform:translateZ(60px);animation:floatc 7s ease-in-out infinite}
+.hc.c img{width:100%;height:100%;object-fit:cover}
+.hc.c::after{content:'';position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.45) 50%,transparent 65%);transform:translateX(-100%);animation:sheen 6s ease-in-out infinite}
+.hc.l,.hc.r{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:radial-gradient(circle at 50% 42%,rgba(243,223,169,.2),transparent 45%),repeating-conic-gradient(from 0deg at 50% 42%,rgba(201,169,97,.16) 0 5deg,transparent 5deg 15deg),linear-gradient(170deg,#173040,#0B1522)}
+.hc.l{padding-right:46%}.hc.r{padding-left:46%}
+.hc.l::before,.hc.r::before{content:'';position:absolute;inset:7px;border:1px solid var(--gold3);border-radius:8px}
+.hc span{font-size:clamp(2.2rem,5vw,3.6rem);line-height:1;color:var(--gold2);text-shadow:0 0 18px rgba(243,223,169,.7)}
+.hc b{font-family:var(--ff-c);font-size:clamp(.55rem,1vw,.72rem);letter-spacing:.2em;color:var(--gold2);white-space:nowrap}
+.hc.l{transform:translateX(-62%) translateZ(-30px) rotateZ(-12deg) rotateY(18deg);animation:floatl 8s ease-in-out infinite}
+.hc.r{transform:translateX(62%) translateZ(-30px) rotateZ(12deg) rotateY(-18deg);animation:floatr 9s ease-in-out infinite}
+.hc.r span{color:var(--mint3);text-shadow:0 0 18px rgba(143,220,197,.7)}
+@keyframes floatc{50%{transform:translateZ(60px) translateY(-12px)}}
+@keyframes floatl{50%{transform:translateX(-62%) translateZ(-30px) rotateZ(-14deg) rotateY(18deg) translateY(-8px)}}
+@keyframes floatr{50%{transform:translateX(62%) translateZ(-30px) rotateZ(10deg) rotateY(-18deg) translateY(-10px)}}
+@keyframes sheen{0%,55%{transform:translateX(-100%)}80%,100%{transform:translateX(100%)}}
+.status{background:rgba(14,24,38,.7);border-color:rgba(143,220,197,.4);color:var(--ink)}
+.status i{background:#6FE0B6;box-shadow:0 0 0 3px rgba(111,224,182,.2),0 0 10px #6FE0B6}
+.eyebrow{color:var(--gold2)}
+.hero h1{font-family:var(--ff-c);font-weight:600;font-size:clamp(2.7rem,5.6vw,5.2rem);line-height:1;letter-spacing:.02em;color:transparent;background:linear-gradient(180deg,#FFF7E2 0%,#F3DFA9 45%,#C9A961 100%);-webkit-background-clip:text;background-clip:text;text-shadow:none;filter:drop-shadow(0 0 22px rgba(243,223,169,.28))}
+.hero h1 span+span{font-style:normal;font-size:.78em;padding-left:.5em;background:linear-gradient(180deg,#E4FFF6,#8FDCC5);-webkit-background-clip:text;background-clip:text}
+.th-name{color:var(--gold2)}
+.role{color:var(--ink);font-family:var(--ff-d)}
+.intro{color:var(--ink2)}
+.spark{box-shadow:0 0 10px 2px rgba(243,223,169,.8)}
+
+/* section heads: Cinzel + small turning sigil */
+h2{font-family:var(--ff-c);font-weight:600;letter-spacing:.03em;color:#F6EBD0;font-size:clamp(1.9rem,3.6vw,3rem)}
+h3{color:var(--ink)}
+.sub{color:var(--ink2)}
+.section-head .symbol{position:relative;color:var(--gold2);background:radial-gradient(circle,#1C3442,#0A121F);box-shadow:0 0 24px rgba(230,201,138,.3)}
+.section-head .symbol::after{content:'';position:absolute;inset:-7px;border-radius:50%;border:1px dashed rgba(230,201,138,.55);animation:spin 24s linear infinite}
+.section-head::after{background:linear-gradient(90deg,var(--gold),transparent)}
+section{border-bottom-color:var(--line)}
+.path-sub{color:var(--ink2)}
+
+/* glowing glass tarot cards, tilt in 3D toward the pointer */
+.tcard{transform:perspective(1200px) rotateX(var(--tx,0deg)) rotateY(var(--ty,0deg));transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.tcard.lit{transition:transform .12s}
+.face{background:var(--glass);border-color:rgba(201,169,97,.55);box-shadow:var(--shadow),inset 0 1px 0 rgba(255,255,255,.06)}
+.face::before{border-color:var(--gold3)}
+.face.front::after{content:'';position:absolute;inset:-1px;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .35s;background:radial-gradient(340px circle at var(--mx,50%) var(--my,30%),rgba(243,223,169,.16),transparent 60%);border:1px solid transparent}
+.tcard.lit .face.front::after{opacity:1}
+.tcard.lit .face.front{border-color:var(--gold2);box-shadow:var(--shadow),0 0 34px -6px rgba(230,201,138,.45)}
+.face.back{background:radial-gradient(circle at 50% 50%,rgba(243,223,169,.35) 0 10%,transparent 11%),repeating-conic-gradient(from 0deg,rgba(201,169,97,.2) 0 6deg,transparent 6deg 18deg),radial-gradient(circle,#173040,#0A1320 70%)}
+.face.back::after{background:rgba(10,17,29,.85);color:var(--gold2)}
+.ribbon{color:#0A1320;background:linear-gradient(180deg,#F3DFA9,#C9A961)}
+.arcana{color:var(--gold2)}
+.frame{background:var(--sky);border-color:var(--gold)}
+.plate{border-top-color:var(--gold3)}
+.reading{background:rgba(10,17,29,.88);border-color:var(--gold)}
+.reading small,.profile figcaption{color:var(--ink2)}
+.bodycopy p{color:#D6E3E1}
+.lead{color:#F6EBD0}
+.detail,.entry ul,.why,.nd{background:var(--glass);border-color:var(--line);box-shadow:var(--shadow)}
+.detail{border-top-color:var(--gold)}
+.detail div{border-bottom-color:rgba(201,169,97,.14)}
+.detail .v{color:var(--ink)}
+.fact{background:linear-gradient(160deg,rgba(27,58,58,.55),rgba(10,17,29,.8));border-color:var(--gold3)}
+.fact>b{color:var(--mint3);text-shadow:0 0 18px rgba(143,220,197,.4)}
+.emblem{border-color:rgba(143,220,197,.3);background:radial-gradient(ellipse at 50% 42%,rgba(243,223,169,.22),#0F2230 75%)}
+.skill:nth-child(2) .emblem{background:radial-gradient(ellipse at 50% 42%,rgba(191,221,245,.22),#0F1E30 75%)}
+.skill:nth-child(4) .emblem{background:radial-gradient(ellipse at 50% 42%,rgba(143,220,197,.2),#0E2229 75%)}
+.emblem::before,.emblem::after{border-color:rgba(143,220,197,.4)}
+.emblem::before{animation:spin 30s linear infinite;border-style:dashed}
+.emblem span{color:var(--gold2);text-shadow:0 0 18px rgba(243,223,169,.6)}
+.tag{background:rgba(95,175,154,.14);border-color:rgba(143,220,197,.35);color:#CFEFE5}
+.timeline{border-left-color:var(--gold)}
+.entry::before{background:var(--night2);text-shadow:0 0 10px rgba(243,223,169,.7)}
+.entry .co{color:var(--ink2)}
+.entry time small{color:var(--ink2)}
+.ach{background:linear-gradient(90deg,rgba(27,58,58,.8),rgba(20,38,58,.8));border:1px solid rgba(143,220,197,.25)}
+.nd small{color:var(--ink2)}
+.nd.dark{background:linear-gradient(150deg,#1F5A50,#173E48);color:#fff;border-color:var(--mint2)}
+.nd.cur{background:rgba(26,34,30,.9);border-color:var(--gold);box-shadow:0 0 28px rgba(230,201,138,.35)}
+.art{background:var(--sky);border-color:rgba(201,169,97,.6)}
+.badge{background:rgba(7,11,20,.85);border:1px solid var(--gold3)}
+.work h3{border-block-color:var(--gold3)}
+.desc{color:#CCDAD8;text-align:left;width:100%}
+.work .cap{text-align:left;width:100%}
+.stat{color:var(--mint3)}
+.meta{border-top-color:var(--line)}
+.extra img{border-color:var(--gold3)}
+.extra figcaption,.cap{color:var(--ink2)}
+.links a{background:rgba(14,24,38,.8);border-color:rgba(143,220,197,.4);color:var(--ink)}
+.links a:hover{background:rgba(95,175,154,.25)}
+.more{color:var(--gold2)}
+/* activity: the main photo plus two different ones, each shown once, never cropped */
+.trio{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}
+.trio button{padding:0;border:1px solid rgba(201,169,97,.5);border-radius:12px;overflow:hidden;background:var(--sky)}
+.trio img{width:100%;height:auto;transition:transform .6s}
+.trio button:hover img{transform:scale(1.04)}
+.contact{background:radial-gradient(ellipse at center,rgba(95,175,154,.18),transparent 65%)}
+.contact p{color:var(--ink2)}
+.clist b{color:var(--gold2)}
+footer{color:var(--ink2);border-top-color:var(--line)}
+dialog{color:var(--ink)}
+dialog::backdrop{background:rgba(3,6,12,.72)}
+.toast:not(.show){visibility:hidden;transition:transform .4s,visibility 0s .4s}
+.sheet{background:linear-gradient(165deg,#111D2C,#09111C);border-color:var(--gold)}
+.m-img{background:linear-gradient(160deg,#10263A,#0E2A2A)}
+.m-img.many{justify-content:flex-start;overflow:auto;max-height:calc(100svh - 24px)}
+.m-img.many>img{max-height:none}
+.m-body .desc{color:#D6E3E1}
+.x{background:#0A1320;color:var(--gold2)}
+.fx i{background:radial-gradient(circle,#fff,#F3DCA0 60%,transparent 70%)}
+.fx i.st{color:#F3DFA9}
+.toast{background:#F3DFA9;color:#1A1408}
+@media (max-width:860px){
+  .nav-links{background:#0A111D;border-bottom-color:var(--line)}
+  .nav-links a{border-bottom-color:rgba(201,169,97,.14)}
+  .hero{min-height:0}
+  .hero-inner{grid-template-columns:minmax(0,1fr);padding-block:24px 56px;gap:4px}
+  .stage{grid-column:1;width:min(100%,380px)}
+  .hero-copy{grid-column:1;grid-row:2}
+  .m-img.many{max-height:none;overflow:visible}
+}
+@media (max-width:400px){.hero h1{font-size:2.35rem}.stage{width:min(100%,320px)}}
+@media (max-width:340px){.hero h1{font-size:2.1rem}}
+@media (prefers-reduced-motion:reduce){.deck,.tcard{transform:none}#flies{display:none}}
 @media print{
+  #flies,.stage,body::before{display:none!important}
+  body,.face,.detail,.entry ul,.why,.nd,.fact{background:#fff!important;color:#1F4147!important}
+  .hero h1,h2,.lead,.bodycopy p,.desc{color:#1F4147!important;-webkit-text-fill-color:#1F4147;filter:none}
   header,.edit-banner,.hero-art,.starfield,.actions,.upload,.more,.fx,.toast,footer,.mobile-toggle,figcaption,.face.back,.ribbon,dialog{display:none!important}
   body{background:#fff;font-size:11pt}
   .js .deal .inner,.photo-card.turned .inner{transform:none!important}
@@ -305,6 +466,7 @@ dialog[open] .sheet{animation:card-in .6s cubic-bezier(.2,.7,.2,1)}
 </head>
 <body>
 <a class="skip" href="#about">ข้ามไปที่ประวัติ</a>
+<canvas id="flies" aria-hidden="true"></canvas>
 <header id="top"><nav>
   <a class="brand" href="#home"><span class="sigil" aria-hidden="true">☾</span><span>DARUNEE <em>PAMONATA</em></span></a>
   <div class="nav-links" id="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Journey</a><a href="#path">Path</a><a href="#works">Gallery</a><a href="#contact">Contact</a></div>
@@ -318,9 +480,17 @@ dialog[open] .sheet{animation:card-in .6s cubic-bezier(.2,.7,.2,1)}
 </div>
 
 <div class="hero" id="home">
-  <div class="hero-art" role="img" aria-label="ไพ่ทาโรต์สามใบ พระจันทร์ พระอาทิตย์ และคริสตัล บนโต๊ะหินอ่อนในเรือนกระจก"></div>
   <div class="starfield" id="stars" aria-hidden="true"></div>
   <div class="hero-inner">
+    <div class="stage" id="stage" aria-hidden="true">
+      <svg class="rune" viewBox="0 0 400 400"><defs><path id="rp" d="M200,200 m-160,0 a160,160 0 1,1 320,0 a160,160 0 1,1 -320,0"/></defs><g class="r1"><circle cx="200" cy="200" r="194"/><circle cx="200" cy="200" r="186"/><g class="tk"><line x1="200" y1="14" x2="200" y2="30" transform="rotate(0 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(5 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(10 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(15 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(20 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(25 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(30 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(35 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(40 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(45 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(50 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(55 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(60 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(65 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(70 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(75 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(80 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(85 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(90 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(95 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(100 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(105 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(110 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(115 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(120 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(125 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(130 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(135 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(140 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(145 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(150 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(155 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(160 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(165 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(170 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(175 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(180 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(185 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(190 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(195 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(200 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(205 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(210 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(215 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(220 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(225 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(230 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(235 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(240 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(245 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(250 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(255 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(260 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(265 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(270 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(275 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(280 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(285 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(290 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(295 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(300 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(305 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(310 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(315 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(320 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(325 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(330 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(335 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(340 200 200)"/><line x1="200" y1="14" x2="200" y2="30" transform="rotate(345 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(350 200 200)"/><line x1="200" y1="14" x2="200" y2="24" transform="rotate(355 200 200)"/></g></g><g class="r2"><circle cx="200" cy="200" r="172"/><circle cx="200" cy="200" r="148"/><text><textPath href="#rp">ᚠᚢᚦᚨᚱᚲᚷᚹᚺᚾᛁᛃᛇᛈᛉᛊᛏᛒᛖᛗᛚᛜᛞᛟ ✦ ᚠᚢᚦᚨᚱᚲᚷᚹᚺᚾᛁᛃᛇᛈᛉᛊᛏᛒᛖᛗᛚᛜᛞᛟ ✦ </textPath></text></g><g class="r3"><polygon points="200.0,50.0 265.1,335.1 82.7,106.5 346.2,233.4 53.8,233.4 317.3,106.5 134.9,335.1"/><circle cx="200" cy="200" r="66"/><circle cx="200" cy="200" r="58" class="dot"/></g></svg>
+      <div class="deck" id="deck">
+        <div class="hc l"><span>☽</span><b>THE MOON</b></div>
+        <div class="hc r"><span>✶</span><b>THE STAR</b></div>
+        <div class="hc c"><img src="images/card-sun.jpg" alt=""></div>
+      </div>
+    </div>
+    <div class="hero-copy">
     <p class="status"><i></i> <span class="w">สถานะ: พร้อมเริ่มงานทันที</span></p>
     <div class="eyebrow"><span><span class="nw">Tarot-inspired résumé</span> <span class="nw">&amp; portfolio</span></span></div>
     <h1><span data-edit="hero.first" data-single>Darunee</span><span data-edit="hero.last" data-single>Pamonata</span></h1>
@@ -331,6 +501,7 @@ dialog[open] .sheet{animation:card-in .6s cubic-bezier(.2,.7,.2,1)}
       <a class="btn" href="#works">✦ Explore portfolio</a>
       <a class="btn outline" href="https://teddyant.github.io/ResumeDaruneePamonata/Darunee_Pamonata_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
       <button class="btn ghost" id="print" type="button">Print / Save PDF</button>
+    </div>
     </div>
   </div>
 </div>
@@ -436,7 +607,7 @@ dialog[open] .sheet{animation:card-in .6s cubic-bezier(.2,.7,.2,1)}
       <div class="pair"><div class="nd"><span class="yr">1–2 <span class="w">ปี</span></span><b><span class="nw">Digital Marketing</span> <span class="nw">Analyst</span></b><small>Campaign Analytics</small></div><div class="nd"><span class="yr">1–2 <span class="w">ปี</span></span><b><span class="nw">Marketing Data</span> <span class="nw">Analyst</span></b><small>Dashboard · SQL / Sheets</small></div></div>
       <div class="ar">▲</div>
       <div class="nd cur"><span class="yr"><span class="w">ตอนนี้</span></span><b><span class="nw">Digital Marketing</span></b><small>Ads · Activity Marketing · AI Data Reporting</small></div>
-    </div><div class="why" data-edit="path.why"><p class="why-h"><b>ทำไมจึงเลือกสาย Marketing Data Analytics</b></p>
+    </div><div class="why" data-edit="path.why"><p class="why-h"><b><span class="w">ทำไมจึงเลือกสาย</span> <span class="w">Marketing Data Analytics</span></b></p>
 <ul>
 <li><span class="w">มีประสบการณ์กว่า 5 ปี</span><wbr><span class="w">ทั้งด้าน</span> Performance Marketing (Ads, Content, IR/PR) <span class="w">และด้าน</span> AI-Powered Data Analysis (Google Apps Script, Dashboard, Trend Analysis)</li>
 <li><span class="w">สายงานนี้ใช้ทักษะทั้งสองด้าน</span><wbr><span class="w">ร่วมกันได้เต็มที่</span><wbr><span class="w">ตั้งแต่การวางแผนโฆษณา</span><wbr><span class="w">ไปจนถึงการวิเคราะห์ข้อมูล</span><wbr><span class="w">ด้วย AI</span></li>
@@ -449,7 +620,7 @@ dialog[open] .sheet{animation:card-in .6s cubic-bezier(.2,.7,.2,1)}
   <div class="works"><article class="tcard work deal feat" style="--d:0" data-i="0">
   <div class="inner"><div class="face front">
     <span class="ribbon">I</span>
-    <button class="art" type="button" data-open aria-label="ดูรายละเอียด Activity Marketing On-tour"><img data-img="work0" src="images/activity-marketing-team.jpg" alt="Activity Marketing On-tour" loading="lazy"><span class="badge"><span class="w">ล่าสุด</span></span></button><div class="thumbs"><button type="button" data-open data-show="0" aria-label="ดูรูปที่ 1"><img src="images/activity-marketing-team.jpg" alt="ทีมการตลาดและทีมขายร่วมจัดกิจกรรมหน้าร้านของซินด้า ช่วงแคมเปญ Big Brand Sale" loading="lazy"></button><button type="button" data-open data-show="1" aria-label="ดูรูปที่ 2"><img src="images/activity-ontour-team.jpg" alt="ทีมงานกิจกรรม On-tour หน้าร้าน" loading="lazy"></button><button type="button" data-open data-show="2" aria-label="ดูรูปที่ 3"><img src="images/activity-ontour-store.jpg" alt="บรรยากาศกิจกรรม On-tour ภายในร้าน" loading="lazy"></button></div>
+    <button class="art" type="button" data-open aria-label="ดูรายละเอียด Activity Marketing On-tour"><img data-img="work0" src="images/activity-marketing-team.jpg" alt="Activity Marketing On-tour" loading="lazy"><span class="badge"><span class="w">ล่าสุด</span></span></button><div class="trio"><button type="button" data-open data-show="1" aria-label="ดูรูปที่ 3"><img src="images/activity-ontour-team.jpg" alt="ทีมงานกิจกรรม On-tour หน้าร้าน" loading="lazy"></button><button type="button" data-open data-show="2" aria-label="ดูรูปที่ 4"><img src="images/activity-ontour-store.jpg" alt="บรรยากาศกิจกรรม On-tour ภายในร้าน" loading="lazy"></button></div>
     <label class="upload" hidden><input type="file" accept="image/*" data-upload="work0"><span>📷 <span class="w">เปลี่ยนรูปผลงาน</span></span></label>
     <div class="work-info">
       <span class="kind" data-edit="work0.tag" data-single><span class="w">In-store</span> Event · Sales Support</span>
@@ -801,23 +972,53 @@ dialog[open] .sheet{animation:card-in .6s cubic-bezier(.2,.7,.2,1)}
   }
   $('.hero').addEventListener('pointerdown', (e) => { if (!e.target.closest('a,button,[data-edit]')) burst(e.clientX, e.clientY, 12); });
 
+  /* ---------- grimoire: fireflies, floating deck, glowing glass ---------- */
+  const cv = $('#flies'), cx = cv.getContext('2d'), cols = ['#F3DFA9', '#A8E6D2', '#BFDDF5'];
+  let flies = [], W = 0, Hh = 0;
+  const size = () => { const r = Math.min(devicePixelRatio || 1, 2); W = innerWidth; Hh = innerHeight; cv.width = W * r; cv.height = Hh * r; cx.setTransform(r, 0, 0, r, 0, 0); flies = Array.from({ length: Math.round(Math.min(46, W / 26)) }, () => ({ x: Math.random() * W, y: Math.random() * Hh, v: 0.15 + Math.random() * 0.35, a: Math.random() * 6.3, r: 0.8 + Math.random() * 1.8, c: cols[(Math.random() * 3) | 0] })); };
+  const fly = (t) => {
+    cx.clearRect(0, 0, W, Hh);
+    for (const f of flies) {
+      f.a += 0.01; f.y -= f.v; f.x += Math.sin(f.a) * 0.4; if (f.y < -10) { f.y = Hh + 10; f.x = Math.random() * W; }
+      cx.globalAlpha = 0.35 + 0.65 * Math.abs(Math.sin(t / 900 + f.a * 3)); cx.fillStyle = f.c; cx.shadowColor = f.c; cx.shadowBlur = 10;
+      cx.beginPath(); cx.arc(f.x, f.y, f.r, 0, 6.3); cx.fill();
+    }
+    requestAnimationFrame(fly);
+  };
+  size(); addEventListener('resize', size);
+  if (!calm) requestAnimationFrame(fly);
+
+  const fine = matchMedia('(hover:hover) and (pointer:fine)').matches && !calm;
+  const stage = $('#stage');
+  if (fine) {
+    $('.hero').addEventListener('pointermove', (e) => {
+      const r = stage.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+      stage.style.setProperty('--ry', (x * 22).toFixed(2) + 'deg'); stage.style.setProperty('--rx', (-y * 16).toFixed(2) + 'deg');
+    });
+    $('.hero').addEventListener('pointerleave', () => { stage.style.removeProperty('--ry'); stage.style.removeProperty('--rx'); });
+    $$('.tcard').forEach((c) => {
+      c.addEventListener('pointermove', (e) => {
+        if (editing()) return;
+        const r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+        c.style.setProperty('--mx', (x * 100).toFixed(1) + '%'); c.style.setProperty('--my', (y * 100).toFixed(1) + '%');
+        c.style.setProperty('--tx', ((0.5 - y) * 7).toFixed(2) + 'deg'); c.style.setProperty('--ty', ((x - 0.5) * 9).toFixed(2) + 'deg');
+        c.classList.add('lit');
+      });
+      c.addEventListener('pointerleave', () => { c.classList.remove('lit'); c.style.removeProperty('--tx'); c.style.removeProperty('--ty'); });
+    });
+  }
+
   /* ---------- project detail ---------- */
   const modal = $('#modal');
   $$('.work').forEach((card) => card.addEventListener('click', (e) => {
     if (!e.target.closest('[data-open]') || editing()) return;
-    const im = $('.art img', card), th = $('.thumbs', card), box = $('.m-img', modal);
-    box.replaceChildren(im.cloneNode());
-    const big = box.firstChild; big.removeAttribute('data-img'); big.loading = 'eager';
-    if (th) {
-      const strip = th.cloneNode(true); box.append(strip);
-      const show = (k) => { const t = $$('img', strip)[k]; big.src = t.src; big.alt = t.alt; $$('button', strip).forEach((b, j) => b.classList.toggle('on', j === k)); };
-      $$('button', strip).forEach((b, k) => { b.removeAttribute('data-open'); b.addEventListener('click', () => show(k)); });
-      const pick = e.target.closest('[data-show]');
-      if (pick) show(+pick.dataset.show);
-    }
+    const im = $('.art img', card), box = $('.m-img', modal);
+    const pics = [im, ...$$('.trio img', card)].map((n) => { const c = n.cloneNode(); c.removeAttribute('data-img'); c.loading = 'eager'; return c; });
+    box.replaceChildren(...pics); box.classList.toggle('many', pics.length > 1); box.scrollTop = 0;
+    const pick = e.target.closest('[data-show]');
+    if (pick) requestAnimationFrame(() => pics[+pick.dataset.show].scrollIntoView({ block: 'start' }));
     const info = $('.work-info', card).cloneNode(true);
     $$('[data-edit]', info).forEach((n) => { n.removeAttribute('data-edit'); n.removeAttribute('contenteditable'); });
-    $$('.thumbs', info).forEach((n) => n.remove());
     $('.m-body', modal).replaceChildren(...info.childNodes);
     modal.showModal(); burstAt($('.sheet', modal), 20);
   }));
