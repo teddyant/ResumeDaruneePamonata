@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#F4FBF8">
+<title>Darunee Pamonata · The Tarot Résumé</title>
+<meta name="description" content="Resume และ Portfolio ของ ดารุณี ปะโมนะตา — Digital Marketing &amp; AI Specialist ในธีม Tarot Fantasy">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Noto+Sans+Thai:wght@400;500;600;700&family=Noto+Serif+Thai:wght@500;600;700&display=swap">
+<style>
+/* The Tarot Résumé — mint green, pastel sky, pearl white and champagne gold */
+:root{
+  --pearl:#FBFAF5;--pearl2:#F4FBF8;--mint:#D3EEE4;--mint2:#A8D7C6;--mint3:#5E9C8C;--sky:#DAECF7;--sky2:#A9D0EA;
+  --gold:#C8AA6A;--gold2:#9A7B40;--gold3:#E8D6A8;--ink:#1F4147;--ink2:#4D6F72;--line:#CDE4DC;
+  --ff-d:'Cormorant Garamond','Noto Serif Thai',Georgia,serif;--ff-th:'Noto Serif Thai','Cormorant Garamond',serif;--ff-b:'Noto Sans Thai',system-ui,sans-serif;
+  --shadow:0 18px 40px -26px rgba(31,65,71,.45);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;color:var(--ink);font-family:var(--ff-b);font-size:16px;line-height:1.75;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip;background:radial-gradient(80% 40% at 100% 20%,rgba(218,236,247,.9),transparent 70%),radial-gradient(70% 40% at 0% 55%,rgba(211,238,228,.8),transparent 70%),linear-gradient(170deg,#F8FCFA,#EEF8FA 50%,#F7FBF6);background-attachment:fixed;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+button{font:inherit;color:inherit;cursor:pointer}
+.w{white-space:nowrap}.nw{white-space:nowrap;display:inline-block}
+:focus-visible{outline:2px solid var(--mint3);outline-offset:4px}
+.skip{position:absolute;left:-999px;top:8px;z-index:99;background:var(--ink);color:#fff;padding:8px 14px;border-radius:8px}.skip:focus{left:8px}
+
+/* header */
+header{position:sticky;top:0;z-index:30;background:rgba(251,253,251,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav{max-width:1280px;min-height:74px;margin:auto;padding:0 max(20px,3vw);display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;font-family:var(--ff-d);font-weight:600;font-size:1.2rem;letter-spacing:.18em;color:var(--ink);white-space:nowrap}
+.brand em{font-style:normal;color:var(--gold2)}
+.sigil{width:40px;height:40px;display:grid;place-items:center;font-size:22px;color:var(--gold2);border:1px solid var(--gold);border-radius:9px;transform:rotate(-8deg);background:linear-gradient(160deg,#fff,var(--mint));position:relative;box-shadow:0 0 16px #c7ece2}
+.sigil::after{content:'';position:absolute;inset:4px;border:1px dotted var(--gold);border-radius:5px}
+.nav-links{display:flex;gap:26px;font-size:.92rem;color:var(--ink2);margin-left:auto}
+.nav-links a{position:relative;padding:4px 0;white-space:nowrap}
+.nav-links a::after{content:'';position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--gold);transform:scaleX(0);transition:transform .3s}
+.nav-links a:hover{color:var(--ink)}.nav-links a:hover::after{transform:scaleX(1)}
+.mobile-toggle{display:none;background:none;border:0;font-size:1.5rem;color:var(--gold2);width:44px;height:44px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:11px 22px;border-radius:10px;border:1px solid var(--gold);background:linear-gradient(120deg,#E9D7AA,#F7ECD2 50%,#E2CC97);color:#3B3220;font-weight:600;white-space:nowrap;box-shadow:0 8px 20px -12px rgba(154,123,64,.7),inset 0 1px 0 #fff;transition:transform .2s,box-shadow .25s;position:relative;overflow:hidden}
+.btn::after{content:'';position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.7) 50%,transparent 70%);transform:translateX(-120%);transition:transform .8s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 0 26px rgba(232,214,168,.9)}.btn:hover::after{transform:translateX(120%)}
+.outline{background:rgba(255,255,255,.75);color:var(--ink);border-color:var(--mint2)}
+.ghost{background:transparent;color:var(--ink2);border-color:var(--line);box-shadow:none}
+.small{min-height:40px;padding:7px 15px;font-size:.9rem}
+
+/* edit mode */
+.edit-banner{display:none;position:sticky;top:74px;z-index:25;background:linear-gradient(90deg,var(--mint),var(--sky));border-bottom:1px solid var(--mint2);padding:10px 20px;align-items:center;justify-content:center;gap:12px 18px;flex-wrap:wrap;font-size:.92rem;text-align:center}
+.eb-actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.editing .edit-banner{display:flex}
+.editing [data-edit]{outline:1px dashed var(--gold);outline-offset:4px;border-radius:3px;cursor:text}
+.editing [data-edit]:focus{outline:2px solid var(--mint3);background:rgba(255,255,255,.7)}
+.editing .upload{display:inline-flex!important}
+.upload{display:none;align-items:center;gap:8px;margin-top:10px;padding:8px 14px;border:1px dashed var(--gold2);border-radius:10px;background:rgba(255,255,255,.9);font-size:.88rem;cursor:pointer}
+.upload input{position:absolute;width:1px;height:1px;opacity:0}
+.upload:focus-within{outline:2px solid var(--mint3)}
+
+/* hero */
+.hero{position:relative;min-height:min(700px,calc(100svh - 74px));display:flex;align-items:center;overflow:hidden;border-bottom:1px solid var(--line);background:var(--pearl2)}
+.hero-art{position:absolute;inset:0;background:url('hero.webp') 70% center/cover no-repeat}
+.hero-art::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(244,251,248,.96) 0%,rgba(244,251,248,.86) 26%,rgba(244,251,248,.35) 46%,transparent 62%),linear-gradient(0deg,var(--pearl2) 0%,transparent 18%)}
+.starfield{position:absolute;inset:0;pointer-events:none}
+.spark{position:absolute;border-radius:50%;background:#fff;box-shadow:0 0 10px 2px #F3DFA9;animation:twinkle 4s infinite alternate}
+@keyframes twinkle{0%{opacity:.15;transform:scale(.6)}100%{opacity:1;transform:scale(1)}}
+.hero-inner{position:relative;z-index:2;width:100%;max-width:1280px;margin:auto;padding:70px max(20px,3vw) 90px}
+.status{display:inline-flex;align-items:center;gap:8px;margin:0 0 18px;padding:5px 14px;border-radius:999px;border:1px solid var(--mint2);background:rgba(255,255,255,.8);font-size:.86rem}
+.status i{width:8px;height:8px;border-radius:50%;background:#4FAE84;box-shadow:0 0 0 3px rgba(79,174,132,.2);animation:pulse 2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 6px rgba(79,174,132,0)}}
+.eyebrow{display:flex;align-items:center;gap:10px;font-size:.78rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold2)}
+.eyebrow::before{content:'☾';font-size:1.2rem;letter-spacing:0}
+.hero h1{font-family:var(--ff-d);font-weight:600;font-size:clamp(3.4rem,7.4vw,6.6rem);line-height:.95;letter-spacing:-.02em;margin:16px 0 10px;color:var(--ink);text-shadow:0 0 40px #fff}
+.hero h1 span{display:block;white-space:nowrap}
+.hero h1 span+span{font-style:italic;color:var(--mint3);font-size:.82em;padding-left:.6em}
+.th-name{font-family:var(--ff-th);font-weight:600;font-size:clamp(1.2rem,2.2vw,1.55rem);color:var(--gold2);margin:0}
+.role{font-family:var(--ff-d);font-weight:600;font-size:clamp(1.35rem,2.4vw,1.8rem);margin-top:6px}
+.intro{max-width:600px;color:var(--ink2);margin:12px 0 26px;font-size:.98rem}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.hero .ghost{background:rgba(255,255,255,.6);color:var(--ink)}
+
+/* sections */
+main{max-width:1200px;margin:auto;padding:0 max(20px,3vw)}
+section{padding:84px 0;border-bottom:1px solid var(--line)}
+.section-head{display:flex;align-items:center;gap:16px;margin-bottom:38px}
+.section-head .symbol{flex:none;width:54px;height:54px;display:grid;place-items:center;font-size:1.6rem;color:var(--gold2);border:1px solid var(--gold);border-radius:50%;background:radial-gradient(circle,#fff,var(--mint));box-shadow:0 0 22px #d7f0e8}
+.section-head>div{min-width:0}
+.path-sub{margin:-18px 0 26px;color:var(--ink2);font-family:var(--ff-d);font-style:italic;font-size:1.15rem}
+.section-head::after{content:'';flex:1;height:1px;background:linear-gradient(90deg,var(--gold),transparent);margin-left:6px;min-width:20px}
+h2,h3{font-family:var(--ff-d);font-weight:600;margin:0;line-height:1.15}
+h2{font-size:clamp(2.2rem,4.2vw,3.4rem);letter-spacing:-.01em}
+.sub{margin:2px 0 0;color:var(--ink2);font-size:.95rem}
+
+/* tarot card base: double champagne frame, numeral ribbon, flip on reveal */
+.tcard{position:relative;perspective:1400px}
+.tcard .inner{position:relative;height:100%;transform-style:preserve-3d;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.face{position:relative;height:100%;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:16px;border:1px solid var(--gold);background:linear-gradient(165deg,#FFFEF9,#F1F9F5 60%,#EEF6FA);box-shadow:var(--shadow)}
+.face::before{content:'';position:absolute;inset:8px;border:1px solid var(--gold3);border-radius:10px;pointer-events:none}
+.face.back{position:absolute;inset:0;transform:rotateY(180deg);background:radial-gradient(circle at 50% 50%,#fff 0 12%,transparent 13%),repeating-conic-gradient(from 0deg,rgba(200,170,106,.22) 0 6deg,transparent 6deg 18deg),radial-gradient(circle at 50% 50%,var(--sky) 0,var(--mint) 70%);display:grid;place-items:center}
+.face.back::after{content:'☾ ✦ ☀';font-family:var(--ff-d);font-size:1.4rem;letter-spacing:.4em;color:var(--gold2);background:rgba(255,255,255,.85);border:1px solid var(--gold);border-radius:999px;padding:6px 10px 6px 18px}
+.js .deal .inner{transform:rotateY(180deg)}
+.js .deal.flipped .inner{transform:none;transition-delay:calc(var(--d,0) * .14s)}
+.ribbon{position:absolute;z-index:3;top:-13px;left:50%;transform:translateX(-50%);font-family:var(--ff-d);font-weight:700;font-size:.92rem;letter-spacing:.16em;color:#fff;background:linear-gradient(180deg,#7DB8A6,var(--mint3));padding:5px 20px 4px;clip-path:polygon(0 0,100% 0,90% 50%,100% 100%,0 100%,10% 50%);white-space:nowrap}
+.arcana{font-family:var(--ff-d);font-weight:600;font-size:.78rem;letter-spacing:.24em;color:var(--gold2)}
+
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.3fr);gap:clamp(28px,5vw,60px);align-items:start}
+.profile{margin:0;position:sticky;top:110px;text-align:center}
+.photo-card{cursor:pointer;max-width:400px;margin:0 auto}
+.photo-card.turned .inner{transform:rotateY(180deg)}
+.photo-card .front{padding:18px 18px 14px}
+.frame{border-radius:180px 180px 10px 10px;overflow:hidden;border:1px solid var(--gold);background:var(--sky)}
+.frame img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 14%;transition:transform 1.2s}
+.photo-card:hover .frame img{transform:scale(1.03)}
+.plate{margin-top:12px;padding-top:8px;border-top:1px solid var(--gold3);display:flex;flex-direction:column;align-items:center;gap:2px}
+.plate b{font-family:var(--ff-d);font-size:1.3rem;font-weight:600;letter-spacing:.06em;white-space:nowrap}
+.reading{text-align:center;padding:30px;background:rgba(255,255,255,.88);border:1px solid var(--gold);border-radius:14px;margin:24px;position:relative;z-index:1}
+.reading .big{font-size:2rem;color:var(--gold2)}
+.reading .q{font-family:var(--ff-d);font-style:italic;font-size:1.5rem;line-height:1.3;margin:6px 0}
+.reading p{margin:0}.reading small{display:block;margin-top:12px;color:var(--ink2)}
+.photo-card .face.back::after{display:none}
+.profile figcaption{margin-top:12px;font-family:var(--ff-d);font-style:italic;color:var(--ink2)}
+.lead{font-family:var(--ff-d);font-weight:600;font-size:clamp(1.5rem,2.6vw,2rem);line-height:1.3;margin:0 0 14px}
+.bodycopy p{margin:0 0 14px;color:#2E5257;text-wrap:pretty}
+.detail{margin-top:22px;padding:18px 24px;border-radius:14px;border:1px solid var(--line);border-top:2px solid var(--gold);background:rgba(255,255,255,.85);box-shadow:var(--shadow)}
+.detail div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:9px 0;border-bottom:1px solid #E1EEEA}
+.detail div:last-child{border:0}
+.detail .k{color:var(--ink2);font-size:.88rem;flex:none}
+.detail .v{text-align:right;color:var(--ink);font-weight:500}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:18px}
+.fact{padding:16px 18px;border:1px solid var(--gold3);border-radius:14px;background:linear-gradient(160deg,#fff,var(--pearl2))}
+.fact>b{display:block;font-family:var(--ff-d);font-weight:700;font-size:2.2rem;line-height:1;color:var(--mint3)}
+.fact>span{display:block;margin-top:6px;font-size:.84rem;color:var(--ink2);line-height:1.5}
+
+/* skills */
+.skills-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.skill .front{padding:26px 18px 24px;text-align:center}
+.emblem{position:relative;margin:4px auto 12px;height:130px;max-width:170px;border:1px solid #C4DDD3;border-radius:80px 80px 10px 10px;background:radial-gradient(ellipse at 50% 42%,#FFF8E6,var(--mint) 75%);display:grid;place-items:center;overflow:hidden}
+.skill:nth-child(2) .emblem{background:radial-gradient(ellipse at 50% 42%,#fffdf8,var(--sky) 75%)}
+.skill:nth-child(4) .emblem{background:radial-gradient(ellipse at 50% 42%,#fffdf8,#DDEFF0 75%)}
+.emblem::before,.emblem::after{content:'';position:absolute;inset:0;margin:auto;width:100px;height:100px;border:1px solid #9FC6BC;border-radius:50%}
+.emblem::after{width:78px;height:78px;border-style:dotted}
+.emblem span{font-size:3.6rem;line-height:1;color:var(--gold2);text-shadow:0 0 14px #fff6d8;z-index:1;animation:glow 4s ease-in-out infinite}
+@keyframes glow{50%{text-shadow:0 0 26px #ffe9a8}}
+.emblem i{position:absolute;top:10px;right:24px;font-style:normal;color:var(--gold)}
+.skill h3{font-size:1.45rem;margin:6px 0 12px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.tag{font-size:.8rem;padding:3px 11px;border-radius:999px;background:#E4F4EE;border:1px solid #C3E1D6;color:#2F6463;white-space:nowrap}
+
+/* journey */
+.timeline{margin-left:14px;border-left:1px solid var(--gold);padding-left:34px}
+.entry{position:relative;padding:0 0 30px}
+.entry:last-child{padding-bottom:0}
+.entry::before{content:'✦';position:absolute;left:-46px;top:2px;width:24px;height:24px;display:grid;place-items:center;color:var(--gold2);background:var(--pearl2);font-size:1.15rem;line-height:1}
+.entry.cur::before{color:var(--mint3);text-shadow:0 0 12px #9fe0c9}
+.entry>*:not(time){max-width:860px}
+.entry time{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;font-family:var(--ff-d);font-weight:700;font-size:1.3rem;color:var(--gold2)}
+.entry time small{font-family:var(--ff-b);font-weight:400;font-size:.84rem;color:var(--ink2)}
+.entry h3{font-size:1.75rem;margin-top:2px}
+.entry .co{margin:2px 0 10px;color:var(--ink2);font-size:.95rem}
+.entry ul{list-style:none;margin:0;padding:18px 22px;display:grid;gap:8px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.82);box-shadow:var(--shadow)}
+.entry li{position:relative;padding-left:20px;font-size:.94rem;text-wrap:pretty}
+.entry li::before{content:'✧';position:absolute;left:0;top:.05em;color:var(--gold2);font-size:.8rem}
+.ach{margin:10px 0 0;padding:10px 16px;border-radius:10px;background:linear-gradient(90deg,var(--mint),var(--sky));font-size:.92rem}
+.ach em{font-family:var(--ff-d);font-weight:700;font-style:normal;letter-spacing:.08em;color:var(--gold2);margin-right:6px}
+
+/* path */
+.path{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(22px,4vw,44px);align-items:center}
+.tree{display:flex;flex-direction:column;align-items:center;gap:6px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:100%}
+.nd{display:flex;flex-direction:column;align-items:center;gap:3px;width:100%;padding:12px;text-align:center;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.85)}
+.nd .yr{font-family:var(--ff-d);font-weight:700;color:var(--gold2)}
+.nd b{font-family:var(--ff-d);font-weight:700;font-size:1.12rem;line-height:1.25}
+.nd small{font-size:.78rem;color:var(--ink2)}
+.nd.dark{width:82%;background:linear-gradient(150deg,var(--mint3),#4B8577);color:#fff;border-color:var(--mint3)}.nd.dark .yr{color:var(--gold3)}
+.nd.cur{width:82%;border:2px solid var(--gold);background:#FFFDF6;box-shadow:0 0 24px rgba(232,214,168,.6)}
+.ar{font-size:0;line-height:1;color:var(--gold)}.ar::before{content:'✦';font-size:.9rem}
+.why{padding:24px;border:1px solid var(--gold3);border-radius:16px;background:rgba(255,255,255,.85);font-size:.94rem;line-height:1.85;box-shadow:var(--shadow)}
+
+/* gallery */
+.works{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 26px}
+.work .front{display:flex;flex-direction:column;padding:16px 16px 18px}
+.art{display:block;width:100%;padding:0;border:1px solid var(--gold);border-radius:44px 44px 10px 10px;overflow:hidden;position:relative;background:var(--sky)}
+.art img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .9s}
+.work.portrait .art img{object-position:center 25%}
+.work:hover .art img{transform:scale(1.05)}
+.badge{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);font-size:.78rem;padding:2px 12px;border-radius:999px;background:rgba(31,65,71,.85);color:#fff;white-space:nowrap}
+.work-info{display:flex;flex-direction:column;gap:6px;flex:1;padding:14px 6px 0;text-align:center;align-items:center}
+.kind{font-family:var(--ff-d);font-weight:700;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold2)}
+.work h3{font-size:1.45rem;width:100%;padding:4px 0;border-block:1px solid var(--gold3)}
+.desc{margin:4px 0 0;font-size:.9rem;color:#38595D;text-wrap:pretty}
+.stat{margin:0;font-family:var(--ff-d);font-style:italic;font-weight:600;color:var(--mint3)}
+.meta{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;margin:4px 0 0;font-size:.82rem;text-align:left;width:100%;padding-top:8px;border-top:1px dashed var(--line)}
+.meta dt{font-family:var(--ff-d);font-weight:700;color:var(--gold2)}.meta dd{margin:0}
+.extra{margin:8px 0 0;width:100%}.extra img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;border:1px solid var(--gold3)}
+.extra figcaption,.cap{margin:6px 0 0;font-size:.78rem;color:var(--ink2)}
+.links{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:4px}
+.links a{font-size:.8rem;padding:5px 12px;border:1px solid var(--mint2);border-radius:999px;background:#fff;white-space:nowrap;transition:background .25s}
+.links a:hover{background:var(--mint)}
+.more{margin-top:auto;padding:10px 4px 0;border:0;background:none;font-family:var(--ff-d);font-style:italic;font-weight:600;font-size:1.05rem;color:var(--ink);white-space:nowrap}
+.more span{display:inline-block;transition:transform .3s}.more:hover span{transform:translateX(4px)}
+.work .upload{align-self:center}
+
+/* contact */
+.contact{text-align:center;padding:84px 20px;border:0;background:radial-gradient(ellipse at center,rgba(211,238,228,.9),transparent 65%)}
+.contact .symbol{font-size:2.6rem;color:var(--gold2)}
+.contact h2{font-size:clamp(2.4rem,5vw,3.6rem);margin:6px 0 10px}
+.contact p{color:var(--ink2);margin:0}
+.clist{list-style:none;padding:0;margin:18px 0 26px;display:flex;flex-wrap:wrap;gap:8px 26px;justify-content:center}
+.clist li{white-space:nowrap}.clist b{font-family:var(--ff-d);font-weight:700;letter-spacing:.1em;color:var(--gold2);margin-right:6px}
+.contact .actions{justify-content:center}
+footer{text-align:center;padding:24px 20px calc(24px + env(safe-area-inset-bottom,0px));color:var(--ink2);font-family:var(--ff-d);font-style:italic;border-top:1px solid var(--line)}
+
+/* modal */
+dialog{border:0;padding:0;background:transparent;max-width:min(980px,calc(100vw - 24px));width:100%;max-height:calc(100svh - 24px)}
+dialog::backdrop{background:rgba(31,65,71,.45);backdrop-filter:blur(5px)}
+dialog[open] .sheet{animation:card-in .6s cubic-bezier(.2,.7,.2,1)}
+@keyframes card-in{from{transform:perspective(1200px) rotateY(-90deg) scale(.9);opacity:0}}
+.sheet{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);border:1px solid var(--gold);border-radius:18px;background:linear-gradient(165deg,#FFFEF9,#EFF8F5);overflow:auto;max-height:calc(100svh - 24px)}
+.m-img img{width:100%;height:100%;min-height:300px;object-fit:cover}
+.m-body{padding:30px 28px;display:flex;flex-direction:column;gap:8px}
+.m-body h3{font-size:2rem;border:0}
+.m-body .desc{font-size:.95rem}
+.m-body .meta,.m-body .links{justify-content:flex-start}
+.m-body .upload,.m-body .more{display:none!important}
+.x{position:absolute;top:10px;right:10px;z-index:2;width:44px;height:44px;border-radius:50%;border:1px solid var(--gold);background:#fff;font-size:1.6rem;line-height:1}
+
+/* magic particles + toast */
+.fx{position:fixed;inset:0;pointer-events:none;z-index:60}
+.fx i{position:absolute;width:var(--s);height:var(--s);border-radius:50%;background:radial-gradient(circle,#fff,#F3DCA0 60%,transparent 70%);animation:burst .95s ease-out forwards}
+.fx i.st{border-radius:0;background:none;width:auto;height:auto;color:#D8B866;font-size:var(--s)}
+.fx i.st::before{content:'✦'}
+@keyframes burst{from{transform:translate(-50%,-50%) scale(.4);opacity:1}to{transform:translate(calc(-50% + var(--x)),calc(-50% + var(--y))) scale(1);opacity:0}}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,120px);z-index:70;padding:10px 20px;border-radius:999px;background:var(--ink);color:#fff;font-size:.92rem;transition:transform .4s;white-space:nowrap}
+.toast.show{transform:translate(-50%,0)}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(20px);transition:opacity .8s,transform .8s}
+.rv.on{opacity:1;transform:none}
+
+@media (max-width:1060px){.skills-grid{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:34px}.works{grid-template-columns:repeat(2,minmax(0,1fr))}.nav-links{gap:18px}}
+@media (max-width:860px){
+  nav{min-height:64px}
+  .edit-banner{top:64px}
+  html{scroll-padding-top:72px}
+  .nav-links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;padding:8px 20px 16px;background:#FBFDFB;border-bottom:1px solid var(--line)}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:12px 0;border-bottom:1px solid #E6F1ED}
+  .mobile-toggle{display:block}
+  .brand{font-size:1rem;letter-spacing:.12em;gap:9px}.sigil{width:34px;height:34px;font-size:19px}
+  nav>.btn{margin-left:auto}
+  .hero{flex-direction:column;align-items:stretch;min-height:0}
+  .hero-art{position:relative;inset:auto;height:clamp(230px,62vw,440px);background-size:165% auto;background-position:86% 42%}
+  .eyebrow{letter-spacing:.16em;font-size:.72rem}
+  .hero-art::after{background:linear-gradient(0deg,var(--pearl2) 0%,transparent 35%)}
+  .hero-inner{padding:6px 20px 56px}
+  .about,.path{grid-template-columns:minmax(0,1fr)}
+  .profile{position:relative;top:0}
+  .photo-card{max-width:340px}
+  .sheet{grid-template-columns:1fr}.m-img img{max-height:46vh;min-height:0}
+}
+@media (max-width:640px){
+  h2{font-size:1.95rem}.section-head .symbol{width:44px;height:44px;font-size:1.3rem}.section-head::after{display:none}
+  .works,.skills-grid{grid-template-columns:1fr}
+  .pair{grid-template-columns:1fr;gap:8px}.nd.dark,.nd.cur{width:100%}
+  .brand>span:last-child{font-size:.9rem}
+  nav>.btn{padding:7px 10px;font-size:.82rem}
+  section{padding:60px 0}
+  .timeline{margin-left:6px;padding-left:24px}.entry::before{left:-36px}
+  .entry ul{padding:14px 14px}
+  .detail{padding:14px 16px}.detail div{flex-direction:column;gap:0}.detail .v{text-align:left}
+  .m-body{padding:22px 18px}
+}
+@media (max-width:360px){.lead{font-size:1.32rem}.entry .co .nw{white-space:normal;display:inline}.timeline{margin-left:4px;padding-left:18px}.entry::before{left:-30px}.entry ul{padding:12px 10px}.entry li{font-size:.9rem;padding-left:16px}.bodycopy p,.why{font-size:.94rem}}
+@media (max-width:400px){.facts{grid-template-columns:1fr}.brand>span:last-child em{display:none}.hero h1{font-size:3rem}.clist{flex-direction:column;align-items:center}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .deal .inner{transform:none}.rv{opacity:1;transform:none}}
+@media print{
+  header,.edit-banner,.hero-art,.starfield,.actions,.upload,.more,.fx,.toast,footer,.mobile-toggle,figcaption,.face.back,.ribbon,dialog{display:none!important}
+  body{background:#fff;font-size:11pt}
+  .js .deal .inner,.photo-card.turned .inner{transform:none!important}
+  .face{box-shadow:none;background:#fff}
+  .hero{min-height:0;border:0}.hero-inner{padding:0 0 12px}
+  .hero h1{font-size:34pt;text-shadow:none}
+  section{padding:16px 0;break-inside:auto}
+  .profile{position:static}.photo-card{max-width:200px}
+  .tcard,.entry,.nd{break-inside:avoid}
+  .works{grid-template-columns:repeat(2,1fr);gap:14px}
+  .skills-grid{grid-template-columns:repeat(2,1fr);gap:14px}
+  .rv{opacity:1!important;transform:none!important}
+}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#about">ข้ามไปที่ประวัติ</a>
+<header id="top"><nav>
+  <a class="brand" href="#home"><span class="sigil" aria-hidden="true">☾</span><span>DARUNEE <em>PAMONATA</em></span></a>
+  <div class="nav-links" id="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Journey</a><a href="#path">Path</a><a href="#works">Gallery</a><a href="#contact">Contact</a></div>
+  <button class="btn outline small" id="edit" type="button">✎ <span class="w">แก้ไขข้อมูล</span></button>
+  <button class="mobile-toggle" id="menu" type="button" aria-label="เปิดเมนู" aria-expanded="false" aria-controls="links">☰</button>
+</nav></header>
+
+<div class="edit-banner" role="region" aria-label="โหมดแก้ไข">
+  <span><span class="w">โหมดแก้ไข:</span> <span class="w">คลิกข้อความในกรอบประเพื่อแก้</span> · <span class="w">กดปุ่มกล้องเพื่อเปลี่ยนรูป</span></span>
+  <span class="eb-actions"><button class="btn small" id="save" type="button">บันทึก</button><button class="btn outline small" id="cancel" type="button">ยกเลิก</button><button class="btn ghost small" id="reset" type="button">คืนค่าเริ่มต้น</button></span>
+</div>
+
+<div class="hero" id="home">
+  <div class="hero-art" role="img" aria-label="ไพ่ทาโรต์สามใบ พระจันทร์ พระอาทิตย์ และคริสตัล บนโต๊ะหินอ่อนในเรือนกระจก"></div>
+  <div class="starfield" id="stars" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <p class="status"><i></i> <span class="w">สถานะ: พร้อมเริ่มงานทันที</span></p>
+    <div class="eyebrow"><span><span class="nw">Tarot-inspired résumé</span> <span class="nw">&amp; portfolio</span></span></div>
+    <h1><span data-edit="hero.first" data-single>Darunee</span><span data-edit="hero.last" data-single>Pamonata</span></h1>
+    <p class="th-name" data-edit="hero.th" data-single><span class="w">ดารุณี ปะโมนะตา</span> <span class="w">(แอ๊นท์)</span></p>
+    <div class="role" data-edit="hero.role" data-single><span class="nw">Digital Marketing</span> <span class="nw">&amp; AI Specialist</span></div>
+    <p class="intro" data-edit="hero.intro"><span class="w">ประสบการณ์มากกว่า 5 ปี ·</span> <span class="w">Performance Marketing ·</span> <span class="w">AI-Powered Data Analysis</span><br><span class="w">ปัจจุบัน: Digital Marketing ·</span> <span class="w">บริษัท ซินด้า (ประเทศไทย) จำกัด</span></p>
+    <div class="actions">
+      <a class="btn" href="#works">✦ Explore portfolio</a>
+      <a class="btn outline" href="https://teddyant.github.io/ResumeDaruneePamonata/Darunee_Pamonata_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+      <button class="btn ghost" id="print" type="button">Print / Save PDF</button>
+    </div>
+  </div>
+</div>
+
+<main>
+<section id="about">
+  <div class="section-head"><span class="symbol">☽</span><div><h2>About Me</h2><p class="sub">ประวัติส่วนตัว</p></div></div>
+  <div class="about">
+    <figure class="profile">
+      <div class="tcard photo-card" id="photoCard" tabindex="0" role="button" aria-label="พลิกไพ่โปรไฟล์">
+        <div class="inner"><div class="face front">
+          <span class="ribbon">XIX</span>
+          <div class="frame"><img data-img="profile" src="images/hero-darunee.jpg" alt="ดารุณี ปะโมนะตา"></div>
+          <div class="plate"><span class="arcana">THE SUN</span><b data-edit="profile.name" data-single>Darunee Pamonata</b></div>
+        </div><div class="face back">
+          <div class="reading"><span class="big">✦</span><p class="q">“Good marketing starts with good data.”</p><p><span class="w">การตลาดที่ดี</span> <span class="w">เริ่มจากข้อมูลที่ดี</span></p><small><span class="w">แตะเพื่อพลิกกลับ</span></small></div>
+        </div></div>
+      </div>
+      <figcaption><span class="w">แตะไพ่เพื่อพลิก</span> ✧</figcaption>
+      <label class="upload" hidden><input type="file" accept="image/*" data-upload="profile"><span>📷 <span class="w">อัปโหลดรูปโปรไฟล์</span></span></label>
+    </figure>
+    <div>
+      <p class="lead" data-edit="about.lead"><span class="nw">Digital Marketing</span> <span class="nw">&amp; AI Specialist</span> <span class="w">ประสบการณ์จริง 5 ปี</span></p>
+      <div class="bodycopy">
+        <p data-edit="about.p0"><span class="w">ประยุกต์ใช้</span> AI (Claude <span class="w">และ</span> Google Apps Script) <span class="w">เพื่อดึง</span> <span class="w">วิเคราะห์</span> <span class="w">และจัดการข้อมูล</span> Engagement <span class="w">และยอดขายแบบอัตโนมัติ</span> <span class="w">พร้อมจัดทำ</span> <b>Dashboard</b> <span class="w">เพื่อสนับสนุนการตัดสินใจ</span><wbr><span class="w">ของผู้บริหาร</span></p>
+        <p data-edit="about.p1"><span class="w">มีประสบการณ์ด้านการวางแผน</span><wbr><span class="w">และดูแลการตลาดออนไลน์</span> <span class="w">ครอบคลุม</span> Content Marketing, SEO, Social Media (Facebook, LINE OA, TikTok <span class="w">และ</span> YouTube), <span class="w">โฆษณาออนไลน์,</span> KOL / Influencer Marketing, WordPress, Landing Page <span class="w">และ</span> <b><span class="w">AI-Assisted</span> Web Development</b> <span class="w">รวมถึงการประสานงานโครงการ</span><wbr><span class="w">และการพัฒนาธุรกิจ</span> <span class="w">เพื่อสนับสนุนการเติบโต</span><wbr><span class="w">ขององค์กร</span></p>
+        <p data-edit="about.interest"><b><span class="w">ความสนใจด้านอาชีพ:</span></b> <span class="nw"><span class="w">สาย</span> Marketing Data Analytics</span> <span class="nw">— <span class="w">จุดตัดของ</span> Digital Marketing</span> <span class="nw"><span class="w">และ</span> Data Analysis</span></p>
+      </div>
+      <div class="detail"><div><span class="k"><span class="w">ตำแหน่งปัจจุบัน</span></span><span class="v" data-edit="detail.cur">Digital Marketing</span></div><div><span class="k"><span class="w">บริษัท</span></span><span class="v" data-edit="detail.company"><span class="w">บริษัท ซินด้า</span> <span class="w">(ประเทศไทย) จำกัด</span></span></div><div><span class="k"><span class="w">การศึกษา</span></span><span class="v" data-edit="detail.edu0"><span class="w">วิศวกรรมสำรวจ</span> <span class="w">ม.กรุงเทพธนบุรี</span> · <span class="w">จบ</span> 2563</span></div><div><span class="k"><span class="w">ฝึกงาน</span></span><span class="v" data-edit="detail.edu1"><span class="w">กรมชลประทาน</span> <span class="w">จ.ชลบุรี</span> 4 <span class="w">เดือน</span></span></div><div><span class="k"><span class="w">Part-time</span></span><span class="v" data-edit="detail.edu2">THREE BEAR PASTRY</span></div><div><span class="k"><span class="w">ภาษา</span></span><span class="v" data-edit="detail.edu3"><span class="w">ไทย</span> (Native) · <span class="w">อังกฤษ</span> <span class="w">(อ่าน/เขียนได้ดี)</span></span></div></div>
+      <div class="facts"><div class="fact"><b data-edit="fact0.b" data-single>5+</b><span data-edit="fact0.t"><span class="nw"><span class="w">ปี</span> <span class="w">ประสบการณ์</span></span> <span class="nw">Digital Marketing</span></span></div><div class="fact"><b data-edit="fact1.b" data-single>9</b><span data-edit="fact1.t"><span class="nw"><span class="w">ระบบที่พัฒนาด้วย</span> AI</span> <span class="nw"><span class="w">ใช้งานจริง</span></span></span></div><div class="fact"><b data-edit="fact2.b" data-single>100+</b><span data-edit="fact2.t"><span class="nw"><span class="w">รอบ</span> Company Visit</span> <span class="nw">(IR / PR)</span></span></div><div class="fact"><b data-edit="fact3.b" data-single><span class="w">On-tour</span></b><span data-edit="fact3.t"><span class="nw"><span class="w">กิจกรรมหน้าร้าน</span></span> <span class="nw"><span class="w">กรุงเทพฯ</span> · <span class="w">พัทยา</span> · <span class="w">ชลบุรี</span></span></span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="section-head"><span class="symbol">✧</span><div><h2>The Cards of Talent</h2><p class="sub">ทักษะและเครื่องมือ</p></div></div>
+  <div class="skills-grid"><article class="tcard skill deal" style="--d:0">
+  <div class="inner"><div class="face front">
+    <span class="ribbon">I</span>
+    <div class="emblem" aria-hidden="true"><span>☀</span><i>✧</i></div>
+    <div class="arcana">THE MAGICIAN</div>
+    <h3 data-edit="skill0.title" data-single>AI Tools &amp; Workflow</h3>
+    <div class="tags"><span class="tag" data-edit="skill0.c0" data-single>Claude</span><span class="tag" data-edit="skill0.c1" data-single>ChatGPT</span><span class="tag" data-edit="skill0.c2" data-single>Gemini</span><span class="tag" data-edit="skill0.c3" data-single>NotebookLM</span><span class="tag" data-edit="skill0.c4" data-single>Notion AI</span><span class="tag" data-edit="skill0.c5" data-single>Codex</span><span class="tag" data-edit="skill0.c6" data-single>GitHub</span><span class="tag" data-edit="skill0.c7" data-single>Vercel</span></div>
+  </div><div class="face back" aria-hidden="true"></div></div>
+</article><article class="tcard skill deal" style="--d:1">
+  <div class="inner"><div class="face front">
+    <span class="ribbon">II</span>
+    <div class="emblem" aria-hidden="true"><span>☽</span><i>✧</i></div>
+    <div class="arcana">THE HIGH PRIESTESS</div>
+    <h3 data-edit="skill1.title" data-single>Data Analysis</h3>
+    <div class="tags"><span class="tag" data-edit="skill1.c0" data-single>Google Apps Script</span><span class="tag" data-edit="skill1.c1" data-single>Data Dashboard</span><span class="tag" data-edit="skill1.c2" data-single>Data Visualization</span><span class="tag" data-edit="skill1.c3" data-single>Sales Report</span><span class="tag" data-edit="skill1.c4" data-single>Monthly Report</span></div>
+  </div><div class="face back" aria-hidden="true"></div></div>
+</article><article class="tcard skill deal" style="--d:2">
+  <div class="inner"><div class="face front">
+    <span class="ribbon">VII</span>
+    <div class="emblem" aria-hidden="true"><span>✶</span><i>✧</i></div>
+    <div class="arcana">THE CHARIOT</div>
+    <h3 data-edit="skill2.title" data-single>Performance Marketing</h3>
+    <div class="tags"><span class="tag" data-edit="skill2.c0" data-single>Facebook Ads</span><span class="tag" data-edit="skill2.c1" data-single>TikTok Ads</span><span class="tag" data-edit="skill2.c2" data-single>Google Ads</span><span class="tag" data-edit="skill2.c3" data-single>ROAS Tracking</span><span class="tag" data-edit="skill2.c4" data-single>Custom Audience</span><span class="tag" data-edit="skill2.c5" data-single>SEO / GEO Blog</span><span class="tag" data-edit="skill2.c6" data-single>LINE OA</span><span class="tag" data-edit="skill2.c7" data-single>Content Plan</span></div>
+  </div><div class="face back" aria-hidden="true"></div></div>
+</article><article class="tcard skill deal" style="--d:3">
+  <div class="inner"><div class="face front">
+    <span class="ribbon">IV</span>
+    <div class="emblem" aria-hidden="true"><span>♔</span><i>✧</i></div>
+    <div class="arcana">THE EMPEROR</div>
+    <h3 data-edit="skill3.title" data-single>Marketing Ops</h3>
+    <div class="tags"><span class="tag" data-edit="skill3.c0" data-single>Activity Marketing</span><span class="tag" data-edit="skill3.c1" data-single>Influencer / KOL</span><span class="tag" data-edit="skill3.c2" data-single>IR / PR</span><span class="tag" data-edit="skill3.c3" data-single>Event &amp; <span class="w">In-store</span></span><span class="tag" data-edit="skill3.c4" data-single>PC Brief</span><span class="tag" data-edit="skill3.c5" data-single>Production</span><span class="tag" data-edit="skill3.c6" data-single>Google Workspace</span><span class="tag" data-edit="skill3.c7" data-single>GitHub Pages</span></div>
+  </div><div class="face back" aria-hidden="true"></div></div>
+</article></div>
+</section>
+
+<section id="experience">
+  <div class="section-head"><span class="symbol">⌛</span><div><h2>The Journey</h2><p class="sub">ประสบการณ์การทำงาน</p></div></div>
+  <div class="timeline"><article class="entry cur" id="now">
+  <time><span data-edit="job0.yr" data-single>2569 – <span class="w">ปัจจุบัน</span></span> <small data-edit="job0.dt" data-single><span class="w">ก.ค.</span> 2569 – <span class="w">ปัจจุบัน</span></small></time>
+  <h3 data-edit="job0.title" data-single>Digital Marketing</h3>
+  <p class="co" data-edit="job0.co"><span class="nw"><span class="w">บริษัท</span> <span class="w">ซินด้า</span> <span class="w">(ประเทศไทย)</span> <span class="w">จำกัด</span></span></p>
+  <ul><li data-edit="job0.i0"><span class="w">วางแผนและยิง</span> <b>Facebook / TikTok Ads</b> <span class="w">ให้โปรโมชันห้าง</span> (HomePro, Index, Siam Paragon <span class="w">และอื่นๆ)</span> <span class="w">และเพจในเครือ</span> <span class="w">สร้าง</span> Custom Audience <span class="w">รายสาขา</span> <span class="w">วางแผนโฆษณาบน</span> ChatGPT <span class="w">และสรุป</span> MEMO <span class="w">ค่าโฆษณารายเดือน</span></li><li data-edit="job0.i1"><span class="w">ดึงข้อมูล</span> Engagement <span class="w">และ</span> Ads <span class="w">ทุกช่องทางรายสัปดาห์/รายเดือน</span> <span class="w">จัดทำ</span> <b>Monthly Report</b> <span class="w">และวิเคราะห์ผลแคมเปญ</span></li><li data-edit="job0.i2"><span class="w">ดูแลเว็บไซต์</span> (MakeWebEasy) <span class="w">เขียน</span> Blog <span class="w">รายเดือนและ</span> FAQ <span class="w">ตามแนวทาง</span> <b>SEO / GEO / AEO</b> <span class="w">อัปเดต</span> <span class="w">E-Catalog</span> <span class="w">ทุกห้าง</span> <span class="w">และวาง</span> Tagging / Rich Menu <span class="w">ของ</span> <b>LINE OA</b></li><li data-edit="job0.i3"><span class="w">วางแผนแคมเปญ</span><wbr><span class="w">และกิจกรรมร่วมกับห้าง</span> (Bloom While You Sleep, <span class="w">นอนปุ๊บรับปั๊บ,</span> <span class="w">Trade-In</span>) <span class="w">จัดทำไฟล์เสนอกิจกรรม</span><wbr><span class="w">ให้ห้าง</span> <span class="w">บรีฟ/คู่มือ</span><wbr><span class="w">และสอนหน้างานให้</span> <b>PC <span class="w">ประจำสาขา</span></b> <span class="w">รวมถึงจัดทำ</span> Digital Year Plan 2027</li><li data-edit="job0.i4"><span class="w">จัด</span> <b>Activity Marketing <span class="w">หน้าร้าน</span> (<span class="w">On-tour</span>)</b> <span class="w">เพื่อสนับสนุนฝ่ายขาย</span> <span class="w">เกือบทุกสาขา</span><wbr><span class="w">ในกรุงเทพฯ</span> <span class="w">พัทยา</span> <span class="w">และชลบุรี</span> <span class="w">ช่วยให้ฝ่ายขาย</span><wbr><span class="w">ได้ยอดขาย</span><wbr><span class="w">กลับมาเพิ่มขึ้น</span></li><li data-edit="job0.i5"><span class="w">เก็บและรวบรวม</span> <b>Data <span class="w">กิจกรรม</span></b><span class="w">ทั้งหมด</span> <span class="w">ทั้งข้อมูลลูกค้า</span><wbr><span class="w">จากฟอร์ม</span> PC <span class="w">ยอดผู้ร่วมกิจกรรม</span> <span class="w">และผลรายสาขา</span> <span class="w">เพื่อสรุปรายงานผลแคมเปญ</span></li><li data-edit="job0.i6"><b><span class="w">วิเคราะห์คู่แข่ง</span></b> <span class="w">เก็บข้อมูลโฆษณา</span><wbr><span class="w">ของคู่แข่ง</span> 3 <span class="w">แบรนด์</span> <span class="w">ศึกษา</span> SEO / GEO <span class="w">ของคู่แข่ง</span> <span class="w">และลงพื้น</span><wbr><span class="w">ที่สำรวจตลาด</span> <span class="w">เพื่อใช้วางกลยุทธ์</span></li><li data-edit="job0.i7"><span class="w">ร่วมวางแผน</span><b><span class="w">เปิดตัวสินค้าใหม่</span> <span class="w">(เก้าอี้นวด)</span></b> <span class="w">จัดทำ</span> Brand Book, Presentation, <span class="w">ตารางเปรียบเทียบรุ่นกับแบรนด์อื่น</span> <span class="w">และเว็บไซต์จำลอง</span> (Preview Product) <span class="w">ด้วย</span> <span class="w">AI-Assisted</span> Development</li></ul>
+  <p class="ach"><em>Achievement</em> <span data-edit="job0.ach"><span class="w">ฝ่ายขายได้ยอดขาย</span><wbr><span class="w">กลับมาเพิ่มขึ้น</span> <span class="w">จากกิจกรรม</span> <span class="w">On-tour</span></span></p>
+</article><article class="entry" id="history">
+  <time><span data-edit="job1.yr" data-single>2568 – 2569</span> <small data-edit="job1.dt" data-single><span class="w">ต.ค.</span> 2568 – <span class="w">มิ.ย.</span> 2569</small></time>
+  <h3 data-edit="job1.title" data-single><span class="nw">Secretary &amp;</span> <span class="nw">Coordinating Assistant</span></h3>
+  <p class="co" data-edit="job1.co"><span class="nw"><span class="w">บริษัท</span> <span class="w">อินสไปเรชั่น</span> <span class="w">ดีไซน์</span> <span class="w">จำกัด</span></span></p>
+  <ul><li data-edit="job1.i0"><span class="w">บริหารตารางงานผู้บริหาร</span> <span class="w">นัดหมายประชุม</span> <span class="w">ประสานงานทุกแผนก</span><wbr><span class="w">ให้เสร็จตรงเวลา</span></li><li data-edit="job1.i1"><span class="w">ใช้</span> AI (Claude / NotebookLM) <span class="w">ช่วยร่างเอกสาร</span> <span class="w">สรุปประชุม</span> <span class="w">จัดระบบข้อมูล</span> <span class="w">ลดเวลางานเอกสารได้อย่างมีนัยสำคัญ</span></li><li data-edit="job1.i2"><span class="w">ดึงข้อมูลยอดขายและ</span> Engagement <span class="w">จากหลายช่องทางอัตโนมัติผ่าน</span> <b>Google Apps Script <span class="w">และ</span> API</b></li><li data-edit="job1.i3"><span class="w">ใช้</span> Claude <span class="w">วิเคราะห์ข้อมูล</span> <span class="w">ตีความ</span> Trend <span class="w">สร้าง</span> <b>Data Visualization</b> <span class="w">นำเสนอผู้บริหารรายเดือน</span></li><li data-edit="job1.i4"><span class="w">ค้นหา</span> <span class="w">ติดต่อ</span> <span class="w">เจรจาดีลงาน</span> <b>KOL</b> <span class="w">จัด</span> Briefing <span class="w">และติดตาม</span> Performance <span class="w">ครบถ้วน</span></li></ul>
+  <p class="ach"><em>Achievement</em> <span data-edit="job1.ach"><span class="w">ลดเวลางานเอกสาร</span><wbr><span class="w">ได้อย่างมีนัยสำคัญ</span> <span class="w">ด้วย</span> AI</span></p>
+</article><article class="entry">
+  <time><span data-edit="job2.yr" data-single>2563 – 2568</span> <small data-edit="job2.dt" data-single>2563 – <span class="w">ต.ค.</span> 2568 (5 <span class="w">ปี)</span></small></time>
+  <h3 data-edit="job2.title" data-single>Coordinating Assistant</h3>
+  <p class="co" data-edit="job2.co"><span class="nw">Bananas Investment (YouTube/TikTok)</span> <span class="nw">|</span> <span class="nw"><span class="w">บริษัท</span> <span class="w">ภกรณ์</span> <span class="w">คอร์ป</span> <span class="w">จำกัด</span></span></p>
+  <ul><li data-edit="job2.i0"><span class="w">ยิง</span> <b>Facebook Ads <span class="w">และ</span> Google Ads</b> <span class="w">เพื่อขายคอร์สหุ้น</span> Value Investing <span class="w">ติดตาม</span> ROAS <span class="w">และปรับ</span> Campaign <span class="w">ให้ได้ผลสูงสุด</span></li><li data-edit="job2.i1"><span class="w">สร้าง</span> Landing Page <span class="w">คอร์สหุ้น</span> <span class="w">และดูแลหลังบ้านครบวงจร</span> <span class="w">ครอบคลุมระบบสมัคร</span> <span class="w">ชำระเงิน</span> <span class="w">ไปจนถึงจัดส่ง</span></li><li data-edit="job2.i2"><span class="w">บริหาร</span> Content <span class="w">ครบทุกช่องทาง</span> (TikTok, YouTube, Facebook, Instagram, LINE OA) <span class="w">และจัดทำ</span> SEO Blog</li><li data-edit="job2.i3"><span class="w">ประสานงาน</span> <b>IR <span class="w">และ</span> PR</b> <span class="w">บริษัทจดทะเบียน</span> <span class="w">ออกงานตลาดหลักทรัพย์/กองทุน</span> <span class="w">จัด</span> <b>Company Visit <span class="w">สำเร็จมากกว่า</span> 100 <span class="w">รอบ</span></b></li><li data-edit="job2.i4"><span class="w">ออกกองถ่ายทำรายการ</span> <span class="w">ดูแลอุปกรณ์</span> <span class="w">ประสานทีม</span> <span class="w">และสนับสนุนงาน</span> IT <span class="w">ในกองถ่าย</span></li></ul>
+  <p class="ach"><em>Achievement</em> <span data-edit="job2.ach"><span class="w">จัด</span> Company Visit <span class="w">สำเร็จมากกว่า</span> 100 <span class="w">รอบ</span></span></p>
+</article></div>
+</section>
+
+<section id="path">
+  <div class="section-head"><span class="symbol">☉</span><div><h2>The Path Ahead</h2><p class="sub">เส้นทางอาชีพ</p></div></div>
+  <p class="path-sub"><span class="nw"><span class="w">สาย</span> Marketing Data Analytics</span> <span class="nw">— <span class="w">จุดตัดของ</span> Digital Marketing</span> <span class="nw"><span class="w">และ</span> Data Analysis</span></p>
+  <div class="path"><div class="tree">
+      <div class="nd dark"><span class="yr"><span class="w">ระยะยาว</span></span><b><span class="nw">Head of Marketing Analytics</span> <span class="nw">/ BI &amp; Marketing Director</span></b></div>
+      <div class="ar">▲</div>
+      <div class="pair"><div class="nd"><span class="yr">3–5 <span class="w">ปี</span></span><b><span class="nw">Digital Marketing /</span> <span class="nw">Growth Manager</span></b><small>Data Strategy · Team Lead</small></div><div class="nd"><span class="yr">3–5 <span class="w">ปี</span></span><b><span class="nw">Marketing Analytics</span> <span class="nw">Manager</span></b><small>Forecasting · KPI</small></div></div>
+      <div class="ar">▲</div>
+      <div class="pair"><div class="nd"><span class="yr">1–2 <span class="w">ปี</span></span><b><span class="nw">Digital Marketing</span> <span class="nw">Analyst</span></b><small>Campaign Analytics</small></div><div class="nd"><span class="yr">1–2 <span class="w">ปี</span></span><b><span class="nw">Marketing Data</span> <span class="nw">Analyst</span></b><small>Dashboard · SQL / Sheets</small></div></div>
+      <div class="ar">▲</div>
+      <div class="nd cur"><span class="yr"><span class="w">ตอนนี้</span></span><b><span class="nw">Digital Marketing</span></b><small>Ads · Activity Marketing · AI Data Reporting</small></div>
+    </div><div class="why" data-edit="path.why"><b><span class="w">ทำไมถึงเลือกสายนี้:</span></b> <span class="w">จากประสบการณ์</span> 5+ <span class="w">ปีที่มีทั้งฝั่ง</span> Performance Marketing (Ads, Content, IR/PR) <span class="w">และฝั่ง</span> <span class="w">AI-Powered</span> Data Analysis (Google Apps Script, Dashboard, Trend Analysis) — <span class="w">การเลือกไปทาง</span> <b>Digital Marketing <span class="w">อย่างเดียว</span></b> <span class="w">จะทิ้งจุดแข็งเรื่องข้อมูล</span><wbr><span class="w">ที่สร้างมา</span> <span class="w">ส่วนการกระโดดไปสาย</span> <b>Data Analysis <span class="w">ล้วน</span></b> <span class="w">ต้องแข่งกับผู้จบสาย</span> Data/CS <span class="w">โดยตรงซึ่งไม่ใช่จุดแข็ง</span><wbr><span class="w">ของเรา</span> <span class="w">ทางที่ได้เปรียบ</span><wbr><span class="w">ที่สุดคือ</span> <b>Marketing Data Analytics</b> — <span class="w">ใช้ทักษะ</span> Ads + AI Data <span class="w">ที่มีอยู่</span><wbr><span class="w">แล้วต่อยอด</span><wbr><span class="w">เป็นความเชี่ยวชาญเฉพาะทาง</span> <span class="w">ซึ่งตลาดต้องการสูง</span><wbr><span class="w">และมีคู่แข่งน้อยกว่า</span><wbr><span class="w">การเลือกทางใดทางหนึ่ง</span><wbr><span class="w">แบบสุดขั้ว</span></div></div>
+</section>
+
+<section id="works">
+  <div class="section-head"><span class="symbol">✦</span><div><h2>The Gallery of Cards</h2><p class="sub"><span class="w">ผลงานที่คัดสรร</span> · <span class="w">แตะไพ่เพื่อดูรายละเอียด</span></p></div></div>
+  <div class="works"><article class="tcard work deal" style="--d:0" data-i="0">
+  <div class="inner"><div class="face front">
+    <span class="ribbon">I</span>
+    <button class="art" type="button" data-open aria-label="ดูรายละเอียด Activity Marketing On-tour"><img data-img="work0" src="images/cover-activity-marketing.jpg" alt="Activity Marketing On-tour" loading="lazy"><span class="badge"><span class="w">ล่าสุด</span></span></button>
+    <label class="upload" hidden><input type="file" accept="image/*" data-upload="work0"><span>📷 <span class="w">เปลี่ยนรูปผลงาน</span></span></label>
+    <div class="work-info">
+      <span class="kind" data-edit="work0.tag" data-single><span class="w">In-store</span> Event · Sales Support</span>
+      <h3 data-edit="work0.title" data-single>Activity Marketing <span class="w">On-tour</span></h3>
+      <p class="desc" data-edit="work0.desc"><span class="w">วางแผนและจัดกิจกรรมหน้าร้านแบบ</span> <span class="w">On-tour</span> <span class="w">ให้</span> <span class="w">บริษัท</span> <span class="w">ซินด้า</span> <span class="w">(ประเทศไทย)</span> <span class="w">จำกัด</span> <span class="w">เพื่อสนับสนุนฝ่ายขาย</span> <span class="w">เกือบทุกสาขา</span><wbr><span class="w">ในกรุงเทพฯ</span> <span class="w">พัทยา</span> <span class="w">และชลบุรี</span> <span class="w">ตั้งแต่วางแผนกิจกรรม</span> <span class="w">เตรียมของรางวัล</span> <span class="w">ดูแลหน้างาน</span> <span class="w">จนถึงเก็บข้อมูลลูกค้า</span> <span class="w">ช่วยให้ฝ่ายขาย</span><wbr><span class="w">ได้ยอดขาย</span><wbr><span class="w">กลับมาเพิ่มขึ้น</span></p>
+      <p class="stat" data-edit="work0.stat"><span class="w">กรุงเทพฯ</span> · <span class="w">พัทยา</span> · <span class="w">ชลบุรี</span></p><dl class="meta"><dt>Role</dt><dd data-edit="work0.role"><span class="w">วางแผนกิจกรรม</span> · <span class="w">ดูแลหน้างาน</span> · <span class="w">เก็บข้อมูลลูกค้า</span></dd><dt>Tools</dt><dd data-edit="work0.tools"><span class="w">In-store</span> Event · PC Brief · <span class="w">ฟอร์มเก็บข้อมูล</span></dd></dl><figure class="extra"><img src="images/activity-marketing-team.jpg" alt="ทีมการตลาดและทีมขายร่วมจัดกิจกรรมหน้าร้านของซินด้า ช่วงแคมเปญ Big Brand Sale" loading="lazy"><figcaption><span class="w">ทีมการตลาดและทีมขาย</span><wbr><span class="w">ร่วมจัดกิจกรรมหน้าร้าน</span> <span class="w">ช่วงแคมเปญ</span> Big Brand Sale</figcaption></figure>
+      <button class="more" type="button" data-open>ดูรายละเอียด <span aria-hidden="true">→</span></button>
+    </div>
+  </div><div class="face back" aria-hidden="true"></div></div>
+</article><article class="tcard work deal portrait" style="--d:1" data-i="1">
+  <div class="inner"><div class="face front">
+    <span class="ribbon">II</span>
+    <button class="art" type="button" data-open aria-label="ดูรายละเอียด ผู้บริหาร SYNDA ร่วมงาน Furniture Bowling ของกลุ่มอุตสาหกรรมเฟอร์นิเจอร์ สภาอุตสาหกรรมแห่งประเทศไทย (FTI) ที่เอสพลานาด รัชดา"><img data-img="work1" src="images/fti-furniture-bowling-2026.jpg" alt="ผู้บริหาร SYNDA ร่วมงาน Furniture Bowling ของกลุ่มอุตสาหกรรมเฟอร์นิเจอร์ สภาอุตสาหกรรมแห่งประเทศไทย (FTI) ที่เอสพลานาด รัชดา" loading="lazy"><span class="badge">13.12.69</span></button>
+    <label class="upload" hidden><input type="file" accept="image/*" data-upload="work1"><span>📷 <span class="w">เปลี่ยนรูปผลงาน</span></span></label>
+    <div class="work-info">
+      <span class="kind" data-edit="work1.tag" data-single>Industry Event · FTI</span>
+      <h3 data-edit="work1.title" data-single>FTI Furniture Bowling</h3>
+      <p class="desc" data-edit="work1.desc"><span class="w">ร่วมกิจกรรมโบว์ลิ่ง</span> <span class="w">ของกลุ่มอุตสาหกรรมเฟอร์นิเจอร์</span><wbr><span class="w">สภาอุตสาหกรรมแห่งประเทศไทย</span> (FTI) <span class="w">ในนาม</span> SYNDA <span class="w">ร่วมกับผู้บริหาร</span> <span class="w">และแบรนด์เฟอร์นิเจอร์</span><wbr><span class="w">ชั้นนำในอุตสาหกรรม</span></p>
+      <p class="stat" data-edit="work1.stat"><span class="w">เอสพลานาด</span> <span class="w">รัชดา</span> · <span class="w">13 ธ.ค. 2569</span></p><p class="cap"><span class="w">ผู้บริหาร</span> SYNDA <span class="w">(กลาง)</span> <span class="w">ในงาน</span> Furniture Bowling <span class="w">ของ</span> FTI Furniture Industry Club</p>
+      <button class="more" type="button" data-open>ดูรายละเอียด <span aria-hidden="true">→</span></button>
+    </div>
+  </div><div class="face back" aria-hidden="true"></div></div>
+</article><article class="tcard work deal" style="--d:2" data-i="2">
+  <div class="inner"><div class="face front">
+    <span class="ribbon">III</span>
+    <button class="art" type="button" data-open aria-label="ดูรายละเอียด Company Visit SISB"><img data-img="work2" src="images/cover-company-visit-sisb.jpg" alt="Company Visit SISB" loading="lazy"></button>
+    <label class="upload" hidden><input type="file" accept="image/*" data-upload="work2"><span>📷 <span class="w">เปลี่ยนรูปผลงาน</span></span></label>
+    <div class="work-info">
+      <span class="kind" data-edit="work2.tag" data-single>Investor Relations</span>
+      <h3 data-edit="work2.title" data-single>Company Visit SISB</h3>
+      <p class="desc" data-edit="work2.desc"><span class="w">ประสานงานกับ</span> IR <span class="w">และนักลงทุนทั้งหมด</span> · Bananas Investment</p>
+      <dl class="meta"><dt>Role</dt><dd data-edit="work2.role"><span class="w">ประสานงาน</span> IR <span class="w">และนักลงทุน</span></dd><dt>Tools</dt><dd data-edit="work2.tools">IR / PR · Event</dd></dl>
+      <button class="more" type="button" data-open>ดูรายละเอียด <span aria-hidden="true">→</span></button>
+    </div>
+  </div><div class="face back" aria-hidden="true"></div></div>
+</article><article class="tcard work deal" style="--d:0" data-i="3">
+  <div class="inner"><div class="face front">
+    <span class="ribbon">IV</span>
+    <button class="art" type="button" data-open aria-label="ดูรายละเอียด Company Visit ATP30"><img data-img="work3" src="images/cover-company-visit-atp30.jpg" alt="Company Visit ATP30" loading="lazy"></button>
+    <label class="upload" hidden><input type="file" accept="image/*" data-upload="work3"><span>📷 <span class="w">เปลี่ยนรูปผลงาน</span></span></label>
+    <div class="work-info">
+      <span class="kind" data-edit="work3.tag" data-single>Investor Relations</span>
+      <h3 data-edit="work3.title" data-single>Company Visit ATP30</h3>
+      <p class="desc" data-edit="work3.desc"><span class="w">ประสานงานกับ</span> IR <span class="w">และนักลงทุนทั้งหมด</span> · Bananas Investment</p>
+      <dl class="meta"><dt>Role</dt><dd data-edit="work3.role"><span class="w">ประสานงาน</span> IR <span class="w">และนักลงทุน</span></dd><dt>Tools</dt><dd data-edit="work3.tools">IR / PR · Event</dd></dl>
+      <button class="more" type="button" data-open>ดูรายละเอียด <span aria-hidden="true">→</span></button>
+    </div>
+  </div><div class="face back" aria-hidden="true"></div></div>
+</article><article class="tcard work deal" style="--d:1" data-i="4">
+  <div class="inner"><div class="face front">
+    <span class="ribbon">V</span>
+    <button class="art" type="button" data-open aria-label="ดูรายละเอียด Stranger Things Trend"><img data-img="work4" src="images/cover-stranger-things-trend.jpg" alt="Stranger Things Trend" loading="lazy"></button>
+    <label class="upload" hidden><input type="file" accept="image/*" data-upload="work4"><span>📷 <span class="w">เปลี่ยนรูปผลงาน</span></span></label>
+    <div class="work-info">
+      <span class="kind" data-edit="work4.tag" data-single>TikTok · <span class="w">เว็บเกม</span></span>
+      <h3 data-edit="work4.title" data-single>Stranger Things Trend</h3>
+      <p class="desc" data-edit="work4.desc"><span class="w">หาไอเดีย</span> · <span class="w">เลือก</span> Trending Sound · <span class="w">ทำ</span> SEO · <span class="w">ประสาน</span> Creator <span class="w">ผลงานเว็บเกม</span><wbr><span class="w">ที่ทำเองผ่าน</span> teddyant.github.io</p>
+      <p class="stat" data-edit="work4.stat">349,000 views</p><dl class="meta"><dt>Role</dt><dd data-edit="work4.role"><span class="w">หาไอเดีย</span> · <span class="w">ประสาน</span> Creator</dd><dt>Tools</dt><dd data-edit="work4.tools">TikTok · Trending Sound · SEO</dd></dl><div class="links"><a href="https://vt.tiktok.com/ZSHwjwXvt/" target="_blank" rel="noopener">TikTok ↗</a><a href="https://teddyant.github.io/strangerthings/" target="_blank" rel="noopener"><span class="w">เว็บเกม</span> ↗</a></div>
+      <button class="more" type="button" data-open>ดูรายละเอียด <span aria-hidden="true">→</span></button>
+    </div>
+  </div><div class="face back" aria-hidden="true"></div></div>
+</article><article class="tcard work deal" style="--d:2" data-i="5">
+  <div class="inner"><div class="face front">
+    <span class="ribbon">VI</span>
+    <button class="art" type="button" data-open aria-label="ดูรายละเอียด PMCU Careers Connect"><img data-img="work5" src="images/cover-pmcu-careers-connect.jpg" alt="PMCU Careers Connect" loading="lazy"></button>
+    <label class="upload" hidden><input type="file" accept="image/*" data-upload="work5"><span>📷 <span class="w">เปลี่ยนรูปผลงาน</span></span></label>
+    <div class="work-info">
+      <span class="kind" data-edit="work5.tag" data-single>Jobs Fair · TikTok</span>
+      <h3 data-edit="work5.title" data-single>PMCU Careers Connect</h3>
+      <p class="desc" data-edit="work5.desc"><span class="w">วางแผน</span> · <span class="w">ออกบูธ</span> · <span class="w">ถ่ายทำ</span> Content</p>
+      <dl class="meta"><dt>Role</dt><dd data-edit="work5.role"><span class="w">วางแผน</span> · <span class="w">ออกบูธ</span> · <span class="w">ถ่ายทำ</span></dd><dt>Tools</dt><dd data-edit="work5.tools">TikTok · Booth</dd></dl><div class="links"><a href="https://vt.tiktok.com/ZSHwjvTLP/" target="_blank" rel="noopener">TikTok ↗</a></div>
+      <button class="more" type="button" data-open>ดูรายละเอียด <span aria-hidden="true">→</span></button>
+    </div>
+  </div><div class="face back" aria-hidden="true"></div></div>
+</article><article class="tcard work deal" style="--d:0" data-i="6">
+  <div class="inner"><div class="face front">
+    <span class="ribbon">VII</span>
+    <button class="art" type="button" data-open aria-label="ดูรายละเอียด TOOK WIN Genuine Leather Shoes"><img data-img="work6" src="images/cover-tookwin-landing.jpg" alt="TOOK WIN Genuine Leather Shoes" loading="lazy"></button>
+    <label class="upload" hidden><input type="file" accept="image/*" data-upload="work6"><span>📷 <span class="w">เปลี่ยนรูปผลงาน</span></span></label>
+    <div class="work-info">
+      <span class="kind" data-edit="work6.tag" data-single>Web Development</span>
+      <h3 data-edit="work6.title" data-single>TOOK WIN Genuine Leather Shoes</h3>
+      <p class="desc" data-edit="work6.desc"><span class="w">ออกแบบและพัฒนา</span> Landing Page <span class="w">ร้านรองเท้าหนังแท้</span> <span class="w">เน้นแสดงสินค้า</span> <span class="w">รีวิวจากลูกค้า</span> <span class="w">และ</span> CTA <span class="w">ที่รองรับมือถือสมบูรณ์</span></p>
+      <dl class="meta"><dt>Role</dt><dd data-edit="work6.role"><span class="w">ออกแบบและพัฒนา</span></dd><dt>Tools</dt><dd data-edit="work6.tools"><span class="w">AI-Assisted</span> Dev · Vercel</dd></dl><div class="links"><a href="https://tookwingenuineleathershoes.vercel.app" target="_blank" rel="noopener"><span class="w">เข้าชมเว็บไซต์</span> ↗</a></div>
+      <button class="more" type="button" data-open>ดูรายละเอียด <span aria-hidden="true">→</span></button>
+    </div>
+  </div><div class="face back" aria-hidden="true"></div></div>
+</article><article class="tcard work deal" style="--d:1" data-i="7">
+  <div class="inner"><div class="face front">
+    <span class="ribbon">VIII</span>
+    <button class="art" type="button" data-open aria-label="ดูรายละเอียด The Sorting Hat Quiz"><img data-img="work7" src="images/cover-harrypotter-quiz.jpg" alt="The Sorting Hat Quiz" loading="lazy"></button>
+    <label class="upload" hidden><input type="file" accept="image/*" data-upload="work7"><span>📷 <span class="w">เปลี่ยนรูปผลงาน</span></span></label>
+    <div class="work-info">
+      <span class="kind" data-edit="work7.tag" data-single>Game · Interactive</span>
+      <h3 data-edit="work7.title" data-single>The Sorting Hat Quiz</h3>
+      <p class="desc" data-edit="work7.desc"><span class="w">เกมตอบคำถาม</span> 10 <span class="w">ข้อในธีม</span> Harry Potter <span class="w">เพื่อคัดเลือกเข้าบ้าน</span> Hogwarts UI <span class="w">สวยงาม</span> <span class="w">รองรับไทยและอังกฤษ</span></p>
+      <dl class="meta"><dt>Role</dt><dd data-edit="work7.role"><span class="w">ออกแบบและพัฒนาเกม</span></dd><dt>Tools</dt><dd data-edit="work7.tools"><span class="w">AI-Assisted</span> Dev · GitHub Pages</dd></dl><div class="links"><a href="https://teddyant.github.io/harrypotter/" target="_blank" rel="noopener"><span class="w">เล่นเกม</span> ↗</a></div>
+      <button class="more" type="button" data-open>ดูรายละเอียด <span aria-hidden="true">→</span></button>
+    </div>
+  </div><div class="face back" aria-hidden="true"></div></div>
+</article><article class="tcard work deal" style="--d:2" data-i="8">
+  <div class="inner"><div class="face front">
+    <span class="ribbon">IX</span>
+    <button class="art" type="button" data-open aria-label="ดูรายละเอียด Stranger Things Quiz"><img data-img="work8" src="images/cover-strangerthings-quiz.jpg" alt="Stranger Things Quiz" loading="lazy"></button>
+    <label class="upload" hidden><input type="file" accept="image/*" data-upload="work8"><span>📷 <span class="w">เปลี่ยนรูปผลงาน</span></span></label>
+    <div class="work-info">
+      <span class="kind" data-edit="work8.tag" data-single>Game · Interactive</span>
+      <h3 data-edit="work8.title" data-single>Stranger Things Quiz</h3>
+      <p class="desc" data-edit="work8.desc"><span class="w">เกมตอบคำถาม</span> <span class="w">"คุณคือตัวละครคนไหน?"</span> <span class="w">ต่อยอดจากคอนเทนต์</span> TikTok <span class="w">ที่มียอดเข้าชมสูง</span></p>
+      <p class="stat" data-edit="work8.stat">349,000 views</p><dl class="meta"><dt>Role</dt><dd data-edit="work8.role"><span class="w">ออกแบบและพัฒนาเกม</span></dd><dt>Tools</dt><dd data-edit="work8.tools">TikTok · GitHub Pages</dd></dl><div class="links"><a href="https://vt.tiktok.com/ZSQjxbFK8/" target="_blank" rel="noopener">TikTok ↗</a><a href="https://teddyant.github.io/strangerthings" target="_blank" rel="noopener"><span class="w">เว็บเกม</span> ↗</a></div>
+      <button class="more" type="button" data-open>ดูรายละเอียด <span aria-hidden="true">→</span></button>
+    </div>
+  </div><div class="face back" aria-hidden="true"></div></div>
+</article><article class="tcard work deal" style="--d:0" data-i="9">
+  <div class="inner"><div class="face front">
+    <span class="ribbon">X</span>
+    <button class="art" type="button" data-open aria-label="ดูรายละเอียด AI-Assisted Development"><img data-img="work9" src="images/cover-ai-assisted-development.jpg" alt="AI-Assisted Development" loading="lazy"></button>
+    <label class="upload" hidden><input type="file" accept="image/*" data-upload="work9"><span>📷 <span class="w">เปลี่ยนรูปผลงาน</span></span></label>
+    <div class="work-info">
+      <span class="kind" data-edit="work9.tag" data-single>AI Tools · Internal Systems</span>
+      <h3 data-edit="work9.title" data-single><span class="w">AI-Assisted</span> Development</h3>
+      <p class="desc" data-edit="work9.desc"><span class="w">รวมผลงานระบบ</span><wbr><span class="w">และเครื่องมือ</span><wbr><span class="w">ที่พัฒนาขึ้น</span><wbr><span class="w">เพื่อใช้งานจริง</span><wbr><span class="w">ในองค์กร</span> <span class="w">ผสาน</span> AI <span class="w">เข้ากับกระบวนการทำงาน</span><wbr><span class="w">เพื่อเพิ่มประสิทธิภาพ</span><wbr><span class="w">และลดงานซ้ำซ้อน</span></p>
+      <dl class="meta"><dt>Role</dt><dd data-edit="work9.role"><span class="w">พัฒนาระบบภายในองค์กร</span></dd><dt>Tools</dt><dd data-edit="work9.tools">Claude · Apps Script · GitHub</dd></dl><div class="links"><a href="https://teddyant.github.io/PortfoliobyDARUNEEPAMONATA/" target="_blank" rel="noopener"><span class="w">ดูผลงานทั้งหมด</span> ↗</a></div>
+      <button class="more" type="button" data-open>ดูรายละเอียด <span aria-hidden="true">→</span></button>
+    </div>
+  </div><div class="face back" aria-hidden="true"></div></div>
+</article><article class="tcard work deal" style="--d:1" data-i="10">
+  <div class="inner"><div class="face front">
+    <span class="ribbon">XI</span>
+    <button class="art" type="button" data-open aria-label="ดูรายละเอียด Welcome to my TEDDYANT World"><img data-img="work10" src="images/cover-teddyant-world.jpg" alt="Welcome to my TEDDYANT World" loading="lazy"></button>
+    <label class="upload" hidden><input type="file" accept="image/*" data-upload="work10"><span>📷 <span class="w">เปลี่ยนรูปผลงาน</span></span></label>
+    <div class="work-info">
+      <span class="kind" data-edit="work10.tag" data-single>Three.js 3D · Web Game</span>
+      <h3 data-edit="work10.title" data-single>Welcome to my TEDDYANT World</h3>
+      <p class="desc" data-edit="work10.desc"><span class="w">เว็บคริสต์มาส</span><wbr><span class="w">และปีใหม่</span> 2027 <span class="w">สไตล์บล็อก</span> LEGO <span class="w">แบบ</span> 3D <span class="w">ชื่อเว็บต่อตัวเอง</span><wbr><span class="w">จากตัวต่อ</span> <span class="w">แล้วเปิดเข้าสู่ปราสาทหิมะ</span><wbr><span class="w">พร้อมเพลงกล่องดนตรี</span> <span class="w">มีมินิเกม</span> 3 <span class="w">แบบ:</span> <span class="w">เดินเก็บดาว</span><wbr><span class="w">และของขวัญ,</span> Broom Chase <span class="w">ขี่ไม้กวาดไล่จับดาวทอง</span> <span class="w">และ</span> The Missing Star <span class="w">เกมนักสืบสำหรับเด็ก</span> <span class="w">(ไทย</span> / <span class="w">อังกฤษ)</span> <span class="w">เล่นได้ทั้งมือถือ</span><wbr><span class="w">และคอมพิวเตอร์</span></p>
+      <dl class="meta"><dt>Role</dt><dd data-edit="work10.role"><span class="w">ออกแบบและพัฒนา</span></dd><dt>Tools</dt><dd data-edit="work10.tools">Three.js · Vercel</dd></dl><div class="links"><a href="https://welcometomyteddyantworld.vercel.app/index.html" target="_blank" rel="noopener"><span class="w">เข้าเว็บ</span> ↗</a><a href="https://welcometomyteddyantworld.vercel.app/broom/index.html" target="_blank" rel="noopener">Broom Chase ↗</a><a href="https://welcometomyteddyantworld.vercel.app/mystery/index.html" target="_blank" rel="noopener">The Missing Star ↗</a></div>
+      <button class="more" type="button" data-open>ดูรายละเอียด <span aria-hidden="true">→</span></button>
+    </div>
+  </div><div class="face back" aria-hidden="true"></div></div>
+</article></div>
+</section>
+
+<section class="contact" id="contact">
+  <span class="symbol">✧</span>
+  <h2>Let’s create magic.</h2>
+  <p data-edit="contact.intro"><span class="w">ยินดีพูดคุยเรื่องงาน</span> Digital Marketing <span class="w">และ</span> Marketing Data</p>
+  <ul class="clist">
+    <li><b>Tel</b> <span data-edit="contact.tel" data-single>061-129-3757</span></li>
+    <li><b>Email</b> <span data-edit="contact.email" data-single id="email">darunee.pamo@hotmail.com</span></li>
+    <li><b>LINE</b> <span data-edit="contact.line" data-single>0611293757</span></li>
+  </ul>
+  <div class="actions">
+    <button class="btn" id="copy" type="button">Copy email</button>
+    <a class="btn outline" href="https://teddyant.github.io/ResumeDaruneePamonata/Darunee_Pamonata_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+    <a class="btn outline" href="https://www.linkedin.com/in/darunee-pamonata-966363418/" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn outline" href="https://teddyant.github.io/PortfoliobyDARUNEEPAMONATA/" target="_blank" rel="noopener">AI Portfolio</a>
+    <a class="btn ghost" href="#home">Back to top</a>
+  </div>
+</section>
+</main>
+<footer>✦ <span class="w">© 2569 Darunee Pamonata</span> · <span class="w">Good marketing starts with good data.</span> ✦</footer>
+
+<dialog id="modal" aria-label="รายละเอียดผลงาน"><div class="sheet"><button class="x" type="button" id="close" aria-label="ปิด">×</button><div class="m-img"></div><div class="m-body"></div></div></dialog>
+<div class="fx" id="fx" aria-hidden="true"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+(() => {
+  const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const root = document.documentElement;
+  root.classList.add('js');
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const KEY = 'darunee-tarot-resume-v1';
+
+  /* ---------- small helpers ---------- */
+  const toast = (msg) => { const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove('show'), 2200); };
+  function burst(x, y, n = 16) {
+    if (calm) return;
+    const fx = $('#fx');
+    for (let i = 0; i < n; i++) {
+      const p = document.createElement('i');
+      const a = Math.random() * Math.PI * 2, d = 40 + Math.random() * 70;
+      if (i % 3 === 0) p.className = 'st';
+      p.style.cssText = `left:${x}px;top:${y}px;--x:${Math.cos(a) * d}px;--y:${Math.sin(a) * d}px;--s:${(i % 3 === 0 ? 10 : 4) + Math.random() * 6}px;animation-delay:${Math.random() * 0.12}s`;
+      fx.append(p); setTimeout(() => p.remove(), 1200);
+    }
+  }
+  const burstAt = (el, n) => { const r = el.getBoundingClientRect(); burst(r.left + r.width / 2, r.top + Math.min(r.height / 2, 220), n); };
+
+  /* keeps only the tags the résumé text uses: phrase spans, bold, line breaks */
+  function clean(html) {
+    const doc = new DOMParser().parseFromString(`<div>${html}</div>`, 'text/html');
+    const walk = (node) => {
+      [...node.childNodes].forEach((c) => {
+        if (c.nodeType === 3) return;
+        if (c.nodeType !== 1) { c.remove(); return; }
+        walk(c);
+        const tag = c.tagName;
+        if (tag === 'SPAN' && /^(w|nw)$/.test(c.className)) { [...c.attributes].forEach((a) => a.name !== 'class' && c.removeAttribute(a.name)); return; }
+        if (['B', 'STRONG', 'EM', 'WBR', 'BR'].includes(tag)) { [...c.attributes].forEach((a) => c.removeAttribute(a.name)); return; }
+        c.replaceWith(...c.childNodes);
+      });
+    };
+    walk(doc.body.firstChild);
+    return doc.body.firstChild.innerHTML;
+  }
+
+  /* ---------- storage: text in localStorage, photos in IndexedDB ---------- */
+  const store = {
+    read() { try { return JSON.parse(localStorage.getItem(KEY) || '{}'); } catch { return {}; } },
+    write(v) { try { localStorage.setItem(KEY, JSON.stringify(v)); return true; } catch { return false; } },
+    clear() { try { localStorage.removeItem(KEY); } catch {} },
+  };
+  const idb = (() => {
+    let dbp;
+    const open = () => dbp || (dbp = new Promise((res, rej) => {
+      try {
+        const r = indexedDB.open(KEY, 1);
+        r.onupgradeneeded = () => r.result.createObjectStore('img');
+        r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error);
+      } catch (e) { rej(e); }
+    }));
+    const tx = (mode, fn) => open().then((db) => new Promise((res, rej) => {
+      const t = db.transaction('img', mode), s = t.objectStore('img'), out = fn(s);
+      t.oncomplete = () => res(out && out.result); t.onerror = () => rej(t.error);
+    }));
+    return {
+      all: () => open().then((db) => new Promise((res) => {
+        const out = {}, c = db.transaction('img').objectStore('img').openCursor();
+        c.onsuccess = () => { const cur = c.result; if (cur) { out[cur.key] = cur.value; cur.continue(); } else res(out); };
+        c.onerror = () => res({});
+      })),
+      put: (k, v) => tx('readwrite', (s) => s.put(v, k)),
+      clear: () => tx('readwrite', (s) => s.clear()),
+    };
+  })();
+
+  const fields = $$('[data-edit]');
+  const defaults = Object.fromEntries(fields.map((el) => [el.dataset.edit, el.innerHTML]));
+  const defaultImgs = Object.fromEntries($$('[data-img]').map((el) => [el.dataset.img, el.getAttribute('src')]));
+  const setImg = (key, src) => $$(`[data-img="${key}"]`).forEach((im) => { im.src = src; });
+
+  const saved = store.read();
+  fields.forEach((el) => { const v = saved[el.dataset.edit]; if (typeof v === 'string') el.innerHTML = clean(v); });
+  idb.all().then((imgs) => Object.entries(imgs).forEach(([k, v]) => setImg(k, v))).catch(() => {});
+
+  /* ---------- edit mode ---------- */
+  const editBtn = $('#edit');
+  let before = {}, beforeImgs = {}, pendingImgs = {};
+  const editing = () => document.body.classList.contains('editing');
+  function startEdit() {
+    before = Object.fromEntries(fields.map((el) => [el.dataset.edit, el.innerHTML]));
+    beforeImgs = Object.fromEntries($$('[data-img]').map((el) => [el.dataset.img, el.src]));
+    pendingImgs = {};
+    document.body.classList.add('editing');
+    $$('.upload').forEach((u) => (u.hidden = false));
+    fields.forEach((el) => { el.contentEditable = 'true'; el.spellcheck = false; el.setAttribute('role', 'textbox'); });
+    editBtn.disabled = true;
+    toast('เปิดโหมดแก้ไขแล้ว');
+  }
+  function endEdit() {
+    document.body.classList.remove('editing');
+    $$('.upload').forEach((u) => (u.hidden = true));
+    fields.forEach((el) => { el.removeAttribute('contenteditable'); el.removeAttribute('role'); });
+    editBtn.disabled = false;
+  }
+  editBtn.addEventListener('click', startEdit);
+  $('#save').addEventListener('click', async (e) => {
+    const btn = e.currentTarget;
+    const data = Object.fromEntries(fields.map((el) => [el.dataset.edit, clean(el.innerHTML)]));
+    const diff = Object.fromEntries(Object.entries(data).filter(([k, v]) => v !== clean(defaults[k])));
+    const ok = store.write(diff);
+    let imgOk = true;
+    for (const [k, v] of Object.entries(pendingImgs)) { try { await idb.put(k, v); } catch { imgOk = false; } }
+    endEdit(); burstAt(btn, 22);
+    toast(ok && imgOk ? 'บันทึกเรียบร้อย ✦' : 'บันทึกในเบราว์เซอร์นี้ไม่ได้ ข้อมูลยังแสดงอยู่บนหน้านี้');
+  });
+  $('#cancel').addEventListener('click', () => {
+    fields.forEach((el) => { el.innerHTML = before[el.dataset.edit]; });
+    Object.entries(beforeImgs).forEach(([k, v]) => setImg(k, v));
+    endEdit(); toast('ยกเลิกการแก้ไขแล้ว');
+  });
+  $('#reset').addEventListener('click', async (e) => {
+    const b = e.currentTarget;
+    if (!b.dataset.armed) { b.dataset.armed = '1'; b.textContent = 'กดอีกครั้งเพื่อยืนยัน'; setTimeout(() => { delete b.dataset.armed; b.textContent = 'คืนค่าเริ่มต้น'; }, 3500); return; }
+    delete b.dataset.armed; b.textContent = 'คืนค่าเริ่มต้น';
+    store.clear(); try { await idb.clear(); } catch {}
+    fields.forEach((el) => { el.innerHTML = defaults[el.dataset.edit]; });
+    Object.entries(defaultImgs).forEach(([k, v]) => setImg(k, v));
+    endEdit(); toast('คืนค่าเริ่มต้นแล้ว');
+  });
+  document.addEventListener('paste', (e) => {
+    if (!e.target.closest || !e.target.closest('[data-edit]')) return;
+    e.preventDefault();
+    document.execCommand('insertText', false, (e.clipboardData || window.clipboardData).getData('text'));
+  });
+  document.addEventListener('keydown', (e) => {
+    const f = e.target.closest && e.target.closest('[data-edit][data-single]');
+    if (f && e.key === 'Enter') { e.preventDefault(); f.blur(); }
+  });
+
+  /* image upload: resized in the browser before it is stored */
+  function resize(file, max = 1600) {
+    return new Promise((res, rej) => {
+      const url = URL.createObjectURL(file), im = new Image();
+      im.onload = () => {
+        const s = Math.min(1, max / Math.max(im.width, im.height));
+        const c = document.createElement('canvas'); c.width = Math.round(im.width * s); c.height = Math.round(im.height * s);
+        c.getContext('2d').drawImage(im, 0, 0, c.width, c.height);
+        URL.revokeObjectURL(url); res(c.toDataURL('image/jpeg', 0.88));
+      };
+      im.onerror = () => { URL.revokeObjectURL(url); rej(new Error('bad image')); };
+      im.src = url;
+    });
+  }
+  $$('[data-upload]').forEach((inp) => inp.addEventListener('change', async () => {
+    const f = inp.files && inp.files[0]; if (!f) return;
+    if (!f.type.startsWith('image/')) { toast('กรุณาเลือกไฟล์รูปภาพ'); return; }
+    try {
+      const src = await resize(f);
+      pendingImgs[inp.dataset.upload] = src; setImg(inp.dataset.upload, src);
+      burstAt(inp.closest('.tcard, figure') || inp.parentElement, 20);
+      toast('เปลี่ยนรูปแล้ว กด “บันทึก” เพื่อเก็บไว้');
+    } catch { toast('เปิดไฟล์รูปนี้ไม่ได้'); }
+    inp.value = '';
+  }));
+
+  /* ---------- tarot motion ---------- */
+  const deal = $$('.deal');
+  if (calm || !('IntersectionObserver' in window)) deal.forEach((c) => c.classList.add('flipped'));
+  else {
+    const io = new IntersectionObserver((es) => es.forEach((en) => {
+      if (!en.isIntersecting) return;
+      const c = en.target; c.classList.add('flipped'); io.unobserve(c);
+      setTimeout(() => burstAt(c, 10), 380 + (+getComputedStyle(c).getPropertyValue('--d') || 0) * 140);
+    }), { threshold: 0.25 });
+    deal.forEach((c) => io.observe(c));
+  }
+  const photo = $('#photoCard');
+  const turn = () => { if (editing()) return; photo.classList.toggle('turned'); burstAt(photo, 18); };
+  photo.addEventListener('click', (e) => { if (!e.target.closest('[data-edit]') || !editing()) turn(); });
+  photo.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); turn(); } });
+
+  const stars = $('#stars');
+  for (let i = 0; i < 46; i++) {
+    const s = document.createElement('i'), n = 1.5 + Math.random() * 2.5;
+    s.className = 'spark';
+    s.style.cssText = `left:${Math.random() * 100}%;top:${Math.random() * 100}%;width:${n}px;height:${n}px;animation-delay:${Math.random() * 5}s`;
+    stars.append(s);
+  }
+  $('.hero').addEventListener('pointerdown', (e) => { if (!e.target.closest('a,button,[data-edit]')) burst(e.clientX, e.clientY, 12); });
+
+  /* ---------- project detail ---------- */
+  const modal = $('#modal');
+  $$('.work').forEach((card) => card.addEventListener('click', (e) => {
+    if (!e.target.closest('[data-open]') || editing()) return;
+    const im = $('.art img', card);
+    $('.m-img', modal).innerHTML = `<img src="${im.src}" alt="${im.alt}">`;
+    const info = $('.work-info', card).cloneNode(true);
+    $$('[data-edit]', info).forEach((n) => { n.removeAttribute('data-edit'); n.removeAttribute('contenteditable'); });
+    $('.m-body', modal).replaceChildren(...info.childNodes);
+    modal.showModal(); burstAt($('.sheet', modal), 20);
+  }));
+  $('#close').addEventListener('click', () => modal.close());
+  modal.addEventListener('click', (e) => { if (e.target === modal) modal.close(); });
+
+  /* ---------- header, contact ---------- */
+  const menu = $('#menu'), links = $('#links');
+  menu.addEventListener('click', () => { const o = links.classList.toggle('open'); menu.setAttribute('aria-expanded', String(o)); menu.textContent = o ? '✕' : '☰'; });
+  links.addEventListener('click', (e) => { if (e.target.closest('a')) { links.classList.remove('open'); menu.setAttribute('aria-expanded', 'false'); menu.textContent = '☰'; } });
+  $('#print').addEventListener('click', () => { $$('.deal').forEach((c) => c.classList.add('flipped')); window.print(); });
+  $('#copy').addEventListener('click', async (e) => {
+    const mail = $('#email').textContent.trim(), b = e.currentTarget;
+    try { await navigator.clipboard.writeText(mail); b.textContent = 'Copied ✦'; burstAt(b, 14); setTimeout(() => (b.textContent = 'Copy email'), 1800); }
+    catch { toast(mail); }
+  });
+})();
+
+</script>
+</body>
+</html>
