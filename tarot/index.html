@@ -319,17 +319,32 @@ header{background:rgba(234,245,253,.92);border-bottom-color:var(--line)}
 .rune .thin{stroke-width:1;stroke-dasharray:3 5}
 .stage::before{content:'';position:absolute;inset:3%;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.95),rgba(255,255,255,.55) 60%,rgba(207,230,248,.4))}
 .deck{position:relative;width:30%;aspect-ratio:290/498;transform-style:preserve-3d;transform:rotateX(var(--rx,4deg)) rotateY(var(--ry,-8deg));transition:transform .6s cubic-bezier(.2,.7,.2,1)}
-.hc{position:absolute;inset:0;border-radius:10px;border:1px solid var(--gold);overflow:hidden;box-shadow:0 24px 36px -20px rgba(27,49,80,.55)}
-.hc.c{transform:translateZ(50px)}
+.hc{position:absolute;inset:0;cursor:pointer;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.2,.7,.2,1);--f:0deg}
+.hc.turned{--f:180deg}
+.hf,.hb{position:absolute;inset:0;border-radius:10px;border:1px solid var(--gold);overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 24px 36px -20px rgba(27,49,80,.55)}
+.hb{transform:rotateY(180deg);background:radial-gradient(circle at 50% 50%,#fff 0 11%,transparent 12%),repeating-conic-gradient(from 0deg,rgba(195,161,94,.3) 0 6deg,transparent 6deg 18deg),radial-gradient(circle,#EAF5FD,#A9CFEE 75%)}
+.hb::before{content:'';position:absolute;inset:6px;border:1px solid var(--gold);border-radius:7px}
+.hc.c{transform:translateZ(50px) rotateY(var(--f))}
 .hc.c img{width:100%;height:100%;object-fit:cover}
-.hc.l,.hc.r{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:linear-gradient(170deg,#FFFFFF,#DCEEFB)}
-.hc.l{padding-right:46%}.hc.r{padding-left:46%}
-.hc.l::before,.hc.r::before{content:'';position:absolute;inset:6px;border:1px solid var(--gold3);border-radius:7px}
+.hc.l .hf,.hc.r .hf{display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(170deg,#FFFFFF,#DCEEFB)}
+.hc.l .hf{padding-right:46%}.hc.r .hf{padding-left:46%}
+.hc.l .hf::before,.hc.r .hf::before{content:'';position:absolute;inset:6px;border:1px solid var(--gold3);border-radius:7px}
 .hc span{font-size:clamp(1.8rem,3.6vw,2.8rem);line-height:1;color:var(--gold2)}
 .hc.r span{color:#2F6FA8}
-.hc b{font-family:var(--ff-c);font-size:clamp(.5rem,.9vw,.66rem);letter-spacing:.16em;color:var(--ink);white-space:nowrap}
-.hc.l{transform:translateX(-62%) translateZ(-20px) rotateZ(-11deg) rotateY(16deg)}
-.hc.r{transform:translateX(62%) translateZ(-20px) rotateZ(11deg) rotateY(-16deg)}
+.hc.l{transform:translateX(-62%) translateZ(-20px) rotateZ(-11deg) rotateY(calc(16deg + var(--f)))}
+.hc.r{transform:translateX(62%) translateZ(-20px) rotateZ(11deg) rotateY(calc(-16deg + var(--f)))}
+/* the wheel turns slowly */
+.rune{animation:wheel 120s linear infinite}
+@keyframes wheel{to{transform:rotate(360deg)}}
+/* open / close any card */
+.js .deal.flipped.turned .inner,.tcard.turned .inner{transform:rotateY(180deg)}
+.face.back{cursor:pointer}
+.tcard.turned .face.front{pointer-events:none}
+.tcard:not(.turned) .face.back{pointer-events:none}
+.tap{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);white-space:nowrap;font-size:.82rem;color:var(--ink);background:rgba(255,255,255,.92);border:1px solid var(--gold3);border-radius:999px;padding:3px 12px}
+.flipbtn{position:absolute;z-index:4;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:1px solid var(--gold3);background:rgba(255,255,255,.9);color:var(--gold2);font-size:1.25rem;line-height:1;display:grid;place-items:center;padding:0}
+.flipbtn:hover{border-color:var(--gold);color:var(--ink)}
+.editing .flipbtn{display:none}
 .status{background:#fff;border-color:var(--mint2);color:var(--ink)}
 .status i{animation:none;background:#3FA37A;box-shadow:0 0 0 3px rgba(63,163,122,.2)}
 .eyebrow{color:var(--gold2)}
@@ -397,12 +412,12 @@ dialog::backdrop{background:rgba(27,49,80,.45)}
 @media (max-width:640px){.works,.skills-grid{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:400px){.hero h1{font-size:2.35rem}.meta{grid-template-columns:minmax(0,1fr)}.meta dd{margin-bottom:4px}}
 @media (max-width:340px){.hero h1{font-size:2.1rem}}
-@media (prefers-reduced-motion:reduce){.deck,.tcard{transform:none}}
+@media (prefers-reduced-motion:reduce){.deck{transform:none}.rune{animation:none}}
 @media print{
   .stage{display:none!important}
   body,.face,.detail,.entry ul,.why,.nd,.fact{background:#fff!important;color:#1F4147!important}
   .hero h1,h2,.lead,.bodycopy p,.desc{color:#1F4147!important;-webkit-text-fill-color:#1F4147;filter:none}
-  header,.edit-banner,.hero-art,.starfield,.actions,.upload,.more,.fx,.toast,footer,.mobile-toggle,figcaption,.face.back,.ribbon,dialog{display:none!important}
+  header,.edit-banner,.hero-art,.starfield,.flipbtn,.tap,.actions,.upload,.more,.fx,.toast,footer,.mobile-toggle,figcaption,.face.back,.ribbon,dialog{display:none!important}
   body{background:#fff;font-size:11pt}
   .js .deal .inner,.photo-card.turned .inner{transform:none!important}
   .face{box-shadow:none;background:#fff}
@@ -434,12 +449,12 @@ dialog::backdrop{background:rgba(27,49,80,.45)}
 
 <div class="hero" id="home">
   <div class="hero-inner">
-    <div class="stage" id="stage" aria-hidden="true">
+    <div class="stage" id="stage" aria-hidden="true" title="แตะไพ่เพื่อเปิดหรือปิด">
       <svg class="rune" viewBox="0 0 400 400"><circle cx="200" cy="200" r="196" class="rim"/><circle cx="200" cy="200" r="186"/><g class="tk"><line x1="200" y1="10" x2="200" y2="26" transform="rotate(0 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(6 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(12 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(18 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(24 200 200)"/><line x1="200" y1="10" x2="200" y2="26" transform="rotate(30 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(36 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(42 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(48 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(54 200 200)"/><line x1="200" y1="10" x2="200" y2="26" transform="rotate(60 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(66 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(72 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(78 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(84 200 200)"/><line x1="200" y1="10" x2="200" y2="26" transform="rotate(90 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(96 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(102 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(108 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(114 200 200)"/><line x1="200" y1="10" x2="200" y2="26" transform="rotate(120 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(126 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(132 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(138 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(144 200 200)"/><line x1="200" y1="10" x2="200" y2="26" transform="rotate(150 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(156 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(162 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(168 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(174 200 200)"/><line x1="200" y1="10" x2="200" y2="26" transform="rotate(180 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(186 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(192 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(198 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(204 200 200)"/><line x1="200" y1="10" x2="200" y2="26" transform="rotate(210 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(216 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(222 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(228 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(234 200 200)"/><line x1="200" y1="10" x2="200" y2="26" transform="rotate(240 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(246 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(252 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(258 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(264 200 200)"/><line x1="200" y1="10" x2="200" y2="26" transform="rotate(270 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(276 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(282 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(288 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(294 200 200)"/><line x1="200" y1="10" x2="200" y2="26" transform="rotate(300 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(306 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(312 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(318 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(324 200 200)"/><line x1="200" y1="10" x2="200" y2="26" transform="rotate(330 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(336 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(342 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(348 200 200)"/><line x1="200" y1="10" x2="200" y2="20" transform="rotate(354 200 200)"/></g><circle cx="200" cy="200" r="146"/><g class="num"><text x="200.0" y="37.0">I</text><text x="281.5" y="58.8">II</text><text x="341.2" y="118.5">III</text><text x="363.0" y="200.0">IV</text><text x="341.2" y="281.5">V</text><text x="281.5" y="341.2">VI</text><text x="200.0" y="363.0">VII</text><text x="118.5" y="341.2">VIII</text><text x="58.8" y="281.5">IX</text><text x="37.0" y="200.0">X</text><text x="58.8" y="118.5">XI</text><text x="118.5" y="58.8">XII</text></g><g class="sp"><line x1="200.0" y1="148.0" x2="200.0" y2="54.0"/><line x1="236.8" y1="163.2" x2="303.2" y2="96.8"/><line x1="252.0" y1="200.0" x2="346.0" y2="200.0"/><line x1="236.8" y1="236.8" x2="303.2" y2="303.2"/><line x1="200.0" y1="252.0" x2="200.0" y2="346.0"/><line x1="163.2" y1="236.8" x2="96.8" y2="303.2"/><line x1="148.0" y1="200.0" x2="54.0" y2="200.0"/><line x1="163.2" y1="163.2" x2="96.8" y2="96.8"/><circle cx="200.0" cy="54.0" r="5" class="k"/><circle cx="303.2" cy="96.8" r="5" class="k"/><circle cx="346.0" cy="200.0" r="5" class="k"/><circle cx="303.2" cy="303.2" r="5" class="k"/><circle cx="200.0" cy="346.0" r="5" class="k"/><circle cx="96.8" cy="303.2" r="5" class="k"/><circle cx="54.0" cy="200.0" r="5" class="k"/><circle cx="96.8" cy="96.8" r="5" class="k"/></g><circle cx="200" cy="200" r="104" class="thin"/><circle cx="200" cy="200" r="52"/><circle cx="200" cy="200" r="40" class="thin"/></svg>
       <div class="deck" id="deck">
-        <div class="hc l"><span>☽</span></div>
-        <div class="hc r"><span>✶</span></div>
-        <div class="hc c"><img src="images/card-sun.jpg" alt=""></div>
+        <div class="hc l"><div class="hf"><span>☽</span></div><div class="hb"></div></div>
+        <div class="hc r"><div class="hf"><span>✶</span></div><div class="hb"></div></div>
+        <div class="hc c"><div class="hf"><img src="images/card-sun.jpg" alt=""></div><div class="hb"></div></div>
       </div>
     </div>
     <div class="hero-copy">
@@ -905,6 +920,23 @@ dialog::backdrop{background:rgba(27,49,80,.45)}
   photo.addEventListener('click', (e) => { if (!e.target.closest('[data-edit]') || !editing()) turn(); });
   photo.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); turn(); } });
 
+  /* ---------- every card opens and closes ---------- */
+  $$('.tcard').forEach((c) => {
+    if (c === photo) return;
+    const front = $('.face.front', c), back = $('.face.back', c);
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'flipbtn'; b.setAttribute('aria-label', 'พลิกไพ่'); b.textContent = '⟲';
+    front.append(b);
+    if (back) { const t = document.createElement('span'); t.className = 'tap'; t.textContent = 'แตะเพื่อเปิดไพ่'; back.append(t); }
+    c.addEventListener('click', (e) => {
+      if (editing()) return;
+      const open = !c.classList.contains('turned');
+      if (open && !e.target.closest('.flipbtn') && e.target.closest('a,button,label,input,[data-open]')) return;
+      c.classList.toggle('turned');
+    });
+  });
+  $$('.hc').forEach((h) => h.addEventListener('click', () => h.classList.toggle('turned')));
+
   /* ---------- 3D: deck and cards lean toward the pointer ---------- */
   const fine = matchMedia('(hover:hover) and (pointer:fine)').matches && !calm;
   const stage = $('#stage');
@@ -929,7 +961,7 @@ dialog::backdrop{background:rgba(27,49,80,.45)}
   /* ---------- project detail ---------- */
   const modal = $('#modal');
   $$('.work').forEach((card) => card.addEventListener('click', (e) => {
-    if (!e.target.closest('[data-open]') || editing()) return;
+    if (!e.target.closest('[data-open]') || editing() || card.classList.contains('turned')) return;
     const im = $('.art img', card), box = $('.m-img', modal);
     const pics = [im, ...$$('.trio img', card)].map((n) => { const c = n.cloneNode(); c.removeAttribute('data-img'); c.loading = 'eager'; return c; });
     box.replaceChildren(...pics); box.classList.toggle('many', pics.length > 1); box.scrollTop = 0;
